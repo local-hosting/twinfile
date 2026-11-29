@@ -1,5 +1,5 @@
 /**
- * Story-owned touchpoint catalog slice — absorbs doppler `TouchpointGraphSpec` nodes for
+ * Story-owned touchpoint catalog slice — absorbs host `TouchpointGraphSpec` nodes for
  * phase classification and activity labels without a runtime dependency on @local-hosting/frameworks.
  */
 export type StoryTouchpointLocus = 'physical' | 'digital' | 'blended';
@@ -7,7 +7,7 @@ export type StoryTouchpointLocus = 'physical' | 'digital' | 'blended';
 export type StoryTouchpointDefinition = {
   id: string;
   label?: string;
-  /** Authoring hint — e.g. `pre-visit`, `on-site` (doppler `journeyPhase`). */
+  /** Authoring hint — e.g. `pre-visit`, `on-site` (host `journeyPhase`). */
   journeyPhase?: string;
   locus?: StoryTouchpointLocus;
   /**
