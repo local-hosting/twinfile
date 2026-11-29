@@ -20,8 +20,8 @@ export default function SchemasPage() {
           <strong>1.0</strong> is published at <code>/schemas/1/…</code> on this
           site. Each document’s <code>$id</code> is that public URL. Source:{' '}
           <strong>@local-hosting/twinfile</strong> (
-          <a href="https://github.com/local-hosting/twinfile/tree/main/packages/twinfile">
-            github.com/local-hosting/twinfile/tree/main/packages/twinfile
+          <a href="https://github.com/twinfile/twinfile/tree/main/packages/twinfile">
+            github.com/twinfile/twinfile/tree/main/packages/twinfile
           </a>
           ). The site copies the files in at build time.
         </p>
