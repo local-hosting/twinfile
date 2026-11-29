@@ -16,9 +16,9 @@ function resolveRiverPackRoot(): string | undefined {
   const twinRoot = resolveTwinfileRoot(pkgRoot);
   const repoRoot = join(twinRoot, '..', '..');
   const candidates = [
-    join(repoRoot, '..', '..', 'doppler-group', 'river-twinfile'),
-    join(repoRoot, 'doppler-group', 'river-twinfile'),
-    join(twinRoot, '..', '..', '..', '..', 'doppler-group', 'river-twinfile'),
+    join(repoRoot, '..', '..', 'river-twinfile'),
+    join(repoRoot, 'river-twinfile'),
+    join(twinRoot, '..', '..', '..', '..', 'river-twinfile'),
   ];
   for (const dir of candidates) {
     if (existsSync(join(dir, 'story', 'tennessee-river-operations'))) return resolve(dir);

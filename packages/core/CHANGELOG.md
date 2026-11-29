@@ -14,7 +14,7 @@
 - **`queryPath`** / MCP **`place.path`**: shortest walk on open openings and routes, or spaces reachable from a role; `step_free` drops stairs
 - **`twin serve --stdio`** speaks MCP JSON-RPC (`initialize`, `tools/list`, `tools/call`, `resources/list`, `resources/read`) for one place directory, including `twin://place`, `twin://layers`, `twin://place/{collection}/{id}`, and `twin://runs/{run}`
 - MCP **`place_init`** scaffolds a place with the same path as `twin init place --geotype`, either in the served directory or in another `dir`, without replacing the place the server is reading
-- Pin **`@local-hosting/twinfile-bridge@0.1.1`** — unified built-in package ([`twinfile/bridge`](https://github.com/twinfile/bridge))
+- Pin **`@local-hosting/twinfile-bridge@0.1.1`** — unified built-in package ([`local-hosting/twinfile (packages/bridge)`](https://github.com/local-hosting/twinfile/tree/main/packages/bridge))
 - **`importExternal` / `exportExternal`** moved to `@local-hosting/twinfile-bridge`; `twin import|export --bridge <npm:…>` ([RFC 0006](../spec/rfcs/0006-bridge-plugins.md))
 - Importers follow [`spec/conf/crosswalk.yaml`](../spec/conf/crosswalk.yaml): GTFS `pathways.txt` becomes `routes`, station coordinates become `location`, Brick IRIs land on `brick`, and SOSA `madeBySensor` / `hasFeatureOfInterest` land on `device_id` / `observes`
 - **`pullFeedRows`** (`twin feed pull`) writes SensorThings and NGSI-LD readings into the JSON Lines file a replay scenario already points at
@@ -53,6 +53,6 @@ First public reference implementation aligned with `@local-hosting/twinfile` **1
 - OCI pack and registry **push** / **pull** (`ghcr.io/local-hosting/twinfile/…`) per RFC 0002
 - **`twin`** CLI: `check`, `build`, `pack`, `push`, `pull`, `ref resolve|validate`
 - Place catalog URIs and **`resolvePlaceMounts`** / **`resolvePlaceMount`** for host venue wiring
-- Conformance runner for spec `conf/` vectors; CI checks against `twinfile/examples`
+- Conformance runner for spec `conf/` vectors; CI checks against `local-hosting/twinfile (examples)`
 
 Not in 0.1.0: hydraulic/replay runners, MCP, viewer, plane repo slimming. Venue layout: **`resolvePlaceMount`** in core; archived venue repo repo — [migration](../../spec/doc/migration/archived-venue-to-place.md).
