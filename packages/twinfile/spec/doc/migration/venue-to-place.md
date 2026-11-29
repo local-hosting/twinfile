@@ -1,6 +1,6 @@
 # Archived venue YAML → Twinfile place units
 
-**Status:** The old [`twinfile/vlm`](https://github.com/twinfile/vlm) GitHub repo is **archived** (read-only). Do not add dependencies on `@twinfile/vlm` npm.
+**Status:** The old [`archived legacy VLM migrator`](https://github.com/local-hosting/twinfile/tree/main/packages/twinfile/spec/doc/migration) GitHub repo is **archived** (read-only). Do not add dependencies on `@twinfile/vlm` npm.
 
 The archived repo described one venue layout for product/story mounts. Twinfile 1 **place** units are the normative source; experience models should reference them with a **Twinfile ref** (`twinfile/shop:1.0.0` or pinned OCI digest).
 

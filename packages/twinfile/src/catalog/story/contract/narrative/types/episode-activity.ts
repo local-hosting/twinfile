@@ -1,7 +1,7 @@
 import type { EpisodePhaseId } from './episode-arc.js';
 
 /**
- * Activity kinds aligned with doppler `ActivityKind` — simulation hosts map 1:1 when patching
+ * Activity kinds aligned with host `ActivityKind` — simulation runtimes map 1:1 when patching
  * persona calendars.
  */
 export type EpisodeActivityKind =
@@ -15,7 +15,7 @@ export type EpisodeActivityKind =
   | 'service'
   | 'rest';
 
-/** One scheduled block on a simulation day — doppler `ActivityBlock` compatible shape. */
+/** One scheduled block on a simulation day — host `ActivityBlock` compatible shape. */
 export type EpisodeScheduledActivity = {
   id: string;
   kind: EpisodeActivityKind;
@@ -26,7 +26,7 @@ export type EpisodeScheduledActivity = {
   journeyPhaseId?: EpisodePhaseId;
   jobId?: string;
   label?: string;
-  /** Place catalog id — doppler `placeOpportunityId` / fleet slug host mapping. */
+  /** Place catalog id — host `placeOpportunityId` / fleet slug mapping. */
   placeOpportunityId?: string;
   placeRef?: string;
   spaceId?: string;

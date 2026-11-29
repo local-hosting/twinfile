@@ -97,5 +97,5 @@ When porting concepts from legacy host personas or other simulators:
 ## Related
 
 - [Integration — open vs host](../pack/integration.md)
-- [Live controls vs offline runs](https://github.com/twinfile/twinfile.org/blob/main/src/app/events/page.mdx) (twinfile.org)
+- [Live controls vs offline runs](https://github.com/local-hosting/twinfile (packages/site)/blob/main/src/app/events/page.mdx) (twinfile.org)
 - RFC [0003 — Time](../../rfcs/0003-time.md)

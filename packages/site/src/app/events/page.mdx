@@ -11,7 +11,7 @@ Unit kinds are `place`, `event`, and `scenario`. A scenario copies the events it
 
 ## Shared events {{ anchor: false }}
 
-Fourteen shared event units ship in the private [`@local-hosting/twinfile-simulator`](https://github.com/twinfile/simulator) catalog. A place opts in through the role tags it carries or a local plan. The event declares `phases` and the roles it `expects`. Hazard label → unit mapping: [`hazard-catalog.yaml`](https://github.com/twinfile/spec/blob/main/conf/hazard-catalog.yaml). Lantern-style map pins: [`hr-marker-crosswalk.yaml`](https://github.com/twinfile/spec/blob/main/conf/hr-marker-crosswalk.yaml).
+Fourteen shared event units ship in the private [`@local-hosting/twinfile-simulator`](https://github.com/local-hosting/twinfile/tree/main/packages/twinfile#simulator) catalog. A place opts in through the role tags it carries or a local plan. The event declares `phases` and the roles it `expects`. Hazard label → unit mapping: [`hazard-catalog.yaml`](https://github.com/local-hosting/twinfile/blob/main/packages/twinfile/spec/conf/hazard-catalog.yaml). Lantern-style map pins: [`hr-marker-crosswalk.yaml`](https://github.com/local-hosting/twinfile/blob/main/packages/twinfile/spec/conf/hr-marker-crosswalk.yaml).
 
 `twinfile/severe-weather:1.0.0`:
 
@@ -55,11 +55,11 @@ expects:
 
 Your `bindings/*.yaml` maps those role names to space and opening ids on this site. See [Author a place](/author#plans).
 
-**Relief vertical slice:** [`twinfile/arena:1.2.0`](https://github.com/twinfile/twinfile/blob/main/examples/arena/) with declarative `ext.shelter_resource` on concourse assets and scenario `flood-shelter-standup` (shelter capacity vs stock on the built place).
+**Relief vertical slice:** [`twinfile/arena:1.2.0`](https://github.com/local-hosting/twinfile/blob/main/packages/twinfile/src/catalog/place/examples/arena/) with declarative `ext.shelter_resource` on concourse assets and scenario `flood-shelter-standup` (shelter capacity vs stock on the built place).
 
 ## Live controls vs offline runs {{ anchor: false }}
 
-On a built **place**, `image.meta.placeType.controls` is the button surface (`signal:trigger` / event pulses). Prefer that in product UI — not a separate Twinfile per button. The host **player** advances **`clock:`** and publishes the same IN messages as those buttons (patch module bus). **`use.runner`** stays the offline **ENTRYPOINT** for `twin run`, frozen verify, and **`question:`** answers (JSON Lines stdout) — same timeline, different sink ([world time](https://github.com/twinfile/spec/blob/main/doc/glossary.md#world-time-clock-timeline-player-runner)).
+On a built **place**, `image.meta.placeType.controls` is the button surface (`signal:trigger` / event pulses). Prefer that in product UI — not a separate Twinfile per button. The host **player** advances **`clock:`** and publishes the same IN messages as those buttons (patch module bus). **`use.runner`** stays the offline **ENTRYPOINT** for `twin run`, frozen verify, and **`question:`** answers (JSON Lines stdout) — same timeline, different sink ([world time](https://github.com/local-hosting/twinfile/blob/main/packages/twinfile/doc/glossary.md#world-time-clock-timeline-player-runner)).
 
 ## A scene run {{ anchor: false }}
 
@@ -86,4 +86,4 @@ The `shelter-at-cap` scene in `story/examples/shop-visit/shop-visit.twin.yaml` (
 twin run story/examples/shop-visit#shelter-at-cap
 ```
 
-Compose order is place, then events, plan bindings, scenario patches, and `args:` ([composition](https://github.com/twinfile/spec/blob/main/doc/build/composition.md)).
+Compose order is place, then events, plan bindings, scenario patches, and `args:` ([composition](https://github.com/local-hosting/twinfile/blob/main/packages/twinfile/doc/build/composition.md)).
