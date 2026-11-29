@@ -7,50 +7,35 @@ on:
 
 permissions:
   contents: read
+  packages: read
 
 jobs:
   twinfile:
     runs-on: ubuntu-latest
     env:
       NODE_AUTH_TOKEN: ${{ secrets.TF_PACKAGES_TOKEN }}
+      YARN_NPM_AUTH_TOKEN: ${{ secrets.TF_PACKAGES_TOKEN }}
     steps:
       - uses: actions/checkout@v4
-
-      - name: Clone sibling repositories (portal/link deps)
-        env:
-          GH_TOKEN: ${{ secrets.TF_PACKAGES_TOKEN }}
-        run: |
-          set -euo pipefail
-          if [ -z "${GH_TOKEN}" ]; then
-            echo "::error::Repo secret TF_PACKAGES_TOKEN is required (PAT with repo read on local-hosting/geotypes, geokit). See .github/README.md"
-            exit 1
-          fi
-          work_root="$(dirname "$(dirname "$GITHUB_WORKSPACE")")"
-          stack_root="${work_root}/local-hosting"
-          mkdir -p "${stack_root}"
-          for repo in geotypes geokit; do
-            git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/local-hosting/${repo}.git" "${stack_root}/${repo}"
-          done
-          if ! git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/local-hosting/river-twinfile.git" "${stack_root}/river-twinfile"; then
-            echo "::warning::river-twinfile clone failed — overlay integration tests will skip"
-          fi
-          mkdir -p "${work_root}/westlane"
-          git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/westlane/isocanvas.git" "${work_root}/westlane/isocanvas"
 
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+          registry-url: https://npm.pkg.github.com
+          scope: '@local-hosting'
 
-      - run: corepack enable && corepack prepare yarn@4.9.2 --activate
-
-      - name: Install and build geotypes
-        working-directory: ../../local-hosting/geotypes
+      - name: Configure package registries
         run: |
-          corepack prepare yarn@4.9.2 --activate
-          yarn install --no-immutable
-          yarn build
+          perl -pe 's/\$\{NODE_AUTH_TOKEN\}/$ENV{NODE_AUTH_TOKEN}/g' .npmrc.example > .npmrc
+          export YARN_NPM_AUTH_TOKEN="$NODE_AUTH_TOKEN"
+          corepack enable && corepack prepare yarn@4.9.2 --activate
+          yarn config set 'npmRegistries["https://npm.pkg.github.com"].npmAuthToken' "$NODE_AUTH_TOKEN"
+          yarn config set 'npmRegistries["https://npm.pkg.github.com"].npmAlwaysAuth' true
 
-      - run: yarn install --no-immutable
+      - name: Install dependencies
+        run: yarn install --immutable
+        env:
+          NPM_CONFIG_ALWAYS_AUTH: "true"
 
       - name: Verify tracked src/build trees (gitignore regression guard)
         run: |

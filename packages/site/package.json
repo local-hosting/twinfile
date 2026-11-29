@@ -7,7 +7,7 @@
   "description": "twinfile.org — Twinfile documentation",
   "repository": {
     "type": "git",
-    "url": "https://github.com/local-hosting/twinfile.git",
+    "url": "https://github.com/twinfile/twinfile.git",
     "directory": "packages/site"
   },
   "scripts": {
@@ -20,9 +20,9 @@
   "browserslist": "defaults, not ie <= 11",
   "dependencies": {
     "@algolia/autocomplete-core": "^1.19.2",
-    "@local-hosting/twinfile": "workspace:packages/twinfile",
     "@headlessui/react": "^2.2.6",
-    "@local-hosting/geokit": "link:../../../../local-hosting/geokit",
+    "@local-hosting/geokit": "npm:0.4.13",
+    "@local-hosting/twinfile": "workspace:packages/twinfile",
     "@mdx-js/loader": "^3.1.0",
     "@mdx-js/react": "^3.1.0",
     "@next/mdx": "16.1.6",

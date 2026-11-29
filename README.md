@@ -1,6 +1,6 @@
 # Twinfile
 
-**local-hosting/twinfile** — one monorepo for the Twinfile open stack: **four twin types** (**place, resource, character, story**). Scene **runs** are inline `run:` blocks on `story.scenes[]` in `catalog/story/examples/`; the **player** (`packages/simulator`) executes stories.
+**github.com/twinfile/twinfile** — one monorepo for the Twinfile open stack: **four twin types** (**place, resource, character, story**). Scene **runs** are inline `run:` blocks on `story.scenes[]` in `catalog/story/examples/`; the **player** (`packages/simulator`) executes stories.
 
 **Twinfile** is a Dockerfile-style recipe for a place you can build, pin, publish, and talk to — without a closed host to author or validate units.
 
@@ -22,12 +22,13 @@ twinfile/
 
 Layout: [`catalog/README.md`](catalog/README.md). Agent map: [`AGENTS.md`](AGENTS.md).
 
-Sibling repos (portal deps): **`../geotypes`**, **`../../local-hosting/geokit`**, **`../../local-hosting/geokit-swift`**, **`../frameworks`**.
+Copy [`.npmrc.example`](.npmrc.example), export **`NODE_AUTH_TOKEN`** (PAT with `read:packages`) for **`@local-hosting/*`** / **`@twinfile/*`** on GitHub Packages, then `yarn install`. **`@local-hosting/logger`** is **public on [npmjs](https://www.npmjs.com/package/@local-hosting/logger)** (no token). **`@local-hosting/geokit`** is **public on [npmjs](https://www.npmjs.com/package/@local-hosting/geokit)** (no token) ([`local-hosting/logger`](https://github.com/local-hosting/logger), [`local-hosting/geokit`](https://github.com/local-hosting/geokit)). See [github-packages.md](packages/twinfile/spec/doc/gov/github-packages.md).
 
 ## Quick start
 
 ```bash
-cd ~/Documents/GitHub/local-hosting/twinfile
+cd twinfile   # repository root
+export NODE_AUTH_TOKEN=...   # GitHub Packages read
 yarn install
 yarn run check:twinfile
 yarn workbench    # golden catalog → http://localhost:4173
@@ -49,7 +50,8 @@ Resolve example places in code:
 ```ts
 import { resolveExamplePlace, listExamplePlaceRefs, buildTwinfile } from '@local-hosting/twinfile-core';
 
-const root = process.env.TF_TWINFILE_ROOT ?? '/path/to/twinfile';
+const root = process.env.TF_TWINFILE_ROOT;
+if (!root) throw new Error('Set TF_TWINFILE_ROOT to the twinfile monorepo root');
 const examplesRoot = `${root}/catalog/place/examples`;
 const place = resolveExamplePlace('twinfile/shop:0.2.0', { examplesRoot });
 const built = await buildTwinfile(place.rootDir, { examplesRoot });
@@ -67,7 +69,7 @@ Hygiene: `yarn hygiene` (`packages/tooling/scripts/repo-hygiene.mjs`).
 
 See [`packages/site/STACK.md`](packages/site/STACK.md) and [`packages/site/ROADMAP.md`](packages/site/ROADMAP.md). CI: [`.github/README.md`](.github/README.md).
 
-**Published docs:** [twinfile.org](https://twinfile.org) — app at [`packages/site/`](packages/site/) (`yarn workspace @local-hosting/twinfile-docs dev`). Accord Labs site: [`../accord-labs/accord.fm`](../accord-labs/accord.fm) (`cd ../accord-labs/accord.fm && yarn dev`).
+**Published docs:** [twinfile.org](https://twinfile.org) — app at [`packages/site/`](packages/site/) (`yarn workspace @local-hosting/twinfile-docs dev`). Accord Labs marketing site: [accord.fm](https://accord.fm) ([`accord-labs/accord.fm`](https://github.com/accord-labs/accord.fm)).
 
 ## Where this stack sits
 

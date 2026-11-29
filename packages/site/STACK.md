@@ -20,7 +20,7 @@ examples (golden catalog) + @local-hosting/twinfile/simulator (events / viewer)
 
 | URL | GitHub | Role |
 | --- | --- | --- |
-| [twinfile.org](https://twinfile.org) | [`packages/site/`](.) in `local-hosting/twinfile` | Guides and JSON Schema URLs |
+| [twinfile.org](https://twinfile.org) | [`packages/site/`](.) in [`twinfile/twinfile`](https://github.com/twinfile/twinfile) | Guides and JSON Schema URLs |
 | [accord.fm](https://accord.fm) | `accord-labs/accord.fm` | Accord Labs — local-first AI |
 
 CLI static output (disclose HTML, viewer) shares CSS via [`src/styles/twinfile-output.css`](src/styles/twinfile-output.css) when `@local-hosting/twinfile` is checked out beside this tree.
@@ -29,4 +29,4 @@ CLI static output (disclose HTML, viewer) shares CSS via [`src/styles/twinfile-o
 
 - Closed-host persistence imports (see `core/scripts/check-open-standard.mjs`)
 - Six-plane product compose (place mounts, grade strategy planes)
-- Automated venue YAML→place migrator (repo [archived](https://github.com/local-hosting/twinfile/tree/main/packages/twinfile/spec/doc/migration); hand port via [archived-venue-to-place](../twinfile/spec/doc/migration/venue-to-place.md))
+- Automated venue YAML→place migrator (repo [archived](https://github.com/twinfile/twinfile/tree/main/packages/twinfile/spec/doc/migration); hand port via [archived-venue-to-place](../twinfile/spec/doc/migration/venue-to-place.md))

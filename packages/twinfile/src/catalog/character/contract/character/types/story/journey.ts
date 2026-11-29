@@ -62,7 +62,7 @@ export type JourneyPhase = {
   moments?: JourneyMoment[];
 };
 
-/** @deprecated Author `arcTemplate` and `scenes` on {@link https://github.com/local-hosting/twinfile/tree/main/packages/twinfile `@local-hosting/twinfile/story/narrative`} instead. */
+/** @deprecated Author `arcTemplate` and `scenes` on {@link https://github.com/twinfile/twinfile/tree/main/packages/twinfile `@local-hosting/twinfile/story/narrative`} instead. */
 export type JourneyNarrativeArcBeat = {
   phaseId?: string;
   momentId?: string;

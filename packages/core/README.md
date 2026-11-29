@@ -1,6 +1,6 @@
 # @local-hosting/twinfile-core
 
-Reference implementation of [@local-hosting/twinfile](https://github.com/local-hosting/twinfile/tree/main/packages/twinfile) **1.0.0-draft.1**. Vendor-neutral: pinned JSON Schema validation, merge, contract checks, digests, OCI units, and the `twin` CLI.
+Reference implementation of [@local-hosting/twinfile](https://github.com/twinfile/twinfile/tree/main/packages/twinfile) **1.0.0-draft.1**. Vendor-neutral: pinned JSON Schema validation, merge, contract checks, digests, OCI units, and the `twin` CLI.
 
 ## Install (GitHub Packages)
 
