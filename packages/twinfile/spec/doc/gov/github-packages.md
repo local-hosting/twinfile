@@ -1,30 +1,27 @@
-# Private GitHub Packages (`@twinfile/*`)
+# GitHub Packages
 
-Repos in the **twinfile** org are **private**. npm artifacts publish to **GitHub Packages** with **`access: restricted`** (org-only), not the public npm registry.
+## Twinfile org (`@twinfile/*`, `@local-hosting/twinfile`)
 
-## Local development
+Repos in the **twinfile** GitHub org publish npm artifacts to **GitHub Packages** (`access: restricted` where private). Consumers use semver installs — not sibling git checkouts — with registry auth (see repo [`.npmrc.example`](../../../../../.npmrc.example)).
 
-Use a sibling checkout (no registry auth required):
+Target layout (when split across repos):
 
 ```text
-twinfile/
-  spec/
-  core/      → package.json: "@local-hosting/twinfile": "file:../spec"
-  examples/
+twinfile/spec    → @twinfile/spec (or @local-hosting/twinfile)
+twinfile/core    → @twinfile/core
 ```
 
-Run `yarn install` and `yarn check` from each repo (or from the monorepo root with workspaces).
+This monorepo still bundles workspaces until those repos exist; **`yarn install`** at the root uses GitHub Packages for external deps.
 
-## CI in `core` and `examples`
+## External open source (not twinfile org)
 
-Workflows check out **`twinfile/spec`** as a sibling directory (`../spec`) so `file:../spec` works without registry auth. The **spec** repo must allow org-wide workflow access:
+| Package | Registry |
+| --- | --- |
+| [`@local-hosting/geotypes`](https://github.com/local-hosting/geotypes) | GitHub Packages (external OSS) |
+| [`@local-hosting/geokit`](https://github.com/local-hosting/geokit) | **npmjs.com** (public) |
+| [`@local-hosting/logger`](https://github.com/local-hosting/logger) | **npmjs.com** (public) |
 
-```bash
-gh api -X PUT repos/twinfile/spec/actions/permissions/access \
-  --input '{"access_level":"organization"}'
-```
-
-Optional: install **`@local-hosting/twinfile`** from GitHub Packages in other projects (see below). Cross-repo **Actions** installs need package → repository access in package settings if you use the registry in CI instead of checkout.
+Twinfile does not run geotypes’ repo checks inside **`yarn check:twinfile`** — only the installed package.
 
 ## Publishing
 

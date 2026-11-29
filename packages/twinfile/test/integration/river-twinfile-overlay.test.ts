@@ -5,24 +5,11 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 
 import { buildTwinfile } from '@local-hosting/twinfile/place';
-import { loadTwinfile, resolveAuditExamplesRoot, resolveTwinfileRoot, sceneAddress } from '@local-hosting/twinfile';
-
-const pkgRoot = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
+import { loadTwinfile, resolveAuditExamplesRoot, sceneAddress } from '@local-hosting/twinfile';
 
 function resolveRiverPackRoot(): string | undefined {
   const fromEnv = process.env.TF_RIVER_TWINFILE_ROOT?.trim();
   if (fromEnv && existsSync(fromEnv)) return resolve(fromEnv);
-
-  const twinRoot = resolveTwinfileRoot(pkgRoot);
-  const repoRoot = join(twinRoot, '..', '..');
-  const candidates = [
-    join(repoRoot, '..', '..', 'river-twinfile'),
-    join(repoRoot, 'river-twinfile'),
-    join(twinRoot, '..', '..', '..', '..', 'river-twinfile'),
-  ];
-  for (const dir of candidates) {
-    if (existsSync(join(dir, 'story', 'tennessee-river-operations'))) return resolve(dir);
-  }
   return undefined;
 }
 

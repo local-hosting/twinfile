@@ -1,0 +1,6 @@
+@local-hosting:registry=https://npm.pkg.github.com
+@local-hosting/geokit:registry=https://registry.npmjs.org/
+@twinfile:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}
+
+# geokit is public on npmjs; other @local-hosting/* use GitHub Packages (see .yarnrc.yml).

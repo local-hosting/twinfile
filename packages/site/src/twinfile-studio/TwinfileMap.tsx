@@ -132,7 +132,7 @@ export function TwinfileMap({
             className: 'twinfile-editor__map-hint',
             style: mapHintStyle,
           },
-          'Map needs MAPTILER_KEY in geokit/.env (set GEOKIT_MAP_API_KEY or MAPTILER_KEY).',
+          'Map needs MAPTILER_KEY (site .env, local-hosting/geokit/.env via TF_GEOKIT_ROOT, or GEOKIT_MAP_API_KEY).',
         )
       : !geokitReady
         ? createElement('p', { className: 'twinfile-editor__map-hint', style: mapHintStyle }, 'Loading map…')

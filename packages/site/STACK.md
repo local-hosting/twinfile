@@ -20,7 +20,7 @@ examples (golden catalog) + @local-hosting/twinfile/simulator (events / viewer)
 
 | URL | GitHub | Role |
 | --- | --- | --- |
-| [twinfile.org](https://twinfile.org) | [`packages/site/`](.) in `local-hosting/twinfile` | Guides and JSON Schema URLs |
+| [twinfile.org](https://twinfile.org) | [`packages/site/`](.) in [`twinfile/twinfile`](https://github.com/twinfile/twinfile) | Guides and JSON Schema URLs |
 | [accord.fm](https://accord.fm) | `accord-labs/accord.fm` | Accord Labs — local-first AI |
 
 CLI static output (disclose HTML, viewer) shares CSS via [`src/styles/twinfile-output.css`](src/styles/twinfile-output.css) when `@local-hosting/twinfile` is checked out beside this tree.
