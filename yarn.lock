@@ -1004,9 +1004,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@local-hosting/geokit@npm:0.4.11":
-  version: 0.4.11
-  resolution: "@local-hosting/geokit@npm:0.4.11"
+"@local-hosting/geokit@npm:0.4.13":
+  version: 0.4.13
+  resolution: "@local-hosting/geokit@npm:0.4.13"
   dependencies:
     "@maptiler/sdk": "npm:5.0.0"
     "@protomaps/basemaps": "npm:^5.7.2"
@@ -1044,7 +1044,7 @@ __metadata:
     topojson-simplify: "npm:^3.0.3"
   peerDependencies:
     "@local-hosting/logger": ^0.1.10
-  checksum: 10c0/55186eceb8d765e7bb5840057839fa08e8e3a3dd6ea1143489384379316370802e36f80675ae4973e0af6ca93d5b4c1fc29d388f1b114bb4e7583567abdefa27
+  checksum: 10c0/b11d4c77a5a30f8ed340271bcdec1432f217f5c2e04619d6b5359cb29df4df71d0aa87eb4c1951021d76f0a1df786bc9129e13d367c6403bf7193bca67df693d
   languageName: node
   linkType: hard
 
@@ -1064,7 +1064,7 @@ __metadata:
   dependencies:
     "@algolia/autocomplete-core": "npm:^1.19.2"
     "@headlessui/react": "npm:^2.2.6"
-    "@local-hosting/geokit": "npm:0.4.11"
+    "@local-hosting/geokit": "npm:0.4.13"
     "@local-hosting/twinfile": "workspace:packages/twinfile"
     "@mdx-js/loader": "npm:^3.1.0"
     "@mdx-js/react": "npm:^3.1.0"
