@@ -29,4 +29,4 @@ CLI static output (disclose HTML, viewer) shares CSS via [`src/styles/twinfile-o
 
 - Closed-host persistence imports (see `core/scripts/check-open-standard.mjs`)
 - Six-plane product compose (place mounts, grade strategy planes)
-- Automated venue YAML→place migrator (repo [archived](https://github.com/local-hosting/twinfile/tree/main/packages/twinfile/spec/doc/migration); hand port via [archived-venue-to-place](../twinfile/spec/doc/migration/venue-to-place.md))
+- Automated venue YAML→place migrator (repo [archived](https://github.com/twinfile/twinfile/tree/main/packages/twinfile/spec/doc/migration); hand port via [archived-venue-to-place](../twinfile/spec/doc/migration/venue-to-place.md))

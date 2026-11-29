@@ -4,8 +4,8 @@
 
 ## Shipped in git
 
-- Tag **`v0.1.0`** on [`packages/core`](https://github.com/local-hosting/twinfile/tree/main/packages/core) (`e1931ef` + publish fixes)
-- Tag **`v1.0.0-draft.1`** on [`packages/twinfile`](https://github.com/local-hosting/twinfile/tree/main/packages/twinfile) (npm package already on GitHub Packages if publish returned 409)
+- Tag **`v0.1.0`** on [`packages/core`](https://github.com/twinfile/twinfile/tree/main/packages/core) (`e1931ef` + publish fixes)
+- Tag **`v1.0.0-draft.1`** on [`packages/twinfile`](https://github.com/twinfile/twinfile/tree/main/packages/twinfile) (npm package already on GitHub Packages if publish returned 409)
 - [CHANGELOG.md](../CHANGELOG.md) for `@local-hosting/twinfile-core@0.1.0`
 
 ## One-time CI / publish setup (org)
