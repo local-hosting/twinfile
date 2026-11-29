@@ -20,10 +20,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-          registry-url: https://npm.pkg.github.com
-          scope: '@local-hosting'
 
-      - run: corepack enable && corepack prepare yarn@4.9.2 --activate
+      - name: Configure package registries
+        run: |
+          cp .npmrc.example .npmrc
+          corepack enable && corepack prepare yarn@4.9.2 --activate
 
       - run: yarn install --immutable
 
