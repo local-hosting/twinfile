@@ -57,7 +57,7 @@ const STEPS = [
   {
     id: 'vitest',
     run: () => {
-      const riverDefault = join(root, '..', '..', 'doppler-group', 'river-twinfile')
+      const riverDefault = join(root, '..', '..', 'river-twinfile')
       const riverRoot = process.env.TF_RIVER_TWINFILE_ROOT?.trim() || riverDefault
       return spawnSync(
         'npx',

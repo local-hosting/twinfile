@@ -49,7 +49,7 @@ function activityBlockFromScheduleEntry(input: {
 
 export type BuildEpisodeActivityCalendarInput = {
   episodeArc: EpisodeArcV1;
-  /** Persona or subject id — doppler `DailyActivitySchedule.subjectId`. */
+  /** Persona or subject id — host `DailyActivitySchedule.subjectId`. */
   subjectId: string;
   touchpointCatalog?: StoryTouchpointCatalog;
   touchpointIndex?: TouchpointIndex;
@@ -57,7 +57,7 @@ export type BuildEpisodeActivityCalendarInput = {
   includeEmptyDays?: boolean;
 };
 
-/** Map compiled {@link EpisodeArcV1} to doppler-compatible daily activity blocks. */
+/** Map compiled {@link EpisodeArcV1} to host-schedule-compatible daily activity blocks. */
 export function buildEpisodeActivityCalendar(
   input: BuildEpisodeActivityCalendarInput,
 ): EpisodeActivityCalendar {

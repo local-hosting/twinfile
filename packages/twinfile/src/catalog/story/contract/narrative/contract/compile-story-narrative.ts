@@ -20,7 +20,7 @@ export type CompileStoryInput = {
   journeyPace?: string;
   characterContext?: StoryCharacterContext;
   placeMounts?: readonly PlaceMount[];
-  /** Persona subject id — when set, compile stores doppler-shaped activity calendar on result metadata. */
+  /** Persona subject id — when set, compile stores host-schedule-shaped activity calendar on result metadata. */
   subjectId?: string;
   random?: () => number;
   knownCharacterIds?: readonly string[];

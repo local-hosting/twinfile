@@ -56,7 +56,7 @@ describe('generateEpisodeCalendar', () => {
     expect(result.episodeArc.objectiveTouchpointIds).toEqual(['tp:1', 'tp:2']);
   });
 
-  it('emits doppler-shaped activity calendar when subjectId is set', () => {
+  it('emits host-schedule-shaped activity calendar when subjectId is set', () => {
     const catalog = touchpointCatalogFromWire({
       touchpoints: [
         { id: 'touchpoint:pre', label: 'Open app', locus: 'digital', journeyPhase: 'pre-visit' },
