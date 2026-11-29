@@ -1,5 +1,5 @@
 # Route by package — do not set @local-hosting:registry to GitHub for the whole scope.
-@local-hosting/geotypes:registry=https://registry.npmjs.org/
+@local-hosting/geotypes:registry=https://npm.pkg.github.com/
 @local-hosting/geokit:registry=https://registry.npmjs.org/
 @local-hosting/logger:registry=https://registry.npmjs.org/
 @twinfile:registry=https://npm.pkg.github.com
