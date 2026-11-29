@@ -38,4 +38,4 @@ Maintainer index (not published on twinfile.org). Public stack: [`STACK.md`](STA
 
 ## Out of scope
 
-**Registry deps:** GitHub Packages — **`@westlane/pino-blanc`**, **`@local-hosting/geokit`** (public), **`@local-hosting/geotypes`** (scoped).
+**Registry deps:** **npmjs** — **`@local-hosting/logger`**, **`@local-hosting/geokit`**; GitHub Packages — **`@local-hosting/geotypes`** (scoped).

@@ -22,7 +22,7 @@ twinfile/
 
 Layout: [`catalog/README.md`](catalog/README.md). Agent map: [`AGENTS.md`](AGENTS.md).
 
-Copy [`.npmrc.example`](.npmrc.example), export **`NODE_AUTH_TOKEN`** (PAT with `read:packages`), then `yarn install`. **`@westlane/pino-blanc`** and **`@local-hosting/geokit`** are **public** on GitHub Packages ([`westlane/pino-blanc`](https://github.com/westlane/pino-blanc), [`local-hosting/geokit`](https://github.com/local-hosting/geokit)). Twinfile packages and **`@local-hosting/geotypes`** use the same registry ([github-packages.md](packages/twinfile/spec/doc/gov/github-packages.md)).
+Copy [`.npmrc.example`](.npmrc.example), export **`NODE_AUTH_TOKEN`** (PAT with `read:packages`) for **`@local-hosting/*`** / **`@twinfile/*`** on GitHub Packages, then `yarn install`. **`@local-hosting/logger`** is **public on [npmjs](https://www.npmjs.com/package/@local-hosting/logger)** (no token). **`@local-hosting/geokit`** is **public on [npmjs](https://www.npmjs.com/package/@local-hosting/geokit)** (no token) ([`local-hosting/logger`](https://github.com/local-hosting/logger), [`local-hosting/geokit`](https://github.com/local-hosting/geokit)). See [github-packages.md](packages/twinfile/spec/doc/gov/github-packages.md).
 
 ## Quick start
 

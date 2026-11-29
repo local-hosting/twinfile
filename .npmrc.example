@@ -1,6 +1,5 @@
 @local-hosting:registry=https://npm.pkg.github.com
-@westlane:registry=https://npm.pkg.github.com
 @twinfile:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}
 
-# Public GitHub Packages (@westlane/pino-blanc, @local-hosting/geokit) still use NODE_AUTH_TOKEN in Yarn 4.
+# @local-hosting/logger and @local-hosting/geokit resolve from npmjs via package.json resolutions (no token).

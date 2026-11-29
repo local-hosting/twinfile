@@ -18,8 +18,8 @@ This monorepo still bundles workspaces until those repos exist; **`yarn install`
 | Package | Registry |
 | --- | --- |
 | [`@local-hosting/geotypes`](https://github.com/local-hosting/geotypes) | GitHub Packages (external OSS) |
-| [`@local-hosting/geokit`](https://github.com/local-hosting/geokit) | GitHub Packages (**public** visibility) |
-| [`@westlane/pino-blanc`](https://github.com/westlane/pino-blanc) | GitHub Packages (**public** visibility) |
+| [`@local-hosting/geokit`](https://github.com/local-hosting/geokit) | **npmjs.com** (public) |
+| [`@local-hosting/logger`](https://github.com/local-hosting/logger) | **npmjs.com** (public) |
 
 Twinfile does not run geotypes’ repo checks inside **`yarn check:twinfile`** — only the installed package.
 

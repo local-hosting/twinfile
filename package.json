@@ -6,6 +6,10 @@
     "url": "https://github.com/twinfile/twinfile.git"
   },
   "packageManager": "yarn@4.9.2",
+  "resolutions": {
+    "@local-hosting/geokit": "npm:^0.4.8",
+    "@local-hosting/logger": "npm:^0.1.8"
+  },
   "workspaces": [
     "packages/twinfile",
     "packages/tooling",

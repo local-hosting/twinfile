@@ -1006,7 +1006,7 @@ __metadata:
 
 "@local-hosting/geokit@npm:^0.4.8":
   version: 0.4.8
-  resolution: "@local-hosting/geokit@npm:0.4.8::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40local-hosting%2Fgeokit%2F0.4.8%2Fb1339d08d0debb7c3fe395a0dc8da346bf7149ff"
+  resolution: "@local-hosting/geokit@npm:0.4.8::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40local-hosting%2Fgeokit%2F-%2Fgeokit-0.4.8.tgz"
   dependencies:
     "@maptiler/sdk": "npm:3.10.2"
     "@protomaps/basemaps": "npm:^5.7.2"
@@ -1043,8 +1043,8 @@ __metadata:
     topojson-server: "npm:^3.0.1"
     topojson-simplify: "npm:^3.0.3"
   peerDependencies:
-    "@westlane/pino-blanc": ^0.1.7
-  checksum: 10c0/00ea58e35bc31c10bdc036d9b1aa9632599015808d3c032c354f91c2166047a2df03020cf388c216e6c54ce6aaf0d758cbdddac9245db72339dd0e87641fcd14
+    "@local-hosting/logger": ^0.1.8
+  checksum: 10c0/6a00f4aca5875e2ec78a3f2b2c2ce1630304f7be94dc62e8a73d6ee2961252a2ba053f9ddaeaccd3fdc167f4747e4ee38dfaa869d2dd6f701f0025a4046bf863
   languageName: node
   linkType: hard
 
@@ -1058,6 +1058,27 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@local-hosting/logger@npm:^0.1.8":
+  version: 0.1.8
+  resolution: "@local-hosting/logger@npm:0.1.8"
+  dependencies:
+    js-yaml: "npm:^5.4.3"
+    pino: "npm:^9.14.0"
+  peerDependencies:
+    react: ">=18"
+    svelte: ">=4"
+    vue: ">=3.3"
+  peerDependenciesMeta:
+    react:
+      optional: true
+    svelte:
+      optional: true
+    vue:
+      optional: true
+  checksum: 10c0/9048e436f16068c2687c44000da1e832123d64216627aa5ee8af99f9b3e0397e55e2b25afdb30667afe89a2af9ee64b6af77c41dd91ed75dd5e8f366dc21a327
+  languageName: node
+  linkType: hard
+
 "@local-hosting/twinfile-docs@workspace:packages/site":
   version: 0.0.0-use.local
   resolution: "@local-hosting/twinfile-docs@workspace:packages/site"
@@ -1065,6 +1086,7 @@ __metadata:
     "@algolia/autocomplete-core": "npm:^1.19.2"
     "@headlessui/react": "npm:^2.2.6"
     "@local-hosting/geokit": "npm:^0.4.8"
+    "@local-hosting/logger": "npm:^0.1.8"
     "@local-hosting/twinfile": "workspace:packages/twinfile"
     "@mdx-js/loader": "npm:^3.1.0"
     "@mdx-js/react": "npm:^3.1.0"
@@ -1077,7 +1099,6 @@ __metadata:
     "@types/react": "npm:19.2.14"
     "@types/react-dom": "npm:19.2.3"
     "@types/react-highlight-words": "npm:^0.20.0"
-    "@westlane/pino-blanc": "npm:^0.1.7"
     clsx: "npm:^2.1.1"
     eslint: "npm:^9.39.4"
     eslint-config-next: "npm:^16.1.6"
@@ -2957,20 +2978,6 @@ __metadata:
     convert-source-map: "npm:^2.0.0"
     tinyrainbow: "npm:^3.1.0"
   checksum: 10c0/b70518b3a046700e080537f3aecd1fca3a88733000df55b4bdb24751c0209bd45fddf80fb5e217862e1e7d6b3fb63da5113fe04a27a177a3c04c1c0231ecfe18
-  languageName: node
-  linkType: hard
-
-"@westlane/pino-blanc@npm:^0.1.7":
-  version: 0.1.7
-  resolution: "@westlane/pino-blanc@npm:0.1.7::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40westlane%2Fpino-blanc%2F0.1.7%2Fb4ea1161bd4d6561826d285741368ae13503c9da"
-  dependencies:
-    js-yaml: "npm:^5.4.3"
-    pino: "npm:^9.14.0"
-  peerDependencies:
-    react: ">=18"
-    svelte: ">=4"
-    vue: ">=3.3"
-  checksum: 10c0/24daa5c5295fcd919f1999aba986041ebabd404637cf203d28354cc22c4b7b77b2a49fdcbc08f637af72fa22bfea32bd989dc3e83e4598c124ef244ad28f69dc
   languageName: node
   linkType: hard
 
