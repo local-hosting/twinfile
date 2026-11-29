@@ -4,7 +4,7 @@ Maintainer index (not published on twinfile.org). Public stack: [`STACK.md`](STA
 
 **Monorepo gate:** `yarn check:twinfile` → [`packages/tooling/scripts/check-workspace.mjs`](../tooling/scripts/check-workspace.mjs). CI: [`.github/README.md`](../../.github/README.md).
 
-## Workspace layout (local-hosting/twinfile)
+## Workspace layout (twinfile/twinfile)
 
 | Path | Package | Gate |
 | --- | --- | --- |
@@ -14,7 +14,8 @@ Maintainer index (not published on twinfile.org). Public stack: [`STACK.md`](STA
 | [`packages/twinfile/src/catalog/<type>/`](../../packages/twinfile/src/catalog/) | `@local-hosting/twinfile/<type>` subpath | tests under `packages/twinfile` |
 | [`packages/twinfile/src/simulator/`](../twinfile/src/simulator/) | `@local-hosting/twinfile/simulator` | `yarn check` |
 | [`packages/site/`](.) | `@local-hosting/twinfile-docs` | `yarn lint`, `yarn build` |
-| [`../geotypes/`](../../../geotypes/) (sibling) | `@local-hosting/geotypes` | `yarn check` in geotypes repo |
+
+**External OSS (registry only):** [`@local-hosting/geotypes`](https://github.com/local-hosting/geotypes) — not in this org; gate in the geotypes repo, not `check:twinfile`.
 
 ## Milestones
 
@@ -37,4 +38,4 @@ Maintainer index (not published on twinfile.org). Public stack: [`STACK.md`](STA
 
 ## Out of scope
 
-Sibling repos: **geotypes**, **geokit**, **frameworks** — not yarn workspaces here.
+**Registry deps:** GitHub Packages — **`@westlane/pino-blanc`**, **`@local-hosting/geokit`** (public), **`@local-hosting/geotypes`** (scoped).

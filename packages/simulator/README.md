@@ -5,7 +5,7 @@
 Catalogs resolve from the repo root (`catalog/place/examples`, `packages/simulator`). Outside the repo, set `TF_TWINFILE_ROOT`:
 
 ```bash
-export TF_TWINFILE_ROOT=/path/to/twinfile
+# export TF_TWINFILE_ROOT=...   # monorepo root when running outside this repository
 twin build catalog/place/examples/shop
 ```
 

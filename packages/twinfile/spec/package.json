@@ -6,7 +6,7 @@
   "description": "Twinfile 1.0 draft — normative prose, JSON Schema, conformance vectors",
   "repository": {
     "type": "git",
-    "url": "https://github.com/local-hosting/twinfile.git",
+    "url": "https://github.com/twinfile/twinfile.git",
     "directory": "packages/spec"
   },
   "private": true,

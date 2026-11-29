@@ -6,7 +6,7 @@
   "description": "Monorepo orchestration scripts (check-workspace, hygiene, sync).",
   "repository": {
     "type": "git",
-    "url": "https://github.com/local-hosting/twinfile.git",
+    "url": "https://github.com/twinfile/twinfile.git",
     "directory": "packages/tooling"
   },
   "license": "MPL-2.0"

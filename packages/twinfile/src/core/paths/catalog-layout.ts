@@ -70,7 +70,7 @@ function normalizeTwinfilePackageRoot(root: string): string {
 
 function findTwinfileRootAbove(start: string): string | undefined {
   // Portal / nested node_modules symlinks must be realpath’d first — walking the
-  // logical path never reaches `local-hosting/twinfile`.
+  // logical path never reaches the monorepo root through portal symlinks.
   let dir = tryRealpath(start);
   for (let i = 0; i < 12; i += 1) {
     if (isTwinfileMonorepoRoot(dir)) return dir;

@@ -1,9 +1,11 @@
 #!/usr/bin/env node
 import { existsSync, readFileSync } from 'node:fs';
-import { resolveGeotypesRoot } from './resolve-geotypes-root.mjs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const indexJs = readFileSync('dist/index.js', 'utf8');
-const indexDts = readFileSync('dist/index.d.ts', 'utf8');
+const coreRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
+const indexJs = readFileSync(join(coreRoot, 'dist/index.js'), 'utf8');
+const indexDts = readFileSync(join(coreRoot, 'dist/index.d.ts'), 'utf8');
 const requiredRuntime = ['resolvePlaceMounts', 'resolvePlaceMount', 'placeMountFromJson', 'placeMountToJson'];
 const requiredTypes = ['TwinfilePlaceMount', 'PlaceMount'];
 
@@ -17,10 +19,11 @@ if (missing.length > 0) {
   process.exit(1);
 }
 
-const geotypesRoot = resolveGeotypesRoot();
-const geotypesInstalled = existsSync('node_modules/@local-hosting/geotypes/package.json');
-if (!geotypesRoot && !geotypesInstalled) {
-  console.error('check-npm-export-surface: @local-hosting/geotypes not found (clone it beside the repo or install it)');
+const geotypesInstalled = existsSync(
+  join(coreRoot, 'node_modules/@local-hosting/geotypes/package.json'),
+);
+if (!geotypesInstalled) {
+  console.error('check-npm-export-surface: install @local-hosting/geotypes (GitHub Packages)');
   process.exit(1);
 }
 

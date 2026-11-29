@@ -2,7 +2,6 @@
 /**
  * Twinfile repo checks — single publish package under packages/twinfile.
  */
-import { existsSync } from 'node:fs'
 import { spawnSync } from 'node:child_process'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -18,9 +17,6 @@ function runNodeScript(relDir, scriptName) {
   })
 }
 
-const geotypesRoot = join(root, '../geotypes')
-const geotypesScript = join(geotypesRoot, 'scripts/check-all.mjs')
-
 const STEPS = [
   {
     id: 'build',
@@ -31,19 +27,6 @@ const STEPS = [
         stdio: ['ignore', 'pipe', 'pipe'],
       }),
   },
-  ...(existsSync(geotypesScript)
-    ? [
-        {
-          id: 'geotypes',
-          run: () =>
-            spawnSync(process.execPath, [geotypesScript], {
-              cwd: geotypesRoot,
-              encoding: 'utf8',
-              stdio: ['ignore', 'pipe', 'pipe'],
-            }),
-        },
-      ]
-    : []),
   { id: 'doc-links', run: () => runNodeScript('packages/tooling', 'check-doc-links.mjs') },
   {
     id: 'spec',
@@ -56,24 +39,13 @@ const STEPS = [
   },
   {
     id: 'vitest',
-    run: () => {
-      const riverDefault = join(root, '..', '..', 'river-twinfile')
-      const riverRoot = process.env.TF_RIVER_TWINFILE_ROOT?.trim() || riverDefault
-      return spawnSync(
-        'npx',
-        ['vitest', 'run'],
-        {
-          cwd: twinfilePkg,
-          encoding: 'utf8',
-          stdio: ['ignore', 'pipe', 'pipe'],
-          env: {
-            ...process.env,
-            TF_TWINFILE_ROOT: root,
-            ...(existsSync(riverRoot) ? { TF_RIVER_TWINFILE_ROOT: riverRoot } : {}),
-          },
-        },
-      )
-    },
+    run: () =>
+      spawnSync('npx', ['vitest', 'run'], {
+        cwd: twinfilePkg,
+        encoding: 'utf8',
+        stdio: ['ignore', 'pipe', 'pipe'],
+        env: { ...process.env, TF_TWINFILE_ROOT: root },
+      }),
   },
 ]
 

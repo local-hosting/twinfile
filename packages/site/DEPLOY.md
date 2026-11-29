@@ -4,12 +4,12 @@ This repository is the docs app. Vercel project root is the repository root (not
 
 ## Vercel
 
-1. Vercel **Root Directory:** `packages/site` (monorepo [`local-hosting/twinfile`](https://github.com/local-hosting/twinfile))
+1. Vercel **Root Directory:** `packages/site` (monorepo [`twinfile/twinfile`](https://github.com/twinfile/twinfile))
 2. **Root Directory:** repository root
 3. **Environment:** `NEXT_PUBLIC_SITE_URL=https://twinfile.org`, `NEXT_PUBLIC_MARKETING_SITE_URL=https://accord.fm`
 4. **Domain:** `twinfile.org`
 
-The build runs `scripts/sync-schemas.mjs`. Inside the **local-hosting/twinfile** monorepo no env is needed; outside it, set `TF_TWINFILE_ROOT`.
+The build runs `scripts/sync-schemas.mjs`. Inside the monorepo root no env is needed; when building from elsewhere, set `TF_TWINFILE_ROOT`.
 
 ## CI
 

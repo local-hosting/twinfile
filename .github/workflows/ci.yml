@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  packages: read
 
 jobs:
   twinfile:
@@ -16,41 +17,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Clone sibling repositories (portal/link deps)
-        env:
-          GH_TOKEN: ${{ secrets.TF_PACKAGES_TOKEN }}
-        run: |
-          set -euo pipefail
-          if [ -z "${GH_TOKEN}" ]; then
-            echo "::error::Repo secret TF_PACKAGES_TOKEN is required (PAT with repo read on local-hosting/geotypes, geokit). See .github/README.md"
-            exit 1
-          fi
-          work_root="$(dirname "$(dirname "$GITHUB_WORKSPACE")")"
-          stack_root="${work_root}/local-hosting"
-          mkdir -p "${stack_root}"
-          for repo in geotypes geokit; do
-            git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/local-hosting/${repo}.git" "${stack_root}/${repo}"
-          done
-          if ! git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/local-hosting/river-twinfile.git" "${stack_root}/river-twinfile"; then
-            echo "::warning::river-twinfile clone failed — overlay integration tests will skip"
-          fi
-          mkdir -p "${work_root}/westlane"
-          git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/westlane/isocanvas.git" "${work_root}/westlane/isocanvas"
-
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+          registry-url: https://npm.pkg.github.com
+          scope: '@local-hosting'
 
       - run: corepack enable && corepack prepare yarn@4.9.2 --activate
 
-      - name: Install and build geotypes
-        working-directory: ../../local-hosting/geotypes
-        run: |
-          corepack prepare yarn@4.9.2 --activate
-          yarn install --no-immutable
-          yarn build
-
-      - run: yarn install --no-immutable
+      - run: yarn install --immutable
 
       - name: Verify tracked src/build trees (gitignore regression guard)
         run: |
