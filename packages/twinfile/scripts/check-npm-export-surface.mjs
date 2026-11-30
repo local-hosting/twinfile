@@ -35,6 +35,16 @@ function assertNoRetiredTwinfileScope(dir) {
 
 assertNoRetiredTwinfileScope(dist)
 
+/** Published tarball omits `src/` — do not advertise development/source → src paths. */
+const pkgJson = JSON.parse(readFileSync(join(pkgRoot, 'package.json'), 'utf8'))
+const exportBlob = JSON.stringify(pkgJson.exports ?? {})
+if (/"development"\s*:\s*".*\/src\//.test(exportBlob) || /"source"\s*:\s*".*\/src\//.test(exportBlob)) {
+  console.error(
+    'check-npm-export-surface: package.json exports must not use development/source → src/ (Vitest picks them; tarball has no src).',
+  )
+  process.exit(1)
+}
+
 const indexJs = readFileSync(join(dist, 'index.js'), 'utf8')
 const placeJs = readFileSync(join(dist, 'place/index.js'), 'utf8')
 const placeDts = readFileSync(join(dist, 'place/index.d.ts'), 'utf8')
