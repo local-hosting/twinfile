@@ -1,6 +1,6 @@
 {
   "name": "@twinfile/twinfile",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "packageManager": "yarn@4.9.2",
   "type": "module",
   "description": "Twinfile — one published package (core, catalog, bridge, cli, simulator)",
