@@ -1,10 +1,49 @@
 #!/usr/bin/env node
-import { existsSync, readFileSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const pkgRoot = join(dirname(fileURLToPath(import.meta.url)), '..')
 const dist = join(pkgRoot, 'dist')
+
+/** Reject stale published import scope left over from pre-rename dist copies. */
+function assertNoRetiredTwinfileScope(dir) {
+  const banned = /@local-hosting\/twinfile(?:\/|$|['"])/
+  /** @type {string[]} */
+  const hits = []
+  const walk = (d) => {
+    for (const ent of readdirSync(d, { withFileTypes: true })) {
+      const p = join(d, ent.name)
+      if (ent.isDirectory()) {
+        walk(p)
+        continue
+      }
+      if (!/\.(js|d\.ts|mjs|cjs)$/.test(ent.name)) continue
+      const text = readFileSync(p, 'utf8')
+      if (banned.test(text)) hits.push(p.slice(dist.length + 1))
+    }
+  }
+  walk(dir)
+  if (hits.length > 0) {
+    console.error(
+      `check-npm-export-surface: dist still imports @local-hosting/twinfile (${hits.length} files). Rebuild before publish.`,
+    )
+    console.error(hits.slice(0, 12).join('\n'))
+    process.exit(1)
+  }
+}
+
+assertNoRetiredTwinfileScope(dist)
+
+/** Published tarball omits `src/` — do not advertise development/source → src paths. */
+const pkgJson = JSON.parse(readFileSync(join(pkgRoot, 'package.json'), 'utf8'))
+const exportBlob = JSON.stringify(pkgJson.exports ?? {})
+if (/"development"\s*:\s*".*\/src\//.test(exportBlob) || /"source"\s*:\s*".*\/src\//.test(exportBlob)) {
+  console.error(
+    'check-npm-export-surface: package.json exports must not use development/source → src/ (Vitest picks them; tarball has no src).',
+  )
+  process.exit(1)
+}
 
 const indexJs = readFileSync(join(dist, 'index.js'), 'utf8')
 const placeJs = readFileSync(join(dist, 'place/index.js'), 'utf8')
