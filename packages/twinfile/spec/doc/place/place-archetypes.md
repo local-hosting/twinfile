@@ -87,7 +87,7 @@ Defaults: occupied places get **`severe-weather`**; transport categories and lar
 
 ## Validation per axis
 
-When `place.archetype` is set, `@local-hosting/twinfile` checks the archetype's axes at load time:
+When `place.archetype` is set, `@twinfile/twinfile` checks the archetype's axes at load time:
 
 | Axis value | Load-time rule |
 | --- | --- |

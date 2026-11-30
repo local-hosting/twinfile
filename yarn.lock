@@ -1065,13 +1065,13 @@ __metadata:
     "@algolia/autocomplete-core": "npm:^1.19.2"
     "@headlessui/react": "npm:^2.2.6"
     "@local-hosting/geokit": "npm:0.4.13"
-    "@local-hosting/twinfile": "workspace:packages/twinfile"
     "@mdx-js/loader": "npm:^3.1.0"
     "@mdx-js/react": "npm:^3.1.0"
     "@next/mdx": "npm:16.1.6"
     "@sindresorhus/slugify": "npm:^2.2.1"
     "@tailwindcss/postcss": "npm:^4.3.3"
     "@tailwindcss/typography": "npm:^0.5.16"
+    "@twinfile/twinfile": "workspace:packages/twinfile"
     "@types/mdx": "npm:^2.0.13"
     "@types/node": "npm:^24.1.0"
     "@types/react": "npm:19.2.14"
@@ -1116,36 +1116,6 @@ __metadata:
 "@local-hosting/twinfile-workspace@workspace:.":
   version: 0.0.0-use.local
   resolution: "@local-hosting/twinfile-workspace@workspace:."
-  languageName: unknown
-  linkType: soft
-
-"@local-hosting/twinfile@workspace:packages/twinfile":
-  version: 0.0.0-use.local
-  resolution: "@local-hosting/twinfile@workspace:packages/twinfile"
-  dependencies:
-    "@local-hosting/geotypes": "npm:^0.2.0"
-    "@noble/hashes": "npm:^2.0.0"
-    "@types/chance": "npm:^1.1.6"
-    "@types/js-yaml": "npm:^4.0.9"
-    "@types/node": "npm:^24.0.0"
-    ajv: "npm:^8.17.1"
-    ajv-formats: "npm:^3.0.1"
-    chance: "npm:^1.1.12"
-    js-yaml: "npm:^4.1.0"
-    nanoid: "npm:^5.1.6"
-    tar: "npm:^7.4.3"
-    typescript: "npm:^5.8.3"
-    vitest: "npm:^4.1.12"
-    web-ifc: "npm:^0.0.78"
-    yaml: "npm:^2.6.1"
-    zod: "npm:^4.1.11"
-  peerDependencies:
-    web-ifc: ^0.0.78
-  peerDependenciesMeta:
-    web-ifc:
-      optional: true
-  bin:
-    twin: ./dist/cli/twin.js
   languageName: unknown
   linkType: soft
 
@@ -2345,6 +2315,36 @@ __metadata:
   checksum: 10c0/1f30ba610e3913e6b0bdb5283d1858b35873667c31b70dd87658fe033617d8093ad46277f2c5f4a2146780d4699a7e13d822f5fb688ec2a412cae1b2111ec27a
   languageName: node
   linkType: hard
+
+"@twinfile/twinfile@workspace:packages/twinfile":
+  version: 0.0.0-use.local
+  resolution: "@twinfile/twinfile@workspace:packages/twinfile"
+  dependencies:
+    "@local-hosting/geotypes": "npm:^0.2.0"
+    "@noble/hashes": "npm:^2.0.0"
+    "@types/chance": "npm:^1.1.6"
+    "@types/js-yaml": "npm:^4.0.9"
+    "@types/node": "npm:^24.0.0"
+    ajv: "npm:^8.17.1"
+    ajv-formats: "npm:^3.0.1"
+    chance: "npm:^1.1.12"
+    js-yaml: "npm:^4.1.0"
+    nanoid: "npm:^5.1.6"
+    tar: "npm:^7.4.3"
+    typescript: "npm:^5.8.3"
+    vitest: "npm:^4.1.12"
+    web-ifc: "npm:^0.0.78"
+    yaml: "npm:^2.6.1"
+    zod: "npm:^4.1.11"
+  peerDependencies:
+    web-ifc: ^0.0.78
+  peerDependenciesMeta:
+    web-ifc:
+      optional: true
+  bin:
+    twin: ./dist/cli/twin.js
+  languageName: unknown
+  linkType: soft
 
 "@tybys/wasm-util@npm:^0.10.3":
   version: 0.10.5

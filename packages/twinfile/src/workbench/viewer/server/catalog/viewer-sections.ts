@@ -1,9 +1,9 @@
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   listDtprDisclosures,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 import { buildViewerSummaryPayload, viewerSummarySectionIds } from '../payloads/viewer-summary.js';
 import { buildLayoutOverview } from '../payloads/viewer-layout.js';

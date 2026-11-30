@@ -1,4 +1,4 @@
-import type { PlaceData } from '@local-hosting/twinfile';
+import type { PlaceData } from '@twinfile/twinfile';
 
 const ID_ARRAY_KEYS = [
   'levels',

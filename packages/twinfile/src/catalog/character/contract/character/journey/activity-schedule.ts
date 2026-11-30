@@ -1,5 +1,5 @@
 import type { CustomerCatalog } from '../people/customer/profile/customer.js';
-import type { JtbdCatalog } from '@local-hosting/twinfile/context/catalog/jtbd.schema.js';
+import type { JtbdCatalog } from '@twinfile/twinfile/context/catalog/jtbd.schema.js';
 import {
   ActivityBlockSchema,
   ActivityScheduleCatalogSchema,

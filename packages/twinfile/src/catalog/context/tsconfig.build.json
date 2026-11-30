@@ -6,7 +6,7 @@
     "declaration": true,
     "noEmit": false,
     "paths": {
-      "@local-hosting/twinfile": [
+      "@twinfile/twinfile": [
         "../../core/dist/index.d.ts"
       ]
     },

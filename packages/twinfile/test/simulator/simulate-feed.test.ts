@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 
-import { createClock } from '@local-hosting/twinfile/simulator';
-import { compileFeedSeries } from '@local-hosting/twinfile/simulator';
-import { generateSimulatedFeedRows } from '@local-hosting/twinfile/simulator';
+import { createClock } from '@twinfile/twinfile/simulator';
+import { compileFeedSeries } from '@twinfile/twinfile/simulator';
+import { generateSimulatedFeedRows } from '@twinfile/twinfile/simulator';
 
 describe('generateSimulatedFeedRows', () => {
   const clockSpec = { starts_at: '2026-06-12T09:00:00-04:00', duration: 'PT2H', step: 'PT30M' };

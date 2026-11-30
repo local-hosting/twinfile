@@ -2,7 +2,7 @@ import {
   elementLabelsForInlineDtpr,
   fetchDtprLabelsForDisclosures,
   type DtprDisclosureRow,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 import { escapeHtml, renderDtprHtmlFragment, type RenderDtprHtmlOptions } from './render-dtpr-html.js';
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Build @local-hosting/twinfile from in-repo source trees under src/ (no Yarn sub-packages).
+ * Build @twinfile/twinfile from in-repo source trees under src/ (no Yarn sub-packages).
  */
 import { existsSync, readFileSync } from 'node:fs'
 import { spawnSync } from 'node:child_process'

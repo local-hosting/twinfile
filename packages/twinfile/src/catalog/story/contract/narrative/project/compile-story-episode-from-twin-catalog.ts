@@ -1,4 +1,4 @@
-import type { Character } from '@local-hosting/twinfile/character';
+import type { Character } from '@twinfile/twinfile/character';
 
 import { resolveStoryEpisode } from '../story-catalog/resolve-story-episode.js';
 import {

@@ -6,7 +6,7 @@ import {
   buildProcessorsResourceFromTwinfile,
   loadTwinfile,
   parseModuleGraphFromTwinfile,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 import { explainField } from '../query/place-query.js';
 
 import {

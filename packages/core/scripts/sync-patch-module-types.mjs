@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/** Regenerate src/generated/patch-module-types-data.ts from @local-hosting/twinfile conf/patch-module-types.yaml */
+/** Regenerate src/generated/patch-module-types-data.ts from @twinfile/twinfile conf/patch-module-types.yaml */
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -10,7 +10,7 @@ import yaml from 'yaml';
 
 const require = createRequire(import.meta.url);
 const coreRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
-const specRoot = dirname(require.resolve('@local-hosting/twinfile/package.json'));
+const specRoot = dirname(require.resolve('@twinfile/twinfile/package.json'));
 const sourcePath = join(specRoot, 'conf', 'patch-module-types.yaml');
 const outDir = join(coreRoot, 'src', 'generated');
 const outPath = join(outDir, 'patch-module-types-data.ts');
@@ -43,7 +43,7 @@ for (const [typeId, def] of Object.entries(moduleTypes)) {
 }
 
 const wireList = [...wires].sort();
-const header = `/** Generated from @local-hosting/twinfile conf/patch-module-types.yaml — run \`node scripts/sync-patch-module-types.mjs\`. */\n`;
+const header = `/** Generated from @twinfile/twinfile conf/patch-module-types.yaml — run \`node scripts/sync-patch-module-types.mjs\`. */\n`;
 
 const body = `${header}
 export const PATCH_WIRES = ${JSON.stringify(wireList, null, 2)} as const;

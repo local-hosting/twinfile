@@ -1,5 +1,5 @@
 import type { TwinBridge } from './types.js';
-/** Built-in id → primary npm package (built-ins ship in `@local-hosting/twinfile/bridge`). */
+/** Built-in id → primary npm package (built-ins ship in `@twinfile/twinfile/bridge`). */
 export declare const BRIDGE_PACKAGES: Record<string, string>;
 /** Parse `npm:@scope/pkg@^1` → package name for resolve. */
 export declare function npmPackageName(ref: string): string;

@@ -4,7 +4,7 @@ import {
   type ProcessorsResourceV1,
   type TwinfileManifestRecipe,
   type TwinfileUseMode,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 import { renderDisclosureArticle } from '../dtpr/render-disclosures.js';
 import type { LayoutOverview, RunOverview, WorkbenchStoryVariation } from '../types/workbench-story.js';

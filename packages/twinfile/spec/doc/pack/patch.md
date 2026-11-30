@@ -1,6 +1,6 @@
 # Processor graph (module wiring)
 
-Optional **`processors:`** on place or scenario manifests describes a **declarative processor graph** (Max/MSP-style objects + **`outlets:`** patch cords). Validation only — no runtime in `@local-hosting/twinfile`.
+Optional **`processors:`** on place or scenario manifests describes a **declarative processor graph** (Max/MSP-style objects + **`outlets:`** patch cords). Validation only — no runtime in `@twinfile/twinfile`.
 
 **Build** (see [Composition](../build/composition.md)) runs manifest **`steps:`** to produce a deterministic **`Place.data`**; **`processors:`** declares **host module I/O** beside that image (RFC 0007).
 
@@ -39,7 +39,7 @@ Hosts add **layout** (node positions, grouping). Persist wiring only in **`proce
 
 ### Framework hosts (Vue, React, Svelte, …)
 
-`@local-hosting/twinfile` has **no UI runtime** (no React/Vue/DOM). Integrate with plain JSON:
+`@twinfile/twinfile` has **no UI runtime** (no React/Vue/DOM). Integrate with plain JSON:
 
 | Integration | Entry |
 | --- | --- |
@@ -105,7 +105,7 @@ Golden: [`examples/arena`](../../../../catalog/place/examples/arena/), [`transit
 
 ## Event pulses (`twin:event`)
 
-Host context publishes [`TwinMessageV1`](../../schemas/1/patch/twin-message.schema.json) with `wire: twin:event` on a module **`in`** port (e.g. `twinfile/mod.event-in@0.1.0`). Payload convention (validation in `@local-hosting/twinfile`):
+Host context publishes [`TwinMessageV1`](../../schemas/1/patch/twin-message.schema.json) with `wire: twin:event` on a module **`in`** port (e.g. `twinfile/mod.event-in@0.1.0`). Payload convention (validation in `@twinfile/twinfile`):
 
 | Field | Meaning |
 | --- | --- |
@@ -123,7 +123,7 @@ Context **feeds** use wires `signal:rain`, `signal:alert`, `signal:rating`, `sig
 | Lane | Wire | Host use |
 | --- | --- | --- |
 | **Data** | `signal:*` (except sparse controls) | GTFS, weather, ratings — continuous feeds into signal-hub inlets |
-| **Control** | `signal:trigger` | Sparse programme / workbench controls (`PlaceControlType` in `@local-hosting/twinfile`), not `kind: event` compose timetables |
+| **Control** | `signal:trigger` | Sparse programme / workbench controls (`PlaceControlType` in `@twinfile/twinfile`), not `kind: event` compose timetables |
 
 Controls are declared by **`plan.for`** ids on the place (`transit-disruption`, `passenger-queue`, …). Hosts publish object payloads on `signal:trigger` → signal-hub `trigger` (default module id `context-signals` when `processors:` is omitted). A host **player** advancing scenario **`clock:`** should emit the same payloads on play — see [World session](../place/world-session.md).
 

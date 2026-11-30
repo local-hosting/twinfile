@@ -7,7 +7,7 @@ import { worldSessionEdgesToPlayerSlice } from './edges-to-pulse.js';
 import type { PlayerPatchPublishResult } from './types/player-context.js';
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
 export function publishSessionEdgesToPatch(
   result: BuildTwinfileResult,

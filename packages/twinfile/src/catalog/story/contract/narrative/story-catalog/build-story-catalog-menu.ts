@@ -1,4 +1,4 @@
-import type { Character } from '@local-hosting/twinfile/character';
+import type { Character } from '@twinfile/twinfile/character';
 import type { PlaceMount } from '../types/place-mount.js';
 
 import type { Story } from '../types/story-narrative.js';

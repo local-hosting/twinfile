@@ -14,7 +14,7 @@ import {
 } from './tf-place-session.js';
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
 export type CreateTFPlaceRuntimeOptions = CreateTFPlaceSessionOptions & {
   /** Publish session edges on the module bus when place state updates (default `true`). */

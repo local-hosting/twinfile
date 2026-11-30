@@ -10,10 +10,10 @@
     "skipLibCheck": true,
     "noEmit": true,
     "paths": {
-      "@local-hosting/twinfile": [
+      "@twinfile/twinfile": [
         "../../core/index.ts"
       ],
-      "@local-hosting/twinfile/cli": [
+      "@twinfile/twinfile/cli": [
         "../../core/cli/twinfile-cli.ts"
       ]
     }

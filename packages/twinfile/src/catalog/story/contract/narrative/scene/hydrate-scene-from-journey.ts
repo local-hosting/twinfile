@@ -1,4 +1,4 @@
-import type { Journey, JourneyMoment, JourneyPhase } from '@local-hosting/twinfile/character';
+import type { Journey, JourneyMoment, JourneyPhase } from '@twinfile/twinfile/character';
 
 import type { SceneEmotions, StoryScene } from '../types/scene.js';
 

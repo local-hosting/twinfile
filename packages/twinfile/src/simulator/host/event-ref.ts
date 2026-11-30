@@ -1,6 +1,6 @@
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
 export function primaryEventRef(result: BuildTwinfileResult): string {
   const bundled = (result.events ?? []) as Record<string, unknown>[];

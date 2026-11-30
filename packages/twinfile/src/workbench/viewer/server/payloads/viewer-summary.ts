@@ -1,7 +1,7 @@
 import {
   finishTwinfileSummary,
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   isRunComposeHead,
   isRunUnit,
@@ -16,8 +16,8 @@ import {
   type PatchUiModule,
   type TwinfileSummaryAspect,
   type TwinfileSummaryV1,
-} from '@local-hosting/twinfile';
-import { PlaceHost, TFPlace } from '@local-hosting/twinfile/simulator';
+} from '@twinfile/twinfile';
+import { PlaceHost, TFPlace } from '@twinfile/twinfile/simulator';
 
 export type ViewerSummaryPayload = {
   schema: 'twinfile.viewer.summary.v1';
@@ -26,7 +26,7 @@ export type ViewerSummaryPayload = {
   markdown: string;
 };
 
-export { summaryInputFromBuild } from '@local-hosting/twinfile/place';
+export { summaryInputFromBuild } from '@twinfile/twinfile/place';
 
 function patchModuleSummary(
   result: BuildTwinfileResult,

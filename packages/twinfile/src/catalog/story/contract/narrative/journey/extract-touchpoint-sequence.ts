@@ -1,1 +1,1 @@
-export { extractJourneyTouchpointSequence } from '@local-hosting/twinfile/character';
+export { extractJourneyTouchpointSequence } from '@twinfile/twinfile/character';

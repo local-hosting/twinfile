@@ -1,10 +1,10 @@
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   twinfileDisplayName,
   twinfileRefId,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 import { renderWorkbenchStoryHtml } from '../../render/lib/render-workbench-story.js';
 import {
   buildViewerStoryVariationAsync,

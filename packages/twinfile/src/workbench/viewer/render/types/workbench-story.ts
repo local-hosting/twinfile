@@ -1,4 +1,4 @@
-import type { DtprDisclosureRow, ProcessorsResourceV1, TwinfileSummaryV1 } from '@local-hosting/twinfile';
+import type { DtprDisclosureRow, ProcessorsResourceV1, TwinfileSummaryV1 } from '@twinfile/twinfile';
 
 export type LayoutOverviewSpace = {
   id: string;
@@ -71,7 +71,7 @@ export type WorkbenchStoryVariation =
       id: string;
       label: string;
       kind: 'layers';
-      recipe: import('@local-hosting/twinfile').TwinfileManifestRecipe;
+      recipe: import('@twinfile/twinfile').TwinfileManifestRecipe;
       layers: WorkbenchBuildLayerRow[];
       detailLayers: WorkbenchBuildLayerRow[];
     }

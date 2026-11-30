@@ -3,13 +3,13 @@ import {
   mcpResourceTemplates,
   openServedPlace,
   readTwinResource,
-} from '@local-hosting/twinfile/place';
-import { CORE_PACKAGE } from '@local-hosting/twinfile';
+} from '@twinfile/twinfile/place';
+import { CORE_PACKAGE } from '@twinfile/twinfile';
 
 import {
   MCP_TOOLS,
   mcpToolMethod,
-} from '@local-hosting/twinfile/mcp';
+} from '@twinfile/twinfile/mcp';
 
 import { handleMcpRequest, type McpServeOptions } from './server.js';
 

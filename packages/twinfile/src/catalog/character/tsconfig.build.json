@@ -6,25 +6,25 @@
     "declaration": true,
     "noEmit": false,
     "paths": {
-      "@local-hosting/twinfile": [
+      "@twinfile/twinfile": [
         "../../core/dist/index.d.ts"
       ],
-      "@local-hosting/twinfile/ref": [
+      "@twinfile/twinfile/ref": [
         "../../core/dist/types/twinfile-ref.d.ts"
       ],
-      "@local-hosting/twinfile/loro": [
+      "@twinfile/twinfile/loro": [
         "../../core/dist/views/loro.d.ts"
       ],
-      "@local-hosting/twinfile/context": [
+      "@twinfile/twinfile/context": [
         "../context/dist/index.d.ts"
       ],
-      "@local-hosting/twinfile/context/*": [
+      "@twinfile/twinfile/context/*": [
         "../context/dist/*"
       ],
-      "@local-hosting/twinfile/context/catalog/*": [
+      "@twinfile/twinfile/context/catalog/*": [
         "../context/dist/contract/catalog/*"
       ],
-      "@local-hosting/twinfile/context/types/*": [
+      "@twinfile/twinfile/context/types/*": [
         "../context/dist/contract/types/*"
       ]
     },

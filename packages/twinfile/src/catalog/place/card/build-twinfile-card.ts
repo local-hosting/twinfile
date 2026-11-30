@@ -15,11 +15,11 @@ import type {
   TwinfileSummaryAspect,
   TwinfileSummaryIoPort,
   TwinfileSummaryPlaceVisit,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 import { PlaceType } from '../place/place-type.js';
 import { regionNavFromTwinfile } from '../place/region-nav.js';
-import { isRunComposeHead } from '@local-hosting/twinfile';
-import { twinfileDisplayName, twinfileRefId } from '@local-hosting/twinfile';
+import { isRunComposeHead } from '@twinfile/twinfile';
+import { twinfileDisplayName, twinfileRefId } from '@twinfile/twinfile';
 import { sanitizeHostIo } from '../place/host-signal-ports.js';
 import { finishTwinfileSummary } from './render-card-layout.js';
 
@@ -192,8 +192,8 @@ function runPresetVariables(twinfile: Record<string, unknown>): TwinfileSummaryA
   return variables;
 }
 
-type SummaryRows = Pick<import('@local-hosting/twinfile').TwinfileSummaryV1, 'fixed' | 'variables'> &
-  import('@local-hosting/twinfile').TwinfileSummaryV1['io'];
+type SummaryRows = Pick<import('@twinfile/twinfile').TwinfileSummaryV1, 'fixed' | 'variables'> &
+  import('@twinfile/twinfile').TwinfileSummaryV1['io'];
 
 function scenarioSummaryRows(
   twinfile: Record<string, unknown>,
@@ -220,7 +220,7 @@ function summaryUnitKind(input: BuildTwinfileSummaryInput): string {
 
 export function buildTwinfileSummary(
   input: BuildTwinfileSummaryInput,
-): import('@local-hosting/twinfile').TwinfileSummaryV1 {
+): import('@twinfile/twinfile').TwinfileSummaryV1 {
   const twinfile = input.twinfile;
   const kind = summaryUnitKind(input);
   const place = input.place;

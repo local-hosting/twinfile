@@ -3,12 +3,12 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 
 
-import { twinfilePlayerAdvance } from '@local-hosting/twinfile/simulator/host';
+import { twinfilePlayerAdvance } from '@twinfile/twinfile/simulator/host';
 
 import { goldenSceneRun, testCatalogRoots } from '../helpers/catalog-test-roots.js';
 import {
   buildTwinfile,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
 const testDir = dirname(fileURLToPath(import.meta.url));
 const { examplesRoot } = testCatalogRoots(testDir);

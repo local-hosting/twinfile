@@ -1,13 +1,13 @@
 # GitHub Packages
 
-## Twinfile org (`@twinfile/*`, `@local-hosting/twinfile`)
+## Twinfile org (`@twinfile/*`, `@twinfile/twinfile`)
 
 Repos in the **twinfile** GitHub org publish npm artifacts to **GitHub Packages** (`access: restricted` where private). Consumers use semver installs — not sibling git checkouts — with registry auth (see repo [`.npmrc.example`](../../../../../.npmrc.example)).
 
 Target layout (when split across repos):
 
 ```text
-twinfile/spec    → @twinfile/spec (or @local-hosting/twinfile)
+twinfile/spec    → @twinfile/spec (or @twinfile/twinfile)
 twinfile/core    → @twinfile/core
 ```
 
@@ -26,7 +26,7 @@ Twinfile does not run geotypes’ repo checks inside **`yarn check:twinfile`** �
 ## Publishing
 
 - **spec**: Actions → **publish** workflow (`workflow_dispatch` or tag `v*`).
-- **core**: run **publish** after `@local-hosting/twinfile` is on the registry; pins `1.0.0-draft.1` in the published manifest.
+- **core**: run **publish** after `@twinfile/twinfile` is on the registry; pins `1.0.0-draft.1` in the published manifest.
 
 Install as a org member:
 
@@ -36,5 +36,5 @@ Install as a org member:
 ```
 
 ```bash
-yarn add @local-hosting/twinfile@1.0.0-draft.1
+yarn add @twinfile/twinfile@1.0.0-draft.1
 ```

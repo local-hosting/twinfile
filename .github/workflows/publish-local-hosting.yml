@@ -16,10 +16,10 @@ jobs:
           registry-url: https://npm.pkg.github.com
           scope: '@local-hosting'
       - run: corepack enable && yarn install --immutable
-      - run: yarn workspace @local-hosting/twinfile build
+      - run: yarn workspace @twinfile/twinfile build
         env:
           NODE_AUTH_TOKEN: ${{ secrets.TF_PACKAGES_TOKEN }}
       - name: publish spec (smoke)
-        run: yarn workspace @local-hosting/twinfile npm publish --access restricted
+        run: yarn workspace @twinfile/twinfile npm publish --access restricted
         env:
           NODE_AUTH_TOKEN: ${{ secrets.TF_PACKAGES_TOKEN }}

@@ -1,5 +1,5 @@
 /**
- * @local-hosting/twinfile/character — Persona Character Model (one portable character).
+ * @twinfile/twinfile/character — Persona Character Model (one portable character).
  *
  * @packageDocumentation
  */

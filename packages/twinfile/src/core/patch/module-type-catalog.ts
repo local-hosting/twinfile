@@ -6,7 +6,7 @@ import { isPatchModuleTypeId, isPatchWire } from '../generated/patch-module-type
 import { resolveSpecConfPath } from '../paths/resolve-spec-conf.js';
 import type { PatchModuleTypeCatalog } from '../types/patch-graph.js';
 
-/** Open patch module port catalog from `@local-hosting/twinfile` conf (Node hosts). */
+/** Open patch module port catalog from `@twinfile/twinfile` conf (Node hosts). */
 export function loadPatchModuleTypeCatalog(): PatchModuleTypeCatalog {
   const raw = readFileSync(resolveSpecConfPath('patch-module-types.yaml'), 'utf8');
   const doc = yaml.parse(raw) as { module_types?: PatchModuleTypeCatalog };

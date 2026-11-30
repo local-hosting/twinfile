@@ -1,4 +1,4 @@
-import { placeRefIdentity, samePlaceRef } from '@local-hosting/twinfile/ref';
+import { placeRefIdentity, samePlaceRef } from '@twinfile/twinfile/ref';
 
 import type { PlaceMount } from '../types/place-mount.js';
 

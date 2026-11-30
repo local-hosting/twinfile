@@ -5,10 +5,10 @@ import {
   type ExpectsRole,
   type PlaceData,
   type PlanRoles,
-} from '@local-hosting/twinfile';
-import { LayerCache } from '@local-hosting/twinfile';
-import { layerChainDigest, placeImageDigest, sha256Digest } from '@local-hosting/twinfile';
-import { mergeObjects, type MergeOptions, type LayerMergeMode } from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
+import { LayerCache } from '@twinfile/twinfile';
+import { layerChainDigest, placeImageDigest, sha256Digest } from '@twinfile/twinfile';
+import { mergeObjects, type MergeOptions, type LayerMergeMode } from '@twinfile/twinfile';
 
 export type BuildLayerKind = 'place' | 'copy' | 'patch' | 'binding' | 'args';
 

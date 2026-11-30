@@ -5,10 +5,10 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 
 import { buildTwinfile } from '../../../src/build/build-twinfile.js';
-import { readTwinfileLock } from '@local-hosting/twinfile';
-import { loadTwinfile } from '@local-hosting/twinfile';
+import { readTwinfileLock } from '@twinfile/twinfile';
+import { loadTwinfile } from '@twinfile/twinfile';
 import { testExamplesRoot } from '../../helpers/catalog-test-roots.js';
-import { twinLockPath } from '@local-hosting/twinfile';
+import { twinLockPath } from '@twinfile/twinfile';
 
 const examplesRoot = testExamplesRoot(dirname(fileURLToPath(import.meta.url)));
 const arenaRoot = join(examplesRoot, 'arena');

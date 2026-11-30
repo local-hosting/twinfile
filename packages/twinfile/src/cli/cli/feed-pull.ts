@@ -3,18 +3,18 @@ import { resolve } from 'node:path';
 
 import {
   buildTwinfile,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   resolveExamplesRoot,
-} from '@local-hosting/twinfile';
-import { formatTwinErrors } from '@local-hosting/twinfile/cli';
+} from '@twinfile/twinfile';
+import { formatTwinErrors } from '@twinfile/twinfile/cli';
 
 import {
   feedRowsToJsonl,
   pullFeedRows,
   type FeedPullRequest,
   type FeedProtocol,
-} from '@local-hosting/twinfile/simulator';
+} from '@twinfile/twinfile/simulator';
 
 type Device = {
   id?: string;

@@ -1,4 +1,4 @@
-/** Environment slice for host player (`applyPlayerContextPulse` in `@local-hosting/twinfile/simulator/host`). */
+/** Environment slice for host player (`applyPlayerContextPulse` in `@twinfile/twinfile/simulator/host`). */
 export type WorkbenchEnvironmentSlice = {
   /** One-shot pulses (enter/exit) without enabling a long-lived event state. */
   pulses?: Array<{

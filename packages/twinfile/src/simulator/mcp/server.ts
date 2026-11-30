@@ -6,7 +6,7 @@ import {
   createPlaceFromMcp,
   openServedPlace,
   type McpServeOptions,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   buildTwinfileAudit,
   checkProcessorGraph,
@@ -17,14 +17,14 @@ import {
   renderTwinfileAuditView,
   resolveAuditExamplesRoot,
   runScenarioRunner,
-} from '@local-hosting/twinfile';
-import { ContractChecker, performBridgeImport, type PlaceData } from '@local-hosting/twinfile';
-import { distRootFromCli, resolveRunnerCommand } from '@local-hosting/twinfile/cli';
+} from '@twinfile/twinfile';
+import { ContractChecker, performBridgeImport, type PlaceData } from '@twinfile/twinfile';
+import { distRootFromCli, resolveRunnerCommand } from '@twinfile/twinfile/cli';
 import {
   listMcpRunTestPrompts,
   mcpRunTestPromptForRun,
   resolveMcpRunTestPromptsRoot,
-} from '@local-hosting/twinfile/mcp';
+} from '@twinfile/twinfile/mcp';
 
 import { PlaceHost } from '../host/place-host.js';
 import { openPlaceTimeline } from '../place/tf-place-timeline.js';

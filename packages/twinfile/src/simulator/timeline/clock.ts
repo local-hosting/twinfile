@@ -1,4 +1,4 @@
-import { parseDurationToSeconds } from '@local-hosting/twinfile';
+import { parseDurationToSeconds } from '@twinfile/twinfile';
 import type { ClockSpec } from '../types/twinfile-time.js';
 
 const MAX_TICKS = 20_000;

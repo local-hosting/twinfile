@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import type { TwinfileLoroMap } from '@local-hosting/twinfile/loro';
+import type { TwinfileLoroMap } from '@twinfile/twinfile/loro';
 
 import { CharacterBundle } from '../../../../src/contract/character/contract/character-document.js';
 import type { Character } from '../../../../src/contract/character/types/character.js';

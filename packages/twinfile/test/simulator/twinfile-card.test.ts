@@ -6,20 +6,20 @@ import { describe, expect, it } from 'vitest';
 import {
   buildTwinfile,
   buildTwinfileSummary,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   formatTwinfileSummaryMarkdown,
   loadRunUnit,
   TWINFILE_USE_MODES,
   type TwinfileSummaryBlock,
   type TwinfileSummaryV1,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 import {
   PlaceHost,
   getRegisteredPlaceEvent,
   handleMcpRequest,
   placeEventToHead,
-} from '@local-hosting/twinfile/simulator';
+} from '@twinfile/twinfile/simulator';
 import { goldenSceneRun, testCatalogRoots } from '../helpers/catalog-test-roots.js';
 
 const importDir = dirname(fileURLToPath(import.meta.url));

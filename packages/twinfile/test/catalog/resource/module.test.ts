@@ -1,13 +1,13 @@
 import { join } from 'node:path';
 
-import { resolveTwinfileRoot, resolveTypeExamplesRoot } from '@local-hosting/twinfile';
+import { resolveTwinfileRoot, resolveTypeExamplesRoot } from '@twinfile/twinfile';
 import { describe, expect, it } from 'vitest';
 
 import { kind, module } from '../../../src/index.js';
 
 const exampleDir = join(resolveTypeExamplesRoot('resource', resolveTwinfileRoot()), 'greeter-kiosk');
 
-describe('@local-hosting/twinfile/resource', () => {
+describe('@twinfile/twinfile/resource', () => {
   it('exports the resource module', () => {
     expect(kind).toBe('resource');
     expect(module.kind).toBe('resource');

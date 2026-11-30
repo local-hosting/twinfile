@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import { kind, module } from '../../../src/index.js';
 
-describe('@local-hosting/twinfile/place', () => {
+describe('@twinfile/twinfile/place', () => {
   it('exports the place module', () => {
     expect(kind).toBe('place');
     expect(module.kind).toBe('place');

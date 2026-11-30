@@ -5,7 +5,7 @@ import {
   type Result,
   type TwinError,
   type TwinMessageV1,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 import type { PlaceEvent, PlaceEventRequest } from '../types/place-event.js';
 

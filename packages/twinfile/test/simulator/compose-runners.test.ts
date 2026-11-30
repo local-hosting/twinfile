@@ -5,12 +5,12 @@ import { describe, expect, it } from 'vitest';
 
 import {
   buildTwinfile,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   composeRunners,
   loadRunUnit,
-} from '@local-hosting/twinfile';
-import { createRunPayload } from '@local-hosting/twinfile/simulator';
+} from '@twinfile/twinfile';
+import { createRunPayload } from '@twinfile/twinfile/simulator';
 import { goldenSceneRun, testExamplesRoot } from '../helpers/catalog-test-roots.js';
 
 const examplesRoot = testExamplesRoot(dirname(fileURLToPath(import.meta.url)));

@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 
-import { sampleCoverageGraphV0 } from '@local-hosting/twinfile/simulator';
-import { resolveTrackFeeds } from '@local-hosting/twinfile/simulator';
-import { createTimeline } from '@local-hosting/twinfile/simulator';
+import { sampleCoverageGraphV0 } from '@twinfile/twinfile/simulator';
+import { resolveTrackFeeds } from '@twinfile/twinfile/simulator';
+import { createTimeline } from '@twinfile/twinfile/simulator';
 
 const coverageFixture = {
   spaces: [

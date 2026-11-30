@@ -1,4 +1,4 @@
-import type { JtbdCatalog, JobDefinition } from '@local-hosting/twinfile/context/catalog/jtbd.schema.js';
+import type { JtbdCatalog, JobDefinition } from '@twinfile/twinfile/context/catalog/jtbd.schema.js';
 import {
   JourneyMapJobEntrySchema,
   JourneyMapSchema,

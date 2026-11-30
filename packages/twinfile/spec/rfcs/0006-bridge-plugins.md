@@ -4,12 +4,12 @@
 
 External formats (IMDF, GTFS, IFC, glTF, …) are **bridge extensions**: normative mappings in `spec/conf/crosswalk.yaml` plus optional **npm bridge plugins** that implement import/export.
 
-Status: Accepted (implemented in `@local-hosting/twinfile/bridge`, `@local-hosting/twinfile`)
+Status: Accepted (implemented in `@twinfile/twinfile/bridge`, `@twinfile/twinfile`)
 Created: 2026-11-10
 
 ## Motivation
 
-Place twins stay native `place/*.yaml`. Appendix mappings ([`doc/map/appendix.md`](../doc/map/appendix.md)) document how vendor fields land on Twinfile collections. Implementations were a closed list inside `@local-hosting/twinfile`, which blocks third-party IFC or glTF bridges and couples spec evolution to core releases.
+Place twins stay native `place/*.yaml`. Appendix mappings ([`doc/map/appendix.md`](../doc/map/appendix.md)) document how vendor fields land on Twinfile collections. Implementations were a closed list inside `@twinfile/twinfile`, which blocks third-party IFC or glTF bridges and couples spec evolution to core releases.
 
 Runners already use `npm:` refs ([`doc/pack/runners.md`](../doc/pack/runners.md)). Bridges follow the same pattern.
 
@@ -35,7 +35,7 @@ export const bridge: TwinBridge;
 | `importPlace?` | `unknown → ImportResult` (YAML scaffold + partial `place`) |
 | `exportPlace?` | `Place.data → Record<relativePath, string>` |
 
-Built-in bridges ship in **`@local-hosting/twinfile/bridge`** (`src/builtins/<id>/`). Built-in ids resolve in-process (`imdf`, `gtfs`, …). Third-party packages use `npm:@scope/my-bridge@^0` and export `TwinBridge`.
+Built-in bridges ship in **`@twinfile/twinfile/bridge`** (`src/builtins/<id>/`). Built-in ids resolve in-process (`imdf`, `gtfs`, …). Third-party packages use `npm:@scope/my-bridge@^0` and export `TwinBridge`.
 
 ### CLI
 
@@ -57,7 +57,7 @@ A place unit MAY declare provenance hooks:
 ```yaml
 bridges:
   - id: venue-imdf
-    bridge: npm:@local-hosting/twinfile/bridge@^0
+    bridge: npm:@twinfile/twinfile/bridge@^0
     role: import
 ```
 
@@ -65,7 +65,7 @@ Manifest `bridges:` is informational in v1; CLI performs imports. Future tools M
 
 ### Conformance
 
-Each certified bridge adds fixtures under `spec/conf/map/`. Built-in bridges in `@local-hosting/twinfile/bridge` MUST pass existing map vectors.
+Each certified bridge adds fixtures under `spec/conf/map/`. Built-in bridges in `@twinfile/twinfile/bridge` MUST pass existing map vectors.
 
 ## Drawbacks
 

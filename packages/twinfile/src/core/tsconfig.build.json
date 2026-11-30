@@ -6,10 +6,10 @@
       "node"
     ],
     "paths": {
-      "@local-hosting/twinfile/bridge": [
+      "@twinfile/twinfile/bridge": [
         "../bridge/dist/index.d.ts"
       ],
-      "@local-hosting/twinfile/bridge/*": [
+      "@twinfile/twinfile/bridge/*": [
         "../bridge/dist/*"
       ]
     },

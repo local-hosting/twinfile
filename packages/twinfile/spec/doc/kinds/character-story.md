@@ -5,7 +5,7 @@ Unlike place/resource/event JSON Schema wires under `schemas/1/`, **character** 
 | Type | Contract | Source (monorepo) |
 | --- | --- | --- |
 | **character** | Persona (`toJSON` / `fromJSON`) | `character/src/contract/persona` (npm subpath `/persona`) |
-| **context** | JTBD packs | `context/src/contract` — `@local-hosting/twinfile/context` |
+| **context** | JTBD packs | `context/src/contract` — `@twinfile/twinfile/context` |
 | **story** | Narrative | `story/src/contract/narrative` (npm subpath `/narrative` — path name only) |
 
 Layout: [type-package-layout.md](../type-package-layout.md).

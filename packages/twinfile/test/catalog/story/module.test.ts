@@ -1,13 +1,13 @@
 import { join } from 'node:path';
 
-import { resolveTwinfileRoot, resolveTypeExamplesRoot } from '@local-hosting/twinfile';
+import { resolveTwinfileRoot, resolveTypeExamplesRoot } from '@twinfile/twinfile';
 import { describe, expect, it } from 'vitest';
 
 import { kind, module } from '../../../src/twin-module.js';
 
 const exampleDir = join(resolveTypeExamplesRoot('story', resolveTwinfileRoot()), 'airport-operations');
 
-describe('@local-hosting/twinfile/story', () => {
+describe('@twinfile/twinfile/story', () => {
   it('exports TwinTypeModule with Story wire', () => {
     expect(kind).toBe('story');
     expect(module.kind).toBe('story');

@@ -6,13 +6,13 @@ import {
   resolveBridgeRef,
   writeImportedFiles,
   type TwinBridge,
-} from '@local-hosting/twinfile/bridge';
+} from '@twinfile/twinfile/bridge';
 
-import { performBridgeImport } from '@local-hosting/twinfile';
+import { performBridgeImport } from '@twinfile/twinfile';
 import { buildTwinfile } from '../build/build-twinfile.js';
-import { resolveExamplesRoot } from '@local-hosting/twinfile';
+import { resolveExamplesRoot } from '@twinfile/twinfile';
 
-import { formatTwinErrors } from '@local-hosting/twinfile/cli';
+import { formatTwinErrors } from '@twinfile/twinfile/cli';
 
 function flag(args: string[], name: string): string | undefined {
   const index = args.indexOf(name);

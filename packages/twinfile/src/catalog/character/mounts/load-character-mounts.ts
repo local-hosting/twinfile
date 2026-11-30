@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { resolveTwinfileRoot } from '@local-hosting/twinfile';
+import { resolveTwinfileRoot } from '@twinfile/twinfile';
 
 /** Legacy AXM strategy sidecar list (host project `a-strategy/character-ids.yml`), not a twin head. */
 export type CharacterMountIds = { ids: string[] };

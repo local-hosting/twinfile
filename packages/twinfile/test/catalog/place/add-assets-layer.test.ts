@@ -5,9 +5,9 @@ import { join } from 'node:path';
 import { parse as parseYaml } from 'yaml';
 import { describe, expect, it } from 'vitest';
 
-import { addAssetsLayerToPlace } from '@local-hosting/twinfile/cli';
+import { addAssetsLayerToPlace } from '@twinfile/twinfile/cli';
 import { initPlaceFromGeotype } from '../../../src/cli/init-place-from-geotype.js';
-import { twinHeadPath } from '@local-hosting/twinfile';
+import { twinHeadPath } from '@twinfile/twinfile';
 
 describe('add assets layer', () => {
   it('appends an inline assets patch for v2 places', () => {

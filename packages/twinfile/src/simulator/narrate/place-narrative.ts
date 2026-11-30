@@ -1,4 +1,4 @@
-import type { TwinfileUseMode } from '@local-hosting/twinfile';
+import type { TwinfileUseMode } from '@twinfile/twinfile';
 import { parseInstant } from '../timeline/clock.js';
 import { formatLocalDateTime } from '../timeline/scrub.js';
 import type { PhaseStarts, TimelineSample, TrackDef } from '../types/twinfile-time.js';

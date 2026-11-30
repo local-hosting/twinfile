@@ -5,9 +5,9 @@ import type {
   TwinfileSummaryBlock,
   TwinfileSummaryLayoutV1,
   TwinfileSummaryV1,
-} from '@local-hosting/twinfile';
-import { twinfileRefLabel } from '@local-hosting/twinfile';
-import { TWINFILE_USE_MODE_TITLES } from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
+import { twinfileRefLabel } from '@twinfile/twinfile';
+import { TWINFILE_USE_MODE_TITLES } from '@twinfile/twinfile';
 
 type StatItem = { id: string; label: string; value: string | number };
 type ModeRows = Pick<TwinfileSummaryV1, 'fixed' | 'variables' | 'io'>;

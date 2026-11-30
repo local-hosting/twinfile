@@ -3,7 +3,7 @@
 ## Self-standing open stack (this repo)
 
 ```text
-@local-hosting/twinfile     JSON Schema + conf vectors
+@twinfile/twinfile     JSON Schema + conf vectors
        ↓
 @local-hosting/twinfile-core     load · validate · build · lock · OCI · twin CLI
        ↓

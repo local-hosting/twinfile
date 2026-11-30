@@ -1,4 +1,4 @@
-import type { TwinfilePlaceMount } from '@local-hosting/twinfile';
+import type { TwinfilePlaceMount } from '@twinfile/twinfile';
 
 import type { PlaceLayoutWire } from '../types/place-layout-wire.js';
 

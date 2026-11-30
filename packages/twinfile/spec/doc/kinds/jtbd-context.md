@@ -27,6 +27,6 @@ steps:
           context: twinfile/context/wireless-retail:0.1.0
 ```
 
-Wire type: `StoryBlessBinding` in `@local-hosting/twinfile/story/narrative`.
+Wire type: `StoryBlessBinding` in `@twinfile/twinfile/story/narrative`.
 
 Related: [character-story.md](character-story.md), [kinds.md](kinds.md).

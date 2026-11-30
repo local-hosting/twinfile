@@ -2,7 +2,7 @@ import {
   exportTwinfileToLoroMap,
   importTwinfileFromLoroMap,
   type TwinfileLoroMap,
-} from '@local-hosting/twinfile/loro';
+} from '@twinfile/twinfile/loro';
 
 import type { Character } from '../types/character.js';
 import { characterFromJSON, characterToJSON, type CharacterJson } from './json.js';

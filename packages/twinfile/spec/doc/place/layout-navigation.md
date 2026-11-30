@@ -102,7 +102,7 @@ Document prefixes in **`docs/layout.md`**.
 
 ## `space.parent` (rollup)
 
-Optional on each **`spaces[]`** row: **`parent`** is another space **`id`** (typically zone → room). `@local-hosting/twinfile` checks that the parent exists and that parent links are **acyclic**. Use for BIM/FM rollups and agent tree walks without duplicating geometry.
+Optional on each **`spaces[]`** row: **`parent`** is another space **`id`** (typically zone → room). `@twinfile/twinfile` checks that the parent exists and that parent links are **acyclic**. Use for BIM/FM rollups and agent tree walks without duplicating geometry.
 
 ## `ext/layout-index.yaml` (optional, validated)
 

@@ -1,4 +1,4 @@
-import { loadUnitRoot, unitAddress, type BuildTwinfileSummaryInput } from '@local-hosting/twinfile';
+import { loadUnitRoot, unitAddress, type BuildTwinfileSummaryInput } from '@twinfile/twinfile';
 
 import type { BuildTwinfileResult } from '../build/build-twinfile.js';
 import { eventBindingsFromBuilt } from '../place/event-bindings.js';

@@ -2,7 +2,7 @@ import {
   resolveGoldenSceneRun,
   resolvePlaceExamplesCatalogRoot,
   resolveTwinfileRoot,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 export function testExamplesRoot(importMetaDir: string): string {
   return resolvePlaceExamplesCatalogRoot(resolveTwinfileRoot(importMetaDir));

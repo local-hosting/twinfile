@@ -1,5 +1,5 @@
 import { placeRowMatchesUseMode } from '../place/place-use-mode.js';
-import type { TwinfileUseMode } from '@local-hosting/twinfile';
+import type { TwinfileUseMode } from '@twinfile/twinfile';
 
 export type PlaceQueryInput = {
   collection?: string;

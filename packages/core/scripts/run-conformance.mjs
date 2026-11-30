@@ -38,7 +38,7 @@ const {
 } = await import(join(root, 'dist/index.js'));
 const { composePlace } = await import('@local-hosting/twinfile-place');
 
-const specRoot = dirname(require.resolve('@local-hosting/twinfile/package.json'));
+const specRoot = dirname(require.resolve('@twinfile/twinfile/package.json'));
 const index = JSON.parse(readFileSync(join(specRoot, 'conf', 'index.json'), 'utf8'));
 
 const report = [];

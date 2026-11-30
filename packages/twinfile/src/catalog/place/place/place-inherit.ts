@@ -1,13 +1,13 @@
-import type { LoadedTwinfile } from '@local-hosting/twinfile';
-import { listTwinfileInstructions, listTwinfileEventBindings } from '@local-hosting/twinfile';
-import { mergeObjects } from '@local-hosting/twinfile';
-import type { PlaceData } from '@local-hosting/twinfile';
-import { resolveTwinfileByRef, type TwinfileResolveOptions } from '@local-hosting/twinfile';
-import { catalogResolveOptions } from '@local-hosting/twinfile';
-import type { ComposedPlace, PlaceComposeEntry, PlaceComposeLayer } from '@local-hosting/twinfile';
-import type { EventBindingDoc } from '@local-hosting/twinfile';
-import type { Result } from '@local-hosting/twinfile';
-import { err, ok } from '@local-hosting/twinfile';
+import type { LoadedTwinfile } from '@twinfile/twinfile';
+import { listTwinfileInstructions, listTwinfileEventBindings } from '@twinfile/twinfile';
+import { mergeObjects } from '@twinfile/twinfile';
+import type { PlaceData } from '@twinfile/twinfile';
+import { resolveTwinfileByRef, type TwinfileResolveOptions } from '@twinfile/twinfile';
+import { catalogResolveOptions } from '@twinfile/twinfile';
+import type { ComposedPlace, PlaceComposeEntry, PlaceComposeLayer } from '@twinfile/twinfile';
+import type { EventBindingDoc } from '@twinfile/twinfile';
+import type { Result } from '@twinfile/twinfile';
+import { err, ok } from '@twinfile/twinfile';
 import { getPlaceArchetype, resolveComposedAxes } from './place-axes.js';
 import { applyCopyInstruction, listCopiedTwinfiles } from './place-copy.js';
 

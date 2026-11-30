@@ -2,7 +2,7 @@
 
 Any application can depend on the **open stack** alone. Hosts add realtime UI, lockers, feeds, and proprietary module runtimes on top.
 
-## Open surface (implement in `@local-hosting/twinfile`, `core`, `bridge`, `examples`)
+## Open surface (implement in `@twinfile/twinfile`, `core`, `bridge`, `examples`)
 
 | Capability | Entry |
 | --- | --- |
@@ -10,14 +10,14 @@ Any application can depend on the **open stack** alone. Hosts add realtime UI, l
 | Build & verify | `twin build`, `twin check`, `twin layers` |
 | Believability audit | `twin audit [dir] [--markdown \| --json] [--brief] [--pack \| --catalog]` — LLM-oriented structural card (cast, stage, motive, path, props, bless, gaps); `story/` audits every story; MCP `twin_audit` |
 | Publish | OCI unit, `<unit>.twin.lock` |
-| External formats | `@local-hosting/twinfile/bridge`, `twin import` / `export` |
-| Scenarios | Events, `clock`, optional runners (`use.runner`); timeline in `@local-hosting/twinfile` |
+| External formats | `@twinfile/twinfile/bridge`, `twin import` / `export` |
+| Scenarios | Events, `clock`, optional runners (`use.runner`); timeline in `@twinfile/twinfile` |
 | World session | — | Host **player** (not open package yet): `timeline.at(t)` → module bus — [World session](../place/world-session.md) |
 | Agents | MCP — see [MCP coverage](#mcp-coverage) |
 | Taxonomy | [`@local-hosting/geotypes`](https://github.com/local-hosting/geotypes) (external OSS; semver pin on twinfile) |
 | Patch graph | Schema + `twin check --profile processors` — [patch](patch.md), [roadmap](integration-roadmap.md) |
 
-## Host extensions (do not import from `@local-hosting/twinfile`)
+## Host extensions (do not import from `@twinfile/twinfile`)
 
 | Capability | Typical owner |
 | --- | --- |
@@ -25,7 +25,7 @@ Any application can depend on the **open stack** alone. Hosts add realtime UI, l
 | Live pub/sub between modules | Host patch runtime |
 | Map collab (camera, selection) | Host map viewer |
 | Platform feed lockers | Host feed data plane |
-| Project twin mounts (Character/Story) | Host project locker + `@local-hosting/twinfile/character` / `@local-hosting/twinfile/story` |
+| Project twin mounts (Character/Story) | Host project locker + `@twinfile/twinfile/character` / `@twinfile/twinfile/story` |
 | Org auth, fleet sync | Host studio / ops apps |
 
 Hosts **should** read/write the same twin units on disk and use **`Place.digest`** for pin semantics.

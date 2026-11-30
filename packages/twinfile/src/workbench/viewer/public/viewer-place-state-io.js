@@ -1,4 +1,4 @@
-/** Match `@local-hosting/twinfile` `sanitizeHostIo` filter for the examples viewer. */
+/** Match `@twinfile/twinfile` `sanitizeHostIo` filter for the examples viewer. */
 export function placeStateIo(io) {
   if (!io) return { inputs: [], outputs: [] };
   const isPlanControl = (p) =>

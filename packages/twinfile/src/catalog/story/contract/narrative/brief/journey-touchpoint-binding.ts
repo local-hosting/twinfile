@@ -1,4 +1,4 @@
-import type { Journey, JourneyMoment, JourneyPhase } from '@local-hosting/twinfile/character';
+import type { Journey, JourneyMoment, JourneyPhase } from '@twinfile/twinfile/character';
 
 export type JourneyTouchpointBindingV1 = {
   phase: JourneyPhase;

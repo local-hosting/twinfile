@@ -44,7 +44,7 @@
 
 ## 0.1.0 — 2026-11-04
 
-First public reference implementation aligned with `@local-hosting/twinfile` **1.0.0-draft.1**.
+First public reference implementation aligned with `@twinfile/twinfile` **1.0.0-draft.1**.
 
 - Load and validate Twinfile units (twinfile, `place/` layers, plans) with AJV and YAML positions
 - Strict place checks against example situations and contract roles

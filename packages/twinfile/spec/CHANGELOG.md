@@ -2,7 +2,7 @@
 
 - **Character:** body field **`character.kind`**: `narrative` \| `persona` (fictional cast/NPC vs visitor/staff archetype; both stay `disclosure.synthetic`) — [character-story](doc/kinds/character-story.md), `twinfile.schema.json` `$defs/characterBody`
 - **Breaking (draft):** [RFC 0009](rfcs/0009-dockerfile-model/index.md) — v2 place **`steps:`** deterministic image build; [RFC 0007](rfcs/0007-patch-graph.md) **`processors:`** / **`outlets:`** wiring; **`twin fmt`** drops legacy `patches:`, `patch:`, and split `inputs`/`outputs`/`connections`
-- **Simulator catalog (`simulator/`)** — shared **situation** units and hazard **mixins** moved out of `examples/` into **`@local-hosting/twinfile/simulator`**; place demos and non-hazard mixins stay under `examples/`. Tooling and CI set **`TF_SIMULATOR_ROOT`** alongside **`TF_EXAMPLES_ROOT`**; `@local-hosting/twinfile` merges `examples/twin.local.yaml` + `simulator/twin.local.yaml` and resolves situation refs from the simulator tree ([`simulator/README.md`](../simulator/README.md))
+- **Simulator catalog (`simulator/`)** — shared **situation** units and hazard **mixins** moved out of `examples/` into **`@twinfile/twinfile/simulator`**; place demos and non-hazard mixins stay under `examples/`. Tooling and CI set **`TF_SIMULATOR_ROOT`** alongside **`TF_EXAMPLES_ROOT`**; `@twinfile/twinfile` merges `examples/twin.local.yaml` + `simulator/twin.local.yaml` and resolves situation refs from the simulator tree ([`simulator/README.md`](../simulator/README.md))
 - **`twin init place --geotype`** and strict checks load situations from the simulator catalog; plan `for:` names resolve via unversioned `twinfile/<situation>` refs
 - New situation **`recovery-resilience`** and matching hazard mixin; yard **`staging`** role (spaces + `markers`) for recovery fiction
 - **Breaking:** place layer **`access_points`** renamed to **`markers`** (`place/markers.yaml`); situation role kind **`access-point`** renamed to **`marker`**; schedule `uses.marker` replaces `uses.access_point` ([migration](doc/migration/ap-to-markers.md))
@@ -45,4 +45,4 @@
 
 ## 1.0.0-draft.1
 
-- Initial `@local-hosting/twinfile` publish: schemas, doc, conformance vectors, governance CI.
+- Initial `@twinfile/twinfile` publish: schemas, doc, conformance vectors, governance CI.

@@ -1,4 +1,4 @@
-import type { Job, JobContextModel } from '@local-hosting/twinfile/context';
+import type { Job, JobContextModel } from '@twinfile/twinfile/context';
 
 function uniqueJobs(jobs: readonly Job[]): Job[] {
   const byId = new Map<string, Job>();

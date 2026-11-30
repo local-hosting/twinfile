@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import '@local-hosting/twinfile/simulator';
+import '@twinfile/twinfile/simulator';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
@@ -15,7 +15,7 @@ import {
   createPlace,
   runExportExternal,
   runImport,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   RefResolver,
   checkProcessorGraph,
@@ -55,7 +55,7 @@ import {
   TWIN_CATALOG_TYPES,
   type TwinCatalogType,
   type TwinfileSummaryViewFormat,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 import {
   addAssetsLayerToPlace,
   distRootFromCli,
@@ -67,14 +67,14 @@ import {
   suggestedLayerHints,
   twinfileYamlPaths,
   upgradeTypedHeadFiles,
-} from '@local-hosting/twinfile/cli';
+} from '@twinfile/twinfile/cli';
 
 import {
   PlaceHost,
   addBindToPlace,
   createRunPayload,
   runMcpStdio,
-} from '@local-hosting/twinfile/simulator';
+} from '@twinfile/twinfile/simulator';
 import { runTwinTypeBuild } from './build-twin-type.js';
 import { runFeedPull } from './feed-pull.js';
 import { runFeedSimulate } from './feed-simulate.js';

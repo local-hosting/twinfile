@@ -4,7 +4,7 @@ import type { PlayerPatchPublishResult } from './types/player-context.js';
 import { twinfilePlayerSessionMove, type TwinfilePlayerMoveResult } from './session-move.js';
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
 export type TwinfilePlayerAdvanceBody = {
   fromT?: number;

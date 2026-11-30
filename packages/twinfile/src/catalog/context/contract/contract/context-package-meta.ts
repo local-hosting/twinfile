@@ -1,6 +1,6 @@
 /** npm package that implements Context / JTBD parsers. */
 export const CONTEXT_PACKAGE = {
-  name: '@local-hosting/twinfile/context',
+  name: '@twinfile/twinfile/context',
   version: '0.1.0',
 } as const;
 

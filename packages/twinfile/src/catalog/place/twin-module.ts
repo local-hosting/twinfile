@@ -1,5 +1,5 @@
-import type { PlaceWireJson, TwinHead, TwinTypeModule } from '@local-hosting/twinfile';
-import { createHeadTwinTypeModule, err, isRecord, ok, TWIN_HEAD_SUFFIX } from '@local-hosting/twinfile';
+import type { PlaceWireJson, TwinHead, TwinTypeModule } from '@twinfile/twinfile';
+import { createHeadTwinTypeModule, err, isRecord, ok, TWIN_HEAD_SUFFIX } from '@twinfile/twinfile';
 import { buildTwinfile } from './build/build-twinfile.js';
 
 export const kind = 'place' as const;

@@ -1,12 +1,12 @@
 import type { ComposedBuildLayer } from './twinfile-builder.js';
-import type { LoadedTwinfile } from '@local-hosting/twinfile';
-import { listTwinfileInstructions } from '@local-hosting/twinfile';
-import type { PlanRoles } from '@local-hosting/twinfile';
+import type { LoadedTwinfile } from '@twinfile/twinfile';
+import { listTwinfileInstructions } from '@twinfile/twinfile';
+import type { PlanRoles } from '@twinfile/twinfile';
 import { composePlace, listPlaceEventBindings, type PlaceInheritOptions } from '../place/place-inherit.js';
-import type { Result } from '@local-hosting/twinfile';
-import { err, ok } from '@local-hosting/twinfile';
-import type { TwinfileResolveOptions } from '@local-hosting/twinfile';
-import { catalogResolveOptions } from '@local-hosting/twinfile';
+import type { Result } from '@twinfile/twinfile';
+import { err, ok } from '@twinfile/twinfile';
+import type { TwinfileResolveOptions } from '@twinfile/twinfile';
+import { catalogResolveOptions } from '@twinfile/twinfile';
 
 export function readManifestLayers(
   unit: LoadedTwinfile,

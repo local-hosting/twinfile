@@ -1,4 +1,4 @@
-import type { KpiDefinition, KpiRegistry } from '@local-hosting/twinfile/context/types/kpi-definition-wire.js';
+import type { KpiDefinition, KpiRegistry } from '@twinfile/twinfile/context/types/kpi-definition-wire.js';
 import type {
   TouchpointDefinition,
   TouchpointGraphSpec,

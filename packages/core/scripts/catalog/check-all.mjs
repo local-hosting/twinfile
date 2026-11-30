@@ -10,7 +10,7 @@ import { resolvePlaceExamplesCatalogRoot, twinHeadFileName } from '../../dist/in
 
 const require = createRequire(import.meta.url);
 const examplesRoot = resolvePlaceExamplesCatalogRoot();
-const specRoot = dirname(require.resolve('@local-hosting/twinfile/package.json'));
+const specRoot = dirname(require.resolve('@twinfile/twinfile/package.json'));
 
 const ajv = new Ajv2020({ strict: false, allErrors: true });
 addFormats(ajv);
@@ -48,7 +48,7 @@ if (!manifests.length) {
 
 const validate = ajv.getSchema('https://twinfile.org/schemas/1/twinfile/twinfile.schema.json');
 if (!validate) {
-  console.error('check-all: missing twinfile.schema.json from @local-hosting/twinfile');
+  console.error('check-all: missing twinfile.schema.json from @twinfile/twinfile');
   process.exit(1);
 }
 

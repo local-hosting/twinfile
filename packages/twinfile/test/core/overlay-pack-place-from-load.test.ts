@@ -8,8 +8,8 @@ import {
   catalogResolveOptions,
   loadTwinfile,
   resolveTwinfileByRef,
-} from '@local-hosting/twinfile';
-import { resolveTwinfileRoot, resolveTypeExamplesRoot } from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
+import { resolveTwinfileRoot, resolveTypeExamplesRoot } from '@twinfile/twinfile';
 
 describe('overlay pack place with monorepo from:', () => {
   it('loadTwinfile succeeds when inheriting a flat catalog base (place archetype hook)', () => {
@@ -96,7 +96,7 @@ steps:
     );
 
     expect(loadTwinfile(unitRoot).ok).toBe(true);
-    await import('@local-hosting/twinfile');
+    await import('@twinfile/twinfile');
     expect(loadTwinfile(unitRoot).ok).toBe(true);
   });
 });

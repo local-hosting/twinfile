@@ -5,7 +5,7 @@ import { createTFPlaceRuntime } from '../../src/simulator/session/tf-place-runti
 import {
   Place,
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
 function stormSessionFixture(): BuildTwinfileResult {
   const clock = { starts_at: '2026-06-12T09:00:00-04:00', duration: 'PT6H', step: 'PT5M' };

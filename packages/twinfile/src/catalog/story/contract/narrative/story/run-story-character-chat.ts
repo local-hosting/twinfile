@@ -1,4 +1,4 @@
-import { templateReplyFromCharacterAtBeat } from '@local-hosting/twinfile/character';
+import { templateReplyFromCharacterAtBeat } from '@twinfile/twinfile/character';
 import type { CharacterStoryRun } from './character-story-run.js';
 
 export type StoryCharacterLlmInterpretInput = {

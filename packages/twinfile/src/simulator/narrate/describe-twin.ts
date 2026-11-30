@@ -1,5 +1,5 @@
-import { resolveExamplesRoot } from '@local-hosting/twinfile';
-import { mcpRunTestPromptForRun } from '@local-hosting/twinfile/mcp';
+import { resolveExamplesRoot } from '@twinfile/twinfile';
+import { mcpRunTestPromptForRun } from '@twinfile/twinfile/mcp';
 
 import { resolvePhaseStarts } from '../timeline/phase-starts.js';
 import type { ClockSpec } from '../types/twinfile-time.js';

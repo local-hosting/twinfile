@@ -1,4 +1,4 @@
-import type { TwinfileUseMode } from '@local-hosting/twinfile';
+import type { TwinfileUseMode } from '@twinfile/twinfile';
 
 import { workbenchCatalogEntryVisibleInMode, type WorkbenchCatalogEntryWithMode } from './workbench-catalog-visibility.js';
 

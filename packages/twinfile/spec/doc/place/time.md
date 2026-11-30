@@ -20,7 +20,7 @@ clock:
 
 Every sample MUST be a pure function of `t`, the **merged place** (`Place.data`), feed files, and the run seed, so a viewer can jump to any `t` in either direction and get the same answer.
 
-Implementations expose this as **`openTimelineForPlace`** / **`timeline.at(t)`** in `@local-hosting/twinfile/simulator` (see also [Glossary — World time](../glossary.md#world-time-clock-timeline-player-runner)).
+Implementations expose this as **`openTimelineForPlace`** / **`timeline.at(t)`** in `@twinfile/twinfile/simulator` (see also [Glossary — World time](../glossary.md#world-time-clock-timeline-player-runner)).
 
 ## Session and player (live)
 

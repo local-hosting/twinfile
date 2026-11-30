@@ -19,7 +19,7 @@ Source layout:
 
 Third-party bridges still publish separate npm packages that export `TwinBridge` and use `twin import --bridge npm:…` ([RFC 0006](../spec/rfcs/0006-bridge-plugins.md)).
 
-Repository: **https://github.com/twinfile/twinfile/tree/main/packages/bridge** (private). Conformance vectors live in [`@local-hosting/twinfile`](../spec/conf/map/).
+Repository: **https://github.com/twinfile/twinfile/tree/main/packages/bridge** (private). Conformance vectors live in [`@twinfile/twinfile`](../spec/conf/map/).
 
 ### CI secrets
 

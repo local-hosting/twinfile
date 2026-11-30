@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
 
-import { createClock } from '@local-hosting/twinfile/simulator';
+import { createClock } from '@twinfile/twinfile/simulator';
 import {
   formatLocalDateTime,
   parseLocalDateTime,
   resolveScrubT,
   snapTToClock,
   tFromInstant,
-} from '@local-hosting/twinfile/simulator';
+} from '@twinfile/twinfile/simulator';
 
 const clockSpec = {
   starts_at: '2026-06-12T09:00:00-04:00',

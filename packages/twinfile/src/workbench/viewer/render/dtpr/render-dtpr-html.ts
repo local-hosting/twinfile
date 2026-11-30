@@ -3,7 +3,7 @@ import {
   flattenInlineElementIds,
   humanizeDtprElementId,
   resolveDtprSchemaVersion,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 import { renderJsonViewerHtml } from '../lib/json-viewer-html.js';
 
