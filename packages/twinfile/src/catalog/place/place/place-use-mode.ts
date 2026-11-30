@@ -1,4 +1,4 @@
-import type { TwinfileUseMode } from '@local-hosting/twinfile';
+import type { TwinfileUseMode } from '@twinfile/twinfile';
 
 export type PlaceRowWithRoles = { roles?: unknown; [key: string]: unknown };
 

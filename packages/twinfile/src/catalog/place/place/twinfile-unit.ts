@@ -5,14 +5,14 @@ import {
   twinHeadPath,
   type LoadedTwinfile,
   type Result,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 import { buildTwinfile, type BuildTwinfileOptions } from '../build/build-twinfile.js';
 import type { Place } from './built-place.js';
 
 /**
  * Handle to a Twinfile unit on disk (`<unit>.twin.yaml` + layer tree).
- * Call {@link Twinfile.build} to produce a {@link Place}; wrap with `TFPlace` in `@local-hosting/twinfile/simulator` for playback.
+ * Call {@link Twinfile.build} to produce a {@link Place}; wrap with `TFPlace` in `@twinfile/twinfile/simulator` for playback.
  */
 export class Twinfile {
   readonly root: string;

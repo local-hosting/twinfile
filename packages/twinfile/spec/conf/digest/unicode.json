@@ -1,4 +1,4 @@
 {
-  "note": "Reference vector for JCS digest fixtures; verified by @local-hosting/twinfile",
+  "note": "Reference vector for JCS digest fixtures; verified by @twinfile/twinfile",
   "payload": { "title": "café", "value": 1.0 }
 }

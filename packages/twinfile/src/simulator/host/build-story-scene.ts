@@ -2,8 +2,8 @@ import {
   buildTwinfile,
   type BuildTwinfileOptions,
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
-import { ok, type Result } from '@local-hosting/twinfile';
+} from '@twinfile/twinfile/place';
+import { ok, type Result } from '@twinfile/twinfile';
 
 import {
   resolveStorySceneAddress,
@@ -19,7 +19,7 @@ export type BuildStorySceneResult = {
   storyRoot: string;
 };
 
-/** Build one scene run via `@local-hosting/twinfile/place` (compose stays out of playback). */
+/** Build one scene run via `@twinfile/twinfile/place` (compose stays out of playback). */
 export async function buildStoryScene(
   storyRoot: string,
   options?: BuildStorySceneOptions,

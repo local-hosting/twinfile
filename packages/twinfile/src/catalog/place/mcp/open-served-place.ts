@@ -1,7 +1,7 @@
 import { resolve } from 'node:path';
 
 import { buildTwinfile, type BuildTwinfileResult } from '../build/build-twinfile.js';
-import { resolveExamplesRoot } from '@local-hosting/twinfile';
+import { resolveExamplesRoot } from '@twinfile/twinfile';
 
 export type McpServeOptions = {
   allowRuns?: boolean;

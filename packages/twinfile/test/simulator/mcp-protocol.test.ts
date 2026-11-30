@@ -5,9 +5,9 @@ import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
 
-import { handleMcpProtocolMessage, type McpSession } from '@local-hosting/twinfile/simulator';
+import { handleMcpProtocolMessage, type McpSession } from '@twinfile/twinfile/simulator';
 import { goldenSceneRun, testExamplesRoot } from '../helpers/catalog-test-roots.js';
-import { twinHeadPath } from '@local-hosting/twinfile';
+import { twinHeadPath } from '@twinfile/twinfile';
 
 const examplesRoot = testExamplesRoot(dirname(fileURLToPath(import.meta.url)));
 const shop = join(examplesRoot, 'shop');

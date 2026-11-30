@@ -5,7 +5,7 @@ import {
   ok,
   sceneAddress,
   type Result,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 export type ResolveStorySceneAddressOptions = {
   sceneId?: string;

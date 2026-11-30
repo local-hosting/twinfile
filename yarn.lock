@@ -1004,23 +1004,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@local-hosting/geokit@npm:0.4.13":
-  version: 0.4.13
-  resolution: "@local-hosting/geokit@npm:0.4.13"
+"@local-hosting/geokit@npm:0.4.15":
+  version: 0.4.15
+  resolution: "@local-hosting/geokit@npm:0.4.15"
   dependencies:
-    "@maptiler/sdk": "npm:5.0.0"
-    "@protomaps/basemaps": "npm:^5.7.2"
     "@turf/along": "npm:^7.3.0"
     "@turf/area": "npm:^7.3.0"
     "@turf/bbox": "npm:^7.3.0"
     "@turf/bbox-polygon": "npm:^7.3.0"
     "@turf/bearing": "npm:^7.3.0"
-    "@turf/boolean-contains": "npm:^7.3.0"
     "@turf/boolean-point-in-polygon": "npm:^7.3.0"
-    "@turf/buffer": "npm:^7.3.0"
     "@turf/center": "npm:^7.3.0"
     "@turf/centroid": "npm:^7.3.0"
-    "@turf/convex": "npm:^7.3.0"
     "@turf/destination": "npm:^7.3.0"
     "@turf/difference": "npm:^7.3.1"
     "@turf/helpers": "npm:^7.3.0"
@@ -1031,20 +1026,30 @@ __metadata:
     "@turf/point-to-line-distance": "npm:^7.3.0"
     "@turf/simplify": "npm:^7.3.0"
     "@turf/union": "npm:^7.3.1"
-    "@types/geojson": "npm:^7946.0.16"
     h3-js: "npm:^4.3.0"
     latlon-geohash: "npm:^2.0.0"
     lru-cache: "npm:^11.2.4"
-    mapbox-gl: "npm:^3.17.0"
-    maplibre-gl: "npm:~6.11.2"
+    maplibre-gl: "npm:~6.20.0"
     pmtiles: "npm:^4.5.0"
-    shapefile: "npm:^0.6.6"
     topojson-client: "npm:^3.1.0"
     topojson-server: "npm:^3.0.1"
     topojson-simplify: "npm:^3.0.3"
   peerDependencies:
     "@local-hosting/logger": ^0.1.10
-  checksum: 10c0/b11d4c77a5a30f8ed340271bcdec1432f217f5c2e04619d6b5359cb29df4df71d0aa87eb4c1951021d76f0a1df786bc9129e13d367c6403bf7193bca67df693d
+    "@maptiler/sdk": ^5.0.0
+    "@protomaps/basemaps": ^5.7.2
+    "@turf/buffer": ^7.3.0
+    mapbox-gl: ^3.17.0
+  peerDependenciesMeta:
+    "@maptiler/sdk":
+      optional: true
+    "@protomaps/basemaps":
+      optional: true
+    "@turf/buffer":
+      optional: true
+    mapbox-gl:
+      optional: true
+  checksum: 10c0/1fcbb375f670cb4a9e1992fe303616bdb6e715ba820f2af82b5a2248171f2846beeff84c7719409f8129bd06d250d9e75f59f2bc3473666da27bbcb653294b4e
   languageName: node
   linkType: hard
 
@@ -1064,14 +1069,14 @@ __metadata:
   dependencies:
     "@algolia/autocomplete-core": "npm:^1.19.2"
     "@headlessui/react": "npm:^2.2.6"
-    "@local-hosting/geokit": "npm:0.4.13"
-    "@local-hosting/twinfile": "workspace:packages/twinfile"
+    "@local-hosting/geokit": "npm:0.4.15"
     "@mdx-js/loader": "npm:^3.1.0"
     "@mdx-js/react": "npm:^3.1.0"
     "@next/mdx": "npm:16.1.6"
     "@sindresorhus/slugify": "npm:^2.2.1"
     "@tailwindcss/postcss": "npm:^4.3.3"
     "@tailwindcss/typography": "npm:^0.5.16"
+    "@twinfile/twinfile": "workspace:packages/twinfile"
     "@types/mdx": "npm:^2.0.13"
     "@types/node": "npm:^24.1.0"
     "@types/react": "npm:19.2.14"
@@ -1119,36 +1124,6 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@local-hosting/twinfile@workspace:packages/twinfile":
-  version: 0.0.0-use.local
-  resolution: "@local-hosting/twinfile@workspace:packages/twinfile"
-  dependencies:
-    "@local-hosting/geotypes": "npm:^0.2.0"
-    "@noble/hashes": "npm:^2.0.0"
-    "@types/chance": "npm:^1.1.6"
-    "@types/js-yaml": "npm:^4.0.9"
-    "@types/node": "npm:^24.0.0"
-    ajv: "npm:^8.17.1"
-    ajv-formats: "npm:^3.0.1"
-    chance: "npm:^1.1.12"
-    js-yaml: "npm:^4.1.0"
-    nanoid: "npm:^5.1.6"
-    tar: "npm:^7.4.3"
-    typescript: "npm:^5.8.3"
-    vitest: "npm:^4.1.12"
-    web-ifc: "npm:^0.0.78"
-    yaml: "npm:^2.6.1"
-    zod: "npm:^4.1.11"
-  peerDependencies:
-    web-ifc: ^0.0.78
-  peerDependenciesMeta:
-    web-ifc:
-      optional: true
-  bin:
-    twin: ./dist/cli/twin.js
-  languageName: unknown
-  linkType: soft
-
 "@mapbox/jsonlint-lines-primitives@npm:^2.0.3":
   version: 2.0.3
   resolution: "@mapbox/jsonlint-lines-primitives@npm:2.0.3"
@@ -1163,7 +1138,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mapbox/tiny-sdf@npm:^2.2.0":
+"@mapbox/tiny-sdf@npm:^2.3.0":
   version: 2.3.0
   resolution: "@mapbox/tiny-sdf@npm:2.3.0"
   checksum: 10c0/999e2e94d97804346fe8c3a01d97263c43dfe65210bef6d1e20698c9d52e28e13e9093d0526e0dcd503ab2dde37f60d6158a2bb766d6bbe82b823430e3dc5515
@@ -1188,16 +1163,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@maplibre/geojson-vt@npm:^6.1.1":
-  version: 6.3.3
-  resolution: "@maplibre/geojson-vt@npm:6.3.3"
+"@maplibre/geojson-vt@npm:^7.0.1":
+  version: 7.0.1
+  resolution: "@maplibre/geojson-vt@npm:7.0.1"
   dependencies:
     kdbush: "npm:^4.1.0"
-  checksum: 10c0/84fa9ae08e402ea199a046a471a60607f521e382de8b3d810058fcf5f1db0d9dd807c0fbd2525fb55035d939afa182497f2b29ada900d2e6904c92f465c1e060
+  checksum: 10c0/42e0df5ac5601feab6a4bef9955f1c35fe97d317876c835c9311e603dcf984a9d5cf409b2e3840f1c9fd113bbe62def96eee39f08a26275b32d23c7b50cf7ab2
   languageName: node
   linkType: hard
 
-"@maplibre/maplibre-gl-style-spec@npm:^26.4.4":
+"@maplibre/maplibre-gl-style-spec@npm:^26.11.0":
   version: 26.11.0
   resolution: "@maplibre/maplibre-gl-style-spec@npm:26.11.0"
   dependencies:
@@ -1224,7 +1199,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@maplibre/vt-pbf@npm:^4.3.2":
+"@maplibre/vt-pbf@npm:^4.3.3":
   version: 4.3.3
   resolution: "@maplibre/vt-pbf@npm:4.3.3"
   dependencies:
@@ -1232,30 +1207,6 @@ __metadata:
     "@types/geojson": "npm:^7946.0.16"
     pbf: "npm:^5.1.2"
   checksum: 10c0/62cf2e714c819f9448302d922e9fd415c5182fd208d1a3e38cb453641aea7d8b740c3d9225dec4594435d4952a9ca0aee87fd538aecd3698572bb6e7598ac17f
-  languageName: node
-  linkType: hard
-
-"@maptiler/client@npm:^3.3.0":
-  version: 3.3.0
-  resolution: "@maptiler/client@npm:3.3.0"
-  dependencies:
-    quick-lru: "npm:^7.0.0"
-  checksum: 10c0/98723dd6991401f2d6de66eb6676a55716b9a81af4325d1a4c7ffe11d6d4394907893d5673ce2dd989291721d96af7eb5d2ea00e095895ebe7e34ae2b691052e
-  languageName: node
-  linkType: hard
-
-"@maptiler/sdk@npm:5.0.0":
-  version: 5.0.0
-  resolution: "@maptiler/sdk@npm:5.0.0"
-  dependencies:
-    "@maplibre/maplibre-gl-style-spec": "npm:^26.4.4"
-    "@maptiler/client": "npm:^3.3.0"
-    events: "npm:^3.3.0"
-    gl-matrix: "npm:^3.4.4"
-    js-base64: "npm:^3.7.7"
-    maplibre-gl: "npm:6.11.2"
-    uuid: "npm:^14.0.0"
-  checksum: 10c0/92543cd4750ac5a61314339ebf405228026de67cd743e8bc551da0cedd40d2b7f9fe0f023ec7849774b7a057248358199eeb4bea9b42cd2e4b785a69012724ea
   languageName: node
   linkType: hard
 
@@ -1478,15 +1429,6 @@ __metadata:
   version: 0.156.0
   resolution: "@oxc-project/types@npm:0.156.0"
   checksum: 10c0/7f101d33e967179c10d38708c71c8c602ad862843a788603d6b8c2accebf2fce420ca95a26d74d90bc35db36daa0a8285c3af1589c38ae20e46e47153549313f
-  languageName: node
-  linkType: hard
-
-"@protomaps/basemaps@npm:^5.7.2":
-  version: 5.7.2
-  resolution: "@protomaps/basemaps@npm:5.7.2"
-  bin:
-    generate_style: src/cli.ts
-  checksum: 10c0/f845935071b0960827e57e0ad7f29108c9f9f0288064c039c174b12762f3219e2458fa8393c6168c8692d71d2ecb9dce45340fa208d9b114bd9bb1d8bce705d1
   languageName: node
   linkType: hard
 
@@ -1954,23 +1896,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@turf/boolean-contains@npm:^7.3.0":
-  version: 7.4.0
-  resolution: "@turf/boolean-contains@npm:7.4.0"
-  dependencies:
-    "@turf/bbox": "npm:7.4.0"
-    "@turf/boolean-point-in-polygon": "npm:7.4.0"
-    "@turf/boolean-point-on-line": "npm:7.4.0"
-    "@turf/helpers": "npm:7.4.0"
-    "@turf/invariant": "npm:7.4.0"
-    "@turf/line-split": "npm:7.4.0"
-    "@types/geojson": "npm:^7946.0.10"
-    tslib: "npm:^2.8.1"
-  checksum: 10c0/2fa6633e5ff8c0cee2e6293eb83507f0d47cae96ba36d2f6a6b46967af0dda9f021e6dfd9d68d154b0cd03e6c4852577e6a28ebfd1de6bbb8ea1638fd46c22b7
-  languageName: node
-  linkType: hard
-
-"@turf/boolean-point-in-polygon@npm:7.4.0, @turf/boolean-point-in-polygon@npm:^7.3.0":
+"@turf/boolean-point-in-polygon@npm:^7.3.0":
   version: 7.4.0
   resolution: "@turf/boolean-point-in-polygon@npm:7.4.0"
   dependencies:
@@ -1995,24 +1921,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@turf/buffer@npm:^7.3.0":
-  version: 7.4.0
-  resolution: "@turf/buffer@npm:7.4.0"
-  dependencies:
-    "@turf/bbox": "npm:7.4.0"
-    "@turf/center": "npm:7.4.0"
-    "@turf/helpers": "npm:7.4.0"
-    "@turf/jsts": "npm:^2.7.1"
-    "@turf/meta": "npm:7.4.0"
-    "@turf/projection": "npm:7.4.0"
-    "@types/geojson": "npm:^7946.0.10"
-    d3-geo: "npm:^2.0.2"
-    tslib: "npm:^2.8.1"
-  checksum: 10c0/6720084a5f4444e857d44541dfe13b1dd1cba6fa77aedbe2b63ff1cf2b51a992ba682c69efb440806bd647c92f2923352c3ca989e39e01cd209c947037b61fb0
-  languageName: node
-  linkType: hard
-
-"@turf/center@npm:7.4.0, @turf/center@npm:^7.3.0":
+"@turf/center@npm:^7.3.0":
   version: 7.4.0
   resolution: "@turf/center@npm:7.4.0"
   dependencies:
@@ -2060,19 +1969,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@turf/convex@npm:^7.3.0":
-  version: 7.4.0
-  resolution: "@turf/convex@npm:7.4.0"
-  dependencies:
-    "@turf/helpers": "npm:7.4.0"
-    "@turf/meta": "npm:7.4.0"
-    "@types/geojson": "npm:^7946.0.10"
-    concaveman: "npm:^1.2.1"
-    tslib: "npm:^2.8.1"
-  checksum: 10c0/fbd3a5f8dc68e35bec52ede2b12b3f33331215f116c8723ae259b4a250687bf5c67a52db80c99df85b1c4715e2430705ab86e71b7deb8127c44bc57d26e0384e
-  languageName: node
-  linkType: hard
-
 "@turf/destination@npm:7.4.0, @turf/destination@npm:^7.3.0":
   version: 7.4.0
   resolution: "@turf/destination@npm:7.4.0"
@@ -2110,20 +2006,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@turf/geojson-rbush@npm:7.4.0":
-  version: 7.4.0
-  resolution: "@turf/geojson-rbush@npm:7.4.0"
-  dependencies:
-    "@turf/bbox": "npm:7.4.0"
-    "@turf/helpers": "npm:7.4.0"
-    "@turf/meta": "npm:7.4.0"
-    "@types/geojson": "npm:^7946.0.10"
-    rbush: "npm:^3.0.1"
-    tslib: "npm:^2.8.1"
-  checksum: 10c0/a73f4f79c49c10444702dc98b20e75d24312b321b066fc214231f4ce508195c5aea53fa724a8aa0ab2f9ab2ab9927d5fdf35fce80b82fdbf429c406dd4a53d70
-  languageName: node
-  linkType: hard
-
 "@turf/helpers@npm:7.4.0, @turf/helpers@npm:^7.3.0":
   version: 7.4.0
   resolution: "@turf/helpers@npm:7.4.0"
@@ -2145,15 +2027,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@turf/jsts@npm:^2.7.1":
-  version: 2.7.2
-  resolution: "@turf/jsts@npm:2.7.2"
-  dependencies:
-    jsts: "npm:2.7.1"
-  checksum: 10c0/19eab63e7e26a613e7186de170d9f96c32759769a0268acac3da4c5cefc8f9f5a1274f9fc73b0cb85c5d52c9d9516167c98a42d1635e03c3a712e2a784e192c7
-  languageName: node
-  linkType: hard
-
 "@turf/length@npm:^7.3.0":
   version: 7.4.0
   resolution: "@turf/length@npm:7.4.0"
@@ -2167,7 +2040,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@turf/line-intersect@npm:7.4.0, @turf/line-intersect@npm:^7.3.0":
+"@turf/line-intersect@npm:^7.3.0":
   version: 7.4.0
   resolution: "@turf/line-intersect@npm:7.4.0"
   dependencies:
@@ -2177,38 +2050,6 @@ __metadata:
     tinyqueue: "npm:^2.0.3"
     tslib: "npm:^2.8.1"
   checksum: 10c0/02945aab639a8ae3b735f9d68dcf2a0b4885ceac95ec9dc6d34b5311e4771041ed133e2aeb0d4cf848b2839403a7059df639761a9f675315ae2fa190046912c3
-  languageName: node
-  linkType: hard
-
-"@turf/line-segment@npm:7.4.0":
-  version: 7.4.0
-  resolution: "@turf/line-segment@npm:7.4.0"
-  dependencies:
-    "@turf/helpers": "npm:7.4.0"
-    "@turf/invariant": "npm:7.4.0"
-    "@turf/meta": "npm:7.4.0"
-    "@types/geojson": "npm:^7946.0.10"
-    tslib: "npm:^2.8.1"
-  checksum: 10c0/7ea8036858adf78da867242d39bc34533c5d663255fee5bb638fd2729c8c3c0265ef5d763aa6b4f1b806c3f2b3a7223666592a85635d6d981a4e90fbd410ae4a
-  languageName: node
-  linkType: hard
-
-"@turf/line-split@npm:7.4.0":
-  version: 7.4.0
-  resolution: "@turf/line-split@npm:7.4.0"
-  dependencies:
-    "@turf/bbox": "npm:7.4.0"
-    "@turf/geojson-rbush": "npm:7.4.0"
-    "@turf/helpers": "npm:7.4.0"
-    "@turf/invariant": "npm:7.4.0"
-    "@turf/line-intersect": "npm:7.4.0"
-    "@turf/line-segment": "npm:7.4.0"
-    "@turf/meta": "npm:7.4.0"
-    "@turf/nearest-point-on-line": "npm:7.4.0"
-    "@turf/truncate": "npm:7.4.0"
-    "@types/geojson": "npm:^7946.0.10"
-    tslib: "npm:^2.8.1"
-  checksum: 10c0/2fdb0f93298a166cf13350274ca9fecb209b05c33efa5b54e516bbf907d242ef4c58cc729b8948a57709ee6c1422529580f812ff5236fff2e41ec259f87a2269
   languageName: node
   linkType: hard
 
@@ -2321,18 +2162,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@turf/truncate@npm:7.4.0":
-  version: 7.4.0
-  resolution: "@turf/truncate@npm:7.4.0"
-  dependencies:
-    "@turf/helpers": "npm:7.4.0"
-    "@turf/meta": "npm:7.4.0"
-    "@types/geojson": "npm:^7946.0.10"
-    tslib: "npm:^2.8.1"
-  checksum: 10c0/56b87146b0ac7a84ea9df8e43bb7065dbd2ceadbc6e41016a7d8ab1c11136b8db984fd2fe8a4653ae41c304a594d4438f4d0fb8f9928cccd4ae74ca4800da9d9
-  languageName: node
-  linkType: hard
-
 "@turf/union@npm:^7.3.1":
   version: 7.4.0
   resolution: "@turf/union@npm:7.4.0"
@@ -2345,6 +2174,36 @@ __metadata:
   checksum: 10c0/1f30ba610e3913e6b0bdb5283d1858b35873667c31b70dd87658fe033617d8093ad46277f2c5f4a2146780d4699a7e13d822f5fb688ec2a412cae1b2111ec27a
   languageName: node
   linkType: hard
+
+"@twinfile/twinfile@workspace:packages/twinfile":
+  version: 0.0.0-use.local
+  resolution: "@twinfile/twinfile@workspace:packages/twinfile"
+  dependencies:
+    "@local-hosting/geotypes": "npm:^0.2.0"
+    "@noble/hashes": "npm:^2.0.0"
+    "@types/chance": "npm:^1.1.6"
+    "@types/js-yaml": "npm:^4.0.9"
+    "@types/node": "npm:^24.0.0"
+    ajv: "npm:^8.17.1"
+    ajv-formats: "npm:^3.0.1"
+    chance: "npm:^1.1.12"
+    js-yaml: "npm:^4.1.0"
+    nanoid: "npm:^5.1.6"
+    tar: "npm:^7.4.3"
+    typescript: "npm:^5.8.3"
+    vitest: "npm:^4.1.12"
+    web-ifc: "npm:^0.0.78"
+    yaml: "npm:^2.6.1"
+    zod: "npm:^4.1.11"
+  peerDependencies:
+    web-ifc: ^0.0.78
+  peerDependenciesMeta:
+    web-ifc:
+      optional: true
+  bin:
+    twin: ./dist/cli/twin.js
+  languageName: unknown
+  linkType: soft
 
 "@tybys/wasm-util@npm:^0.10.3":
   version: 0.10.5
@@ -3026,13 +2885,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"array-source@npm:0.0":
-  version: 0.0.4
-  resolution: "array-source@npm:0.0.4"
-  checksum: 10c0/05176f3df2ed37e1b9a685d87e158a0299f4aed5587406db23cb335a4ff0e556a7672ba34c94d5c1d30906355ee1d764ab5617419cb8daf147d081c091c29f98
-  languageName: node
-  linkType: hard
-
 "array.prototype.findlast@npm:^1.2.5":
   version: 1.2.5
   resolution: "array.prototype.findlast@npm:1.2.5"
@@ -3460,18 +3312,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"concaveman@npm:^1.2.1":
-  version: 1.2.1
-  resolution: "concaveman@npm:1.2.1"
-  dependencies:
-    point-in-polygon: "npm:^1.1.0"
-    rbush: "npm:^3.0.1"
-    robust-predicates: "npm:^2.0.4"
-    tinyqueue: "npm:^2.0.3"
-  checksum: 10c0/7c4cc79c9a77afadf99161fc586be4b05a82bc1fe7239a3893818fb390dfcce0d5cb0876e5f3dfe721e12a1f64d8bc1c768446e281f4b5b44d70e2ca94bf29e6
-  languageName: node
-  linkType: hard
-
 "convert-source-map@npm:^2.0.0":
   version: 2.0.0
   resolution: "convert-source-map@npm:2.0.0"
@@ -3503,24 +3343,6 @@ __metadata:
   version: 3.2.4
   resolution: "csstype@npm:3.2.4"
   checksum: 10c0/29568f520e1e47b2e6e88e2cffe3b5369f08c1245c73e69595623cafb38816bd353387e0d665ce4330cfe2c9244f2a4671abe761cbd0b535bc27fab12b6b8a25
-  languageName: node
-  linkType: hard
-
-"d3-array@npm:^2.5.0":
-  version: 2.12.1
-  resolution: "d3-array@npm:2.12.1"
-  dependencies:
-    internmap: "npm:^1.0.0"
-  checksum: 10c0/7eca10427a9f113a4ca6a0f7301127cab26043fd5e362631ef5a0edd1c4b2dd70c56ed317566700c31e4a6d88b55f3951aaba192291817f243b730cb2352882e
-  languageName: node
-  linkType: hard
-
-"d3-geo@npm:^2.0.2":
-  version: 2.0.2
-  resolution: "d3-geo@npm:2.0.2"
-  dependencies:
-    d3-array: "npm:^2.5.0"
-  checksum: 10c0/6836feb33036f03ec1dc728d64171f3eb40ee2c1c0f2e28232055aa317e5e2d481075294babb9553596e2080496eda119b8a43c51f71c893e6258ccf002bd7f8
   languageName: node
   linkType: hard
 
@@ -3666,7 +3488,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"earcut@npm:^3.2.3":
+"earcut@npm:^3.2.4":
   version: 3.2.4
   resolution: "earcut@npm:3.2.4"
   checksum: 10c0/c50c93a6a0b56aadbe9d225322184f93b6b6dff81f2ca6e6bd8bb1141eaefc5116aac4c969f576bc2569d9c6ddd5108d74bf3825b3fd5529ebcc59c9f2b55e5a
@@ -4287,13 +4109,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"events@npm:^3.3.0":
-  version: 3.3.0
-  resolution: "events@npm:3.3.0"
-  checksum: 10c0/d6b6f2adbccbcda74ddbab52ed07db727ef52e31a61ed26db9feb7dc62af7fc8e060defa65e5f8af9449b86b52cc1a1f6a79f2eafcf4e62add2b7a1fa4a432f6
-  languageName: node
-  linkType: hard
-
 "expect-type@npm:^1.3.0":
   version: 1.4.0
   resolution: "expect-type@npm:1.4.0"
@@ -4403,15 +4218,6 @@ __metadata:
   dependencies:
     flat-cache: "npm:^4.0.0"
   checksum: 10c0/9e2b5938b1cd9b6d7e3612bdc533afd4ac17b2fc646569e9a8abbf2eb48e5eb8e316bc38815a3ef6a1b456f4107f0d0f055a614ca613e75db6bf9ff4d72c1638
-  languageName: node
-  linkType: hard
-
-"file-source@npm:0.6":
-  version: 0.6.1
-  resolution: "file-source@npm:0.6.1"
-  dependencies:
-    stream-source: "npm:0.3"
-  checksum: 10c0/326a7bae5a2da9cee8ab4a78bb96008197102945b73e9c5cbfc6aa20d271f0d3b7b0fc4dc672064e314ded000d404f6ddbecf1cf0136bdf3acf1670e4130a8a4
   languageName: node
   linkType: hard
 
@@ -4866,13 +4672,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"internmap@npm:^1.0.0":
-  version: 1.0.1
-  resolution: "internmap@npm:1.0.1"
-  checksum: 10c0/60942be815ca19da643b6d4f23bd0bf4e8c97abbd080fb963fe67583b60bdfb3530448ad4486bae40810e92317bded9995cc31411218acc750d72cd4e8646eee
-  languageName: node
-  linkType: hard
-
 "is-alphabetical@npm:^2.0.0":
   version: 2.0.1
   resolution: "is-alphabetical@npm:2.0.1"
@@ -5213,13 +5012,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"js-base64@npm:^3.7.7":
-  version: 3.9.8
-  resolution: "js-base64@npm:3.9.8"
-  checksum: 10c0/5b7d2289cafd062efc6d87b7f274264b42af209d75c28f315f00c3ac01fcd921c676d4c5331fd442e11fb9044b73c94b5686bde003f26e5598ae5138a817ca92
-  languageName: node
-  linkType: hard
-
 "js-tokens@npm:^3.0.0 || ^4.0.0, js-tokens@npm:^4.0.0":
   version: 4.0.0
   resolution: "js-tokens@npm:4.0.0"
@@ -5306,13 +5098,6 @@ __metadata:
   version: 3.3.1
   resolution: "jsonc-parser@npm:3.3.1"
   checksum: 10c0/269c3ae0a0e4f907a914bf334306c384aabb9929bd8c99f909275ebd5c2d3bc70b9bcd119ad794f339dec9f24b6a4ee9cd5a8ab2e6435e730ad4075388fc2ab6
-  languageName: node
-  linkType: hard
-
-"jsts@npm:2.7.1":
-  version: 2.7.1
-  resolution: "jsts@npm:2.7.1"
-  checksum: 10c0/57752f181eafef7af3f7e0b374ec0a820288bf0c9dc2d3a854643092331431d6f091a26c7a3947634a92cd64990004f4ddd750b0e95d7f8f6711e1d7bdc8237c
   languageName: node
   linkType: hard
 
@@ -5576,36 +5361,30 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mapbox-gl@npm:^3.17.0":
-  version: 3.36.0
-  resolution: "mapbox-gl@npm:3.36.0"
-  checksum: 10c0/ea0f64bdd3ea4427308651ea84cae32d8fdbd0dbb5f59c2f62a8b4a96289fa592e2e99bf7bf5d72e69fa9314abf811298a2258134d938bb451fc1ca78ef1068e
-  languageName: node
-  linkType: hard
-
-"maplibre-gl@npm:6.11.2, maplibre-gl@npm:~6.11.2":
-  version: 6.11.2
-  resolution: "maplibre-gl@npm:6.11.2"
+"maplibre-gl@npm:~6.20.0":
+  version: 6.20.0
+  resolution: "maplibre-gl@npm:6.20.0"
   dependencies:
     "@mapbox/point-geometry": "npm:^1.1.0"
-    "@mapbox/tiny-sdf": "npm:^2.2.0"
+    "@mapbox/tiny-sdf": "npm:^2.3.0"
     "@mapbox/unitbezier": "npm:^1.0.0"
     "@mapbox/vector-tile": "npm:^3.0.0"
-    "@maplibre/geojson-vt": "npm:^6.1.1"
-    "@maplibre/maplibre-gl-style-spec": "npm:^26.4.4"
+    "@maplibre/geojson-vt": "npm:^7.0.1"
+    "@maplibre/maplibre-gl-style-spec": "npm:^26.11.0"
     "@maplibre/mlt": "npm:^1.3.0"
-    "@maplibre/vt-pbf": "npm:^4.3.2"
+    "@maplibre/vt-pbf": "npm:^4.3.3"
     "@types/geojson": "npm:^7946.0.16"
     bidi-js: "npm:^1.1.0"
-    earcut: "npm:^3.2.3"
+    earcut: "npm:^3.2.4"
     gl-matrix: "npm:^3.4.4"
     kdbush: "npm:^4.1.0"
     murmurhash-js: "npm:^1.0.0"
-    pbf: "npm:^5.1.2"
+    pbf: "npm:^5.2.0"
     potpack: "npm:^2.1.0"
     quickselect: "npm:^3.0.0"
     tinyqueue: "npm:^3.0.0"
-  checksum: 10c0/c1fea2904b23ff42b5c4802547c460de40f0ea34eabee8291a922b653de0deffdcafc29862f7834481b5805ab91726382a9892134c752839c6f84bd95886a6d4
+    zustand: "npm:^5.1.0"
+  checksum: 10c0/db2b7fd603f39b38df7fbb55d5ce8953ba07589faeebd6ecfd581322457e0dd7081cdbf6d1cd9cb18aef47e4ddbda28a4a12fd35d087c656e55a81a995c203ba
   languageName: node
   linkType: hard
 
@@ -6738,16 +6517,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-source@npm:0.1":
-  version: 0.1.3
-  resolution: "path-source@npm:0.1.3"
-  dependencies:
-    array-source: "npm:0.0"
-    file-source: "npm:0.6"
-  checksum: 10c0/8814d7a845695ddeb03df57911359b7950083f3adcab56145f85da99e3c73f9c88b1848a01b06c70217efd4f0bbae5a9c6838c81e093a5ef1b7e2894133003e3
-  languageName: node
-  linkType: hard
-
 "pathe@npm:^2.0.3":
   version: 2.0.3
   resolution: "pathe@npm:2.0.3"
@@ -6755,7 +6524,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"pbf@npm:^5.0.0, pbf@npm:^5.1.2":
+"pbf@npm:^5.0.0, pbf@npm:^5.1.2, pbf@npm:^5.2.0":
   version: 5.2.1
   resolution: "pbf@npm:5.2.1"
   dependencies:
@@ -6802,13 +6571,6 @@ __metadata:
   dependencies:
     robust-predicates: "npm:^3.0.2"
   checksum: 10c0/12badef8b15216acdae7d609a8aca1b916d6a9cac2f53ace2928e3b521bee57224489ea8fba41d001c0c05c50e64152c175e3d6583d8cad6fe7af929f082b49a
-  languageName: node
-  linkType: hard
-
-"point-in-polygon@npm:^1.1.0":
-  version: 1.1.0
-  resolution: "point-in-polygon@npm:1.1.0"
-  checksum: 10c0/de00419585ee25555d97585b7a23eeb2464a87ef29404264bee55654ca2ecab5a5a99d33e689c07d045faf80091e838f44a1fd130bdd6134493df53114947343
   languageName: node
   linkType: hard
 
@@ -7002,33 +6764,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"quick-lru@npm:^7.0.0":
-  version: 7.3.0
-  resolution: "quick-lru@npm:7.3.0"
-  checksum: 10c0/28dc8eaadcd489d26917f238ad27a6b09f8fe3a609152b0a4f399d5805094e07b56fe1e8c0d7ade0c11463c31bef329803672effc559601daf160a85f578fd05
-  languageName: node
-  linkType: hard
-
-"quickselect@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "quickselect@npm:2.0.0"
-  checksum: 10c0/6c8d591bc73beae4c1996b7b7138233a7dbbbdde29b7b6d822a02d08cd220fd27613f47d6e9635989b12e250d42ef9da3448de1ed12ad962974e207ab3c3562c
-  languageName: node
-  linkType: hard
-
 "quickselect@npm:^3.0.0":
   version: 3.0.0
   resolution: "quickselect@npm:3.0.0"
   checksum: 10c0/3a0d33b0ec06841d953accdfd735aa3d8b7922cddd12970544a2c4b0278871280d8f5ba496803600693c1e7b7b2fb57c31d2b14d99132f478888006a1be6e6b7
-  languageName: node
-  linkType: hard
-
-"rbush@npm:^3.0.1":
-  version: 3.0.1
-  resolution: "rbush@npm:3.0.1"
-  dependencies:
-    quickselect: "npm:^2.0.0"
-  checksum: 10c0/55311586c30cdedaa2220de6f1da45fe1fa806263afbf7b6f4c0078983830c2abc7771187896d68bfc9078cb279079fb4c84971831da4b74384aab2c2c417758
   languageName: node
   linkType: hard
 
@@ -7507,23 +7246,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"shapefile@npm:^0.6.6":
-  version: 0.6.6
-  resolution: "shapefile@npm:0.6.6"
-  dependencies:
-    array-source: "npm:0.0"
-    commander: "npm:2"
-    path-source: "npm:0.1"
-    slice-source: "npm:0.4"
-    stream-source: "npm:0.3"
-    text-encoding: "npm:^0.6.4"
-  bin:
-    dbf2json: bin/dbf2json
-    shp2json: bin/shp2json
-  checksum: 10c0/419f39e8422743466486646d613b08be895b5d86a576426450e5c645af801ea683a82127dc39ab57fa82c867769dbe4abe990aad177fb51978ce3950b449cfb1
-  languageName: node
-  linkType: hard
-
 "sharp@npm:0.34.3":
   version: 0.34.3
   resolution: "sharp@npm:0.34.3"
@@ -7787,13 +7509,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"slice-source@npm:0.4":
-  version: 0.4.1
-  resolution: "slice-source@npm:0.4.1"
-  checksum: 10c0/a36569e6d202c2cade2b943011807426104e90b0573d773ad80421013fd3ffab4da0f49fb0602b5adf06745313d79316349c60e1afc179da8a752d2c2b6de2f0
-  languageName: node
-  linkType: hard
-
 "source-map-js@npm:^1.0.2, source-map-js@npm:^1.2.1, source-map-js@npm:^1.2.2":
   version: 1.2.3
   resolution: "source-map-js@npm:1.2.3"
@@ -7850,13 +7565,6 @@ __metadata:
     es-errors: "npm:^1.3.0"
     internal-slot: "npm:^1.1.0"
   checksum: 10c0/de4e45706bb4c0354a4b1122a2b8cc45a639e86206807ce0baf390ee9218d3ef181923fa4d2b67443367c491aa255c5fbaa64bb74648e3c5b48299928af86c09
-  languageName: node
-  linkType: hard
-
-"stream-source@npm:0.3":
-  version: 0.3.5
-  resolution: "stream-source@npm:0.3.5"
-  checksum: 10c0/9acd4d8924fe232f711b91390d4a4ed98667709b59c166dae242292c8ebf8bc9ea026f93d160097cd7dffe432cd8eaedefb33b22e76c7719c33068bb9e91cafa
   languageName: node
   linkType: hard
 
@@ -8055,13 +7763,6 @@ __metadata:
     minizlib: "npm:^3.1.0"
     yallist: "npm:^5.0.0"
   checksum: 10c0/41324dc475f655e6a322729dacac14e3114ed4b18cba350be5d1eb52b1aa2794a1c78c2a5b7f49d3d15f53c058158168121eaf6c5d2f75a0a9565b344bf3a18a
-  languageName: node
-  linkType: hard
-
-"text-encoding@npm:^0.6.4":
-  version: 0.6.4
-  resolution: "text-encoding@npm:0.6.4"
-  checksum: 10c0/3d0c4e99a9ce2849fba99b2eacf6740337d32796fe331a91101104bfe3863ba38d987018d5bba959217f5cc134c5cf4008711a777a7fbf5357d384c25cb75095
   languageName: node
   linkType: hard
 
@@ -8544,15 +8245,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"uuid@npm:^14.0.0":
-  version: 14.0.3
-  resolution: "uuid@npm:14.0.3"
-  bin:
-    uuid: dist-node/bin/uuid
-  checksum: 10c0/e56e610ae3bd1ca099244e01ee5eff502675ede4601d971b80fff993ad97236c80197340113f759e6ead501ee6a8d52648f6deef1332ce9f192c4720f4891f62
-  languageName: node
-  linkType: hard
-
 "vfile-message@npm:^4.0.0":
   version: 4.0.4
   resolution: "vfile-message@npm:4.0.4"
@@ -8867,7 +8559,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"zustand@npm:^5.0.6":
+"zustand@npm:^5.0.6, zustand@npm:^5.1.0":
   version: 5.1.0
   resolution: "zustand@npm:5.1.0"
   peerDependencies:

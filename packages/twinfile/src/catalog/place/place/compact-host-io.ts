@@ -1,4 +1,4 @@
-import type { TwinfileSummaryIoPort } from '@local-hosting/twinfile';
+import type { TwinfileSummaryIoPort } from '@twinfile/twinfile';
 
 /** Sort and drop plan controls from host port lists (workbench / summary layouts). */
 export function compactHostIo(io: {

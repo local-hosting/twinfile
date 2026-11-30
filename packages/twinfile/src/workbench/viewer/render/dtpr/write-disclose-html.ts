@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { listDtprDisclosures } from '@local-hosting/twinfile';
+import { listDtprDisclosures } from '@twinfile/twinfile';
 
 import { readDtprDocumentCss } from './read-dtpr-document-css.js';
 import { renderDisclosureArticles } from './render-disclosures.js';

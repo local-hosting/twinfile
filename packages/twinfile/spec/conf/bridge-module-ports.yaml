@@ -1,4 +1,4 @@
-# Bridge ids aligned with @local-hosting/twinfile/bridge built-ins (RFC 0006).
+# Bridge ids aligned with @twinfile/twinfile/bridge built-ins (RFC 0006).
 bridges:
   gtfs:
     ports:

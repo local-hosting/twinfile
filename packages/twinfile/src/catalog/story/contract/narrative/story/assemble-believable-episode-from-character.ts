@@ -1,6 +1,6 @@
-import type { Journey, Character } from '@local-hosting/twinfile/character';
-import type { JobContextModel } from '@local-hosting/twinfile/context';
-import { rankJobsForPersona } from '@local-hosting/twinfile/context';
+import type { Journey, Character } from '@twinfile/twinfile/character';
+import type { JobContextModel } from '@twinfile/twinfile/context';
+import { rankJobsForPersona } from '@twinfile/twinfile/context';
 import type { PlaceMount } from '../types/place-mount.js';
 
 import type { EpisodeTimingVariation } from '../types/episode-timing-variation.js';

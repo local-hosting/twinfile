@@ -8,11 +8,11 @@ Maintainer index (not published on twinfile.org). Public stack: [`STACK.md`](STA
 
 | Path | Package | Gate |
 | --- | --- | --- |
-| [`packages/twinfile/spec/`](../twinfile/spec/) | `@local-hosting/twinfile` | `yarn workspace … check` |
-| [`packages/twinfile/`](../twinfile/) | `@local-hosting/twinfile` | `check`, `conformance`, `check:examples` |
+| [`packages/twinfile/spec/`](../twinfile/spec/) | `@twinfile/twinfile` | `yarn workspace … check` |
+| [`packages/twinfile/`](../twinfile/) | `@twinfile/twinfile` | `check`, `conformance`, `check:examples` |
 | [`packages/twinfile/src/catalog/place/examples/`](../../packages/twinfile/src/catalog/place/examples/) | place golden catalog | `check:examples` / `check:catalog-golden` |
-| [`packages/twinfile/src/catalog/<type>/`](../../packages/twinfile/src/catalog/) | `@local-hosting/twinfile/<type>` subpath | tests under `packages/twinfile` |
-| [`packages/twinfile/src/simulator/`](../twinfile/src/simulator/) | `@local-hosting/twinfile/simulator` | `yarn check` |
+| [`packages/twinfile/src/catalog/<type>/`](../../packages/twinfile/src/catalog/) | `@twinfile/twinfile/<type>` subpath | tests under `packages/twinfile` |
+| [`packages/twinfile/src/simulator/`](../twinfile/src/simulator/) | `@twinfile/twinfile/simulator` | `yarn check` |
 | [`packages/site/`](.) | `@local-hosting/twinfile-docs` | `yarn lint`, `yarn build` |
 
 **External OSS (registry only):** [`@local-hosting/geotypes`](https://github.com/local-hosting/geotypes) — not in this org; gate in the geotypes repo, not `check:twinfile`.

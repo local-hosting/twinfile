@@ -7,8 +7,8 @@ import {
   resolveTwinfileRoot,
   resolveTypeExamplesRoot,
   twinfileDisplayName,
-} from '@local-hosting/twinfile';
-import { findTwinfileYamlPath, listSceneRunIds, loadRunUnit, sceneAddress } from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
+import { findTwinfileYamlPath, listSceneRunIds, loadRunUnit, sceneAddress } from '@twinfile/twinfile';
 import { parse as parseYaml } from 'yaml';
 
 import { attachHostPlaceCatalogIds, attachEventHostPlaceScopes } from './viewer-host-place-scope.js';

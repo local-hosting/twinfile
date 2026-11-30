@@ -1,6 +1,6 @@
 import { readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { findTwinfileYamlPath, isSceneAddress, loadRunUnit } from '@local-hosting/twinfile';
+import { findTwinfileYamlPath, isSceneAddress, loadRunUnit } from '@twinfile/twinfile';
 
 import { parse as parseYaml } from 'yaml';
 

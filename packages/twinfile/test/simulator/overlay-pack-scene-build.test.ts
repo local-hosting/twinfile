@@ -5,8 +5,8 @@ import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
 
-import { buildTwinfile } from '@local-hosting/twinfile/place';
-import { resolveAuditExamplesRoot, sceneAddress } from '@local-hosting/twinfile';
+import { buildTwinfile } from '@twinfile/twinfile/place';
+import { resolveAuditExamplesRoot, sceneAddress } from '@twinfile/twinfile';
 import { resolveAuditExamplesRoot as resolveAuditExamplesRootFromSrc } from '../../src/core/paths/resolve-examples-root.js';
 import { resolveCatalogUnitRef } from '../../src/core/load/load-twin-head-unit.js';
 

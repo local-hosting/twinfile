@@ -1,5 +1,5 @@
-import { placeRefForName } from '@local-hosting/twinfile/ref';
-import type { PlaceRef } from '@local-hosting/twinfile/character/journey/place.schema.js';
+import { placeRefForName } from '@twinfile/twinfile/ref';
+import type { PlaceRef } from '@twinfile/twinfile/character/journey/place.schema.js';
 import type { PlaceMount } from '../types/place-mount.js';
 
 import { minimalPlaceMount } from './minimal-place-mount.js';

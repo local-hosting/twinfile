@@ -1,11 +1,11 @@
-import { createTwinTypeRegistry, type TwinError, type TwinKind } from '@local-hosting/twinfile';
-import { formatTwinErrors } from '@local-hosting/twinfile/cli';
-import { module as characterModule } from '@local-hosting/twinfile/character/module';
-import { module as contextModule } from '@local-hosting/twinfile/context/module';
-import { module as eventModule } from '@local-hosting/twinfile/event/module';
-import { module as placeModule } from '@local-hosting/twinfile/place/module';
-import { module as resourceModule } from '@local-hosting/twinfile/resource/module';
-import { module as storyModule } from '@local-hosting/twinfile/story/module';
+import { createTwinTypeRegistry, type TwinError, type TwinKind } from '@twinfile/twinfile';
+import { formatTwinErrors } from '@twinfile/twinfile/cli';
+import { module as characterModule } from '@twinfile/twinfile/character/module';
+import { module as contextModule } from '@twinfile/twinfile/context/module';
+import { module as eventModule } from '@twinfile/twinfile/event/module';
+import { module as placeModule } from '@twinfile/twinfile/place/module';
+import { module as resourceModule } from '@twinfile/twinfile/resource/module';
+import { module as storyModule } from '@twinfile/twinfile/story/module';
 
 const twinTypes = createTwinTypeRegistry([
   placeModule,

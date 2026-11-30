@@ -10,17 +10,17 @@ import {
   PlaceType,
   transitDisruptionControl,
   validatePlaceTypeV1,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   loadTwinfile,
   PLACE_TYPE_SCHEMA_ID,
   validatePlaceTypeValue,
-} from '@local-hosting/twinfile';
-import { getDefaultValidator } from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
+import { getDefaultValidator } from '@twinfile/twinfile';
 import { TFPlace } from '../../src/simulator/types/tf-runtime.js';
 
 import { testCatalogRoots } from '../helpers/catalog-test-roots.js';
-import { twinHeadPath } from '@local-hosting/twinfile';
+import { twinHeadPath } from '@twinfile/twinfile';
 
 const importDir = dirname(fileURLToPath(import.meta.url));
 const { examplesRoot } = testCatalogRoots(importDir);

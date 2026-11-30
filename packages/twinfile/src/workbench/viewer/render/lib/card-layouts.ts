@@ -1,4 +1,4 @@
-import { TWINFILE_SUMMARY_LAYOUT_ID, type TwinfileSummaryLayoutV1, type TwinfileSummaryV1, type TwinfileUseMode } from '@local-hosting/twinfile';
+import { TWINFILE_SUMMARY_LAYOUT_ID, type TwinfileSummaryLayoutV1, type TwinfileSummaryV1, type TwinfileUseMode } from '@twinfile/twinfile';
 
 /** Resolve layouts for render (`place` summary layout). */
 export function summaryLayoutsForHtml(card: TwinfileSummaryV1, _mode?: TwinfileUseMode): TwinfileSummaryLayoutV1[] {

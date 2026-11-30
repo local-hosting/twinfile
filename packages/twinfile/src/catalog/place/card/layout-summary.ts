@@ -5,7 +5,7 @@ import {
   resolveExamplesRoot,
   type LayoutIndexDocument,
   type LoadedTwinfile,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 export type LayoutSummary = {
   spaces: { total: number; withParent: number };

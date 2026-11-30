@@ -1,4 +1,4 @@
-/** Keep in sync with `@local-hosting/twinfile` `twinfileManifestKindLabel`. */
+/** Keep in sync with `@twinfile/twinfile` `twinfileManifestKindLabel`. */
 export function twinfileManifestKindLabel(kind) {
   switch (kind) {
     case 'place':

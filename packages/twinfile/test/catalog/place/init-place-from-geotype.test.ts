@@ -8,8 +8,8 @@ import { describe, expect, it } from 'vitest';
 
 import { initPlaceFromGeotype } from '../../../src/cli/init-place-from-geotype.js';
 import { PLACE_DEMO_EXT_H3 } from '../../../src/place/demo-ext-h3.js';
-import { placeBaseRefForArchetype } from '@local-hosting/twinfile';
-import { twinHeadPath } from '@local-hosting/twinfile';
+import { placeBaseRefForArchetype } from '@twinfile/twinfile';
+import { twinHeadPath } from '@twinfile/twinfile';
 
 describe('initPlaceFromGeotype', () => {
   it('scaffolds a v2 place with geotype, scaffold, and from base', () => {

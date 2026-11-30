@@ -1,13 +1,13 @@
 import { join } from 'node:path';
 
-import { resolveTwinfileRoot, resolveTypeExamplesRoot } from '@local-hosting/twinfile';
+import { resolveTwinfileRoot, resolveTypeExamplesRoot } from '@twinfile/twinfile';
 import { describe, expect, it } from 'vitest';
 
 import { kind, module } from '../../../src/index.js';
 
 const exampleDir = join(resolveTypeExamplesRoot('event', resolveTwinfileRoot()), 'flood');
 
-describe('@local-hosting/twinfile/event', () => {
+describe('@twinfile/twinfile/event', () => {
   it('exports the event module', () => {
     expect(kind).toBe('event');
     expect(module.kind).toBe('event');

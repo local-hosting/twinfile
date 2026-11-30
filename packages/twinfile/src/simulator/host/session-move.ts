@@ -9,7 +9,7 @@ import type { WorldSessionEdge } from '../types/world-session.js';
 import { placeTimelineOptionsFromBuild, placeTimezoneFromBuild } from './tf-place.js';
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
 export type TwinfilePlayerMoveResult = {
   playheadT: number;

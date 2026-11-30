@@ -9,7 +9,7 @@ import {
   resolveBridgeRef,
   writeImportedFiles,
   type TwinBridge,
-} from '@local-hosting/twinfile/bridge';
+} from '@twinfile/twinfile/bridge';
 
 export type BridgeImportResult =
   | { ok: true; bridgeId: string; outDir: string; files: string[] }

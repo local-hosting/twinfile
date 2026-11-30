@@ -1,4 +1,4 @@
-import { PLACE_DEMO_EXT_H3 } from '@local-hosting/twinfile';
+import { PLACE_DEMO_EXT_H3 } from '@twinfile/twinfile';
 
 import type { TwinfileFeature } from './types/map-draft.js';
 

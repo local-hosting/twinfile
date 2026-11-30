@@ -1,7 +1,7 @@
 import { readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { loadTwinfile, resolveTypeExamplesRoot } from '@local-hosting/twinfile';
+import { loadTwinfile, resolveTypeExamplesRoot } from '@twinfile/twinfile';
 
 import type { PlaceEvent } from '../types/place-event.js';
 import { definePlaceEvent } from './place-event-request.js';

@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
 
-import { resolveGoldenSceneRun } from '@local-hosting/twinfile';
+import { resolveGoldenSceneRun } from '@twinfile/twinfile';
 
 const pkgRoot = join(dirname(fileURLToPath(import.meta.url)), '../..');
 

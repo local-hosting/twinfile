@@ -1,5 +1,5 @@
 /**
- * Browser-safe @local-hosting/twinfile surface for the workbench SPA build.
+ * Browser-safe @twinfile/twinfile surface for the workbench SPA build.
  * Avoids resolving the Node-oriented package barrel (fs, pack, MCP, …).
  */
 import type { TwinfileUseMode } from '../../core/dist/types/twinfile-spec.js';

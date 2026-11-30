@@ -1,9 +1,9 @@
-import { isTwinfileRef } from '@local-hosting/twinfile';
+import { isTwinfileRef } from '@twinfile/twinfile';
 
 import type { PlaceLayoutAxmContribution, PlaceLayoutWire } from '../types/place-layout-wire.js';
 
 export const PLACE_LAYOUT_TOOLING = {
-  name: '@local-hosting/twinfile/place',
+  name: '@twinfile/twinfile/place',
   version: '0.0.1',
 } as const;
 

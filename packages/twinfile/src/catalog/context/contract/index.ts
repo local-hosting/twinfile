@@ -1,5 +1,5 @@
 /**
- * @local-hosting/twinfile/context — Job Context Model (mountable JTBD packs).
+ * @twinfile/twinfile/context — Job Context Model (mountable JTBD packs).
  *
  * JTBD: When [Context/Circumstance], I want to [Goal/Job], so I can [Outcome/Need]
  * without [Pain Point/Obstacle].

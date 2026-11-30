@@ -1,5 +1,5 @@
 /**
- * @local-hosting/twinfile/simulator — place event catalog, timeline, and session playback (transforms built places).
+ * @twinfile/twinfile/simulator — place event catalog, timeline, and session playback (transforms built places).
  */
 
 export {

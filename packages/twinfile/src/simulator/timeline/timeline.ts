@@ -22,7 +22,7 @@ import type {
   PlaceTime,
   TrackDef,
 } from '../types/twinfile-time.js';
-import type { TwinfileUseMode } from '@local-hosting/twinfile';
+import type { TwinfileUseMode } from '@twinfile/twinfile';
 
 export type TimelineOptions = {
   clock: ClockSpec;

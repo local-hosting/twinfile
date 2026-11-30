@@ -4,8 +4,8 @@ import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
 
-import { buildTwinfile } from '@local-hosting/twinfile/place';
-import { loadTwinfile, resolveAuditExamplesRoot, sceneAddress } from '@local-hosting/twinfile';
+import { buildTwinfile } from '@twinfile/twinfile/place';
+import { loadTwinfile, resolveAuditExamplesRoot, sceneAddress } from '@twinfile/twinfile';
 
 function resolveRiverPackRoot(): string | undefined {
   const fromEnv = process.env.TF_RIVER_TWINFILE_ROOT?.trim();

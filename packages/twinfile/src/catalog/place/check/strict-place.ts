@@ -1,22 +1,22 @@
 import { join } from 'node:path';
 
-import { checkGeotypeTwinfile, isPublishedPlaceTwinfile } from '@local-hosting/twinfile';
-import { twinHeadPath } from '@local-hosting/twinfile';
+import { checkGeotypeTwinfile, isPublishedPlaceTwinfile } from '@twinfile/twinfile';
+import { twinHeadPath } from '@twinfile/twinfile';
 import {
   checkExpectsAgainstVocabulary,
   checkPlanRolesExact,
   checkPlaceRoleTags,
   checkPlaceRolesInVocabulary,
   loadEventRoleVocabulary,
-} from '@local-hosting/twinfile';
-import { ContractChecker, type ExpectsRole, type PlanRoles, type PlaceData } from '@local-hosting/twinfile';
-import type { Result, TwinError } from '@local-hosting/twinfile';
-import { err, ok } from '@local-hosting/twinfile';
-import { loadTwinfile, type LoadedTwinfile } from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
+import { ContractChecker, type ExpectsRole, type PlanRoles, type PlaceData } from '@twinfile/twinfile';
+import type { Result, TwinError } from '@twinfile/twinfile';
+import { err, ok } from '@twinfile/twinfile';
+import { loadTwinfile, type LoadedTwinfile } from '@twinfile/twinfile';
 import { listPlaceEventBindings, mergePlaceFromTwinfile } from '../place/place-inherit.js';
-import { getDefaultValidator, inlineYamlDocument, validatePlanFile } from '@local-hosting/twinfile';
-import { resolveTwinfileByRef } from '@local-hosting/twinfile';
-import { catalogResolveOptions } from '@local-hosting/twinfile';
+import { getDefaultValidator, inlineYamlDocument, validatePlanFile } from '@twinfile/twinfile';
+import { resolveTwinfileByRef } from '@twinfile/twinfile';
+import { catalogResolveOptions } from '@twinfile/twinfile';
 
 export type StrictCheckOptions = {
   examplesRoot: string;

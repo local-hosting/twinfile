@@ -1,9 +1,9 @@
-import type { Character } from '@local-hosting/twinfile/character';
+import type { Character } from '@twinfile/twinfile/character';
 import {
   rankJobsForPersona,
   type JobContextModel,
   type PersonaJobRankingSourceV1,
-} from '@local-hosting/twinfile/context';
+} from '@twinfile/twinfile/context';
 
 import type { Story } from '../types/story-narrative.js';
 import type {

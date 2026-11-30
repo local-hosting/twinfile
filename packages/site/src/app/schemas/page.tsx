@@ -7,7 +7,7 @@ import { type Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'JSON Schema',
   description:
-    'Canonical Twinfile 1.0 JSON Schema URLs served from twinfile.org (from @local-hosting/twinfile).',
+    'Canonical Twinfile 1.0 JSON Schema URLs served from twinfile.org (from @twinfile/twinfile).',
 }
 
 export default function SchemasPage() {
@@ -19,7 +19,7 @@ export default function SchemasPage() {
           Normative <strong>JSON Schema (2020-12)</strong> for Twinfile{' '}
           <strong>1.0</strong> is published at <code>/schemas/1/…</code> on this
           site. Each document’s <code>$id</code> is that public URL. Source:{' '}
-          <strong>@local-hosting/twinfile</strong> (
+          <strong>@twinfile/twinfile</strong> (
           <a href="https://github.com/twinfile/twinfile/tree/main/packages/twinfile">
             github.com/twinfile/twinfile/tree/main/packages/twinfile
           </a>
@@ -39,7 +39,7 @@ export default function SchemasPage() {
           <code>{`curl -s "${schemasBaseUrl}/manifest/twinfile.schema.json" | jq '$id'`}</code>
         </pre>
         <p>
-          Prose and migration guides: <a href="/spec">@local-hosting/twinfile</a>.
+          Prose and migration guides: <a href="/spec">@twinfile/twinfile</a>.
           Validate units with the <a href="/cli">twin CLI</a>.
         </p>
       </Prose>

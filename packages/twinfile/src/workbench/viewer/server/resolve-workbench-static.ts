@@ -21,7 +21,7 @@ export function resolveWorkbenchStaticRoot(override?: string): string {
   const root = override ?? join(resolveViewerPackageRoot(), 'dist/static');
   if (!existsSync(join(root, 'index.html'))) {
     throw new Error(
-      `viewer: missing ${join(root, 'index.html')} — run \`yarn workspace yarn workspace @local-hosting/twinfile build (viewer assets TBD)\``,
+      `viewer: missing ${join(root, 'index.html')} — run \`yarn workspace yarn workspace @twinfile/twinfile build (viewer assets TBD)\``,
     );
   }
   return root;

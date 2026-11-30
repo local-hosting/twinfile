@@ -1,4 +1,4 @@
-import { isTwinfileRef, type TwinfilePlaceMount } from '@local-hosting/twinfile';
+import { isTwinfileRef, type TwinfilePlaceMount } from '@twinfile/twinfile';
 
 function readStringArray(raw: unknown): string[] | undefined {
   if (!Array.isArray(raw)) {

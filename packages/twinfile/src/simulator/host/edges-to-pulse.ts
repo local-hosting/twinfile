@@ -4,7 +4,7 @@ import type { PlayerContextPulse } from './types/player-context.js';
 import { primaryEventRef } from './event-ref.js';
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
 export function worldSessionEdgesToPlayerSlice(
   result: BuildTwinfileResult,

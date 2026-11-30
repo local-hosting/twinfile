@@ -2,7 +2,7 @@ import {
   resolveJourneyForCharacter,
   type Journey,
   type Character,
-} from '@local-hosting/twinfile/character';
+} from '@twinfile/twinfile/character';
 
 import type { StoryCharacterContext } from '../types/story-character-context.js';
 

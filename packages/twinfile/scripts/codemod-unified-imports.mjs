@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Replace retired `@local-hosting/twinfile-*` workspace names with `@local-hosting/twinfile` subpaths.
+ * Replace retired `@local-hosting/twinfile-*` workspace names with `@twinfile/twinfile` subpaths.
  */
 import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -9,29 +9,29 @@ import { fileURLToPath } from 'node:url'
 const pkgRoot = join(dirname(fileURLToPath(import.meta.url)), '..')
 
 const REPLACEMENTS = [
-  ['@local-hosting/twinfile-character/module', '@local-hosting/twinfile/character/module'],
-  ['@local-hosting/twinfile-context/module', '@local-hosting/twinfile/context/module'],
-  ['@local-hosting/twinfile-event/module', '@local-hosting/twinfile/event/module'],
-  ['@local-hosting/twinfile-place/module', '@local-hosting/twinfile/place/module'],
-  ['@local-hosting/twinfile-resource/module', '@local-hosting/twinfile/resource/module'],
-  ['@local-hosting/twinfile-story/module', '@local-hosting/twinfile/story/module'],
-  ['@local-hosting/twinfile-character/character', '@local-hosting/twinfile/character'],
-  ['@local-hosting/twinfile-context/catalog/', '@local-hosting/twinfile/context/catalog/'],
-  ['@local-hosting/twinfile-context/types/', '@local-hosting/twinfile/context/types/'],
-  ['@local-hosting/twinfile-core/loro', '@local-hosting/twinfile/loro'],
-  ['@local-hosting/twinfile-core/ref', '@local-hosting/twinfile/ref'],
-  ['@local-hosting/twinfile-core/cli', '@local-hosting/twinfile/cli'],
-  ['@local-hosting/twinfile-core/mcp', '@local-hosting/twinfile/mcp'],
-  ['@local-hosting/twinfile-simulator/host', '@local-hosting/twinfile/simulator/host'],
-  ['@local-hosting/twinfile-core', '@local-hosting/twinfile'],
-  ['@local-hosting/twinfile-bridge', '@local-hosting/twinfile/bridge'],
-  ['@local-hosting/twinfile-simulator', '@local-hosting/twinfile/simulator'],
-  ['@local-hosting/twinfile-place', '@local-hosting/twinfile/place'],
-  ['@local-hosting/twinfile-character', '@local-hosting/twinfile/character'],
-  ['@local-hosting/twinfile-context', '@local-hosting/twinfile/context'],
-  ['@local-hosting/twinfile-story', '@local-hosting/twinfile/story'],
-  ['@local-hosting/twinfile-event', '@local-hosting/twinfile/event'],
-  ['@local-hosting/twinfile-resource', '@local-hosting/twinfile/resource'],
+  ['@local-hosting/twinfile-character/module', '@twinfile/twinfile/character/module'],
+  ['@local-hosting/twinfile-context/module', '@twinfile/twinfile/context/module'],
+  ['@local-hosting/twinfile-event/module', '@twinfile/twinfile/event/module'],
+  ['@local-hosting/twinfile-place/module', '@twinfile/twinfile/place/module'],
+  ['@local-hosting/twinfile-resource/module', '@twinfile/twinfile/resource/module'],
+  ['@local-hosting/twinfile-story/module', '@twinfile/twinfile/story/module'],
+  ['@local-hosting/twinfile-character/character', '@twinfile/twinfile/character'],
+  ['@local-hosting/twinfile-context/catalog/', '@twinfile/twinfile/context/catalog/'],
+  ['@local-hosting/twinfile-context/types/', '@twinfile/twinfile/context/types/'],
+  ['@local-hosting/twinfile-core/loro', '@twinfile/twinfile/loro'],
+  ['@local-hosting/twinfile-core/ref', '@twinfile/twinfile/ref'],
+  ['@local-hosting/twinfile-core/cli', '@twinfile/twinfile/cli'],
+  ['@local-hosting/twinfile-core/mcp', '@twinfile/twinfile/mcp'],
+  ['@local-hosting/twinfile-simulator/host', '@twinfile/twinfile/simulator/host'],
+  ['@local-hosting/twinfile-core', '@twinfile/twinfile'],
+  ['@local-hosting/twinfile-bridge', '@twinfile/twinfile/bridge'],
+  ['@local-hosting/twinfile-simulator', '@twinfile/twinfile/simulator'],
+  ['@local-hosting/twinfile-place', '@twinfile/twinfile/place'],
+  ['@local-hosting/twinfile-character', '@twinfile/twinfile/character'],
+  ['@local-hosting/twinfile-context', '@twinfile/twinfile/context'],
+  ['@local-hosting/twinfile-story', '@twinfile/twinfile/story'],
+  ['@local-hosting/twinfile-event', '@twinfile/twinfile/event'],
+  ['@local-hosting/twinfile-resource', '@twinfile/twinfile/resource'],
 ]
 
 const SCAN_DIRS = ['src', 'test', 'spec', '.']

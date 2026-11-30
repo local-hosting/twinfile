@@ -1,6 +1,6 @@
 import { resolve } from 'node:path';
 
-import { resolveExamplesRoot } from '@local-hosting/twinfile';
+import { resolveExamplesRoot } from '@twinfile/twinfile';
 
 /** Default workbench catalog: place golden examples; events load from the event catalog. */
 export function resolveDefaultViewerIncorporate(fromDir = process.cwd()): string[] {

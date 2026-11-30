@@ -1,4 +1,4 @@
-import type { TwinfileRef } from '@local-hosting/twinfile';
+import type { TwinfileRef } from '@twinfile/twinfile';
 
 /** Portable place layout wire (levels, spaces, pathways) keyed by the place unit ref. */
 export type PlaceLayoutWire = {

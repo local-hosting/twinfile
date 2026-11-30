@@ -1,4 +1,4 @@
-import { createHeadTwinTypeModule } from '@local-hosting/twinfile';
+import { createHeadTwinTypeModule } from '@twinfile/twinfile';
 
 export const kind = 'event' as const;
 

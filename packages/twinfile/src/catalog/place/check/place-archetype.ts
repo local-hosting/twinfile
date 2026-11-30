@@ -1,12 +1,12 @@
 import type { PlaceArchetype, PlaceArchetypeAxes } from '@local-hosting/geotypes';
 
-import type { LoadedTwinfile } from '@local-hosting/twinfile';
-import { resolveAuditExamplesRoot } from '@local-hosting/twinfile';
+import type { LoadedTwinfile } from '@twinfile/twinfile';
+import { resolveAuditExamplesRoot } from '@twinfile/twinfile';
 import { getPlaceArchetype, getPlaceAxes } from '../place/place-axes.js';
 import { composePlace } from '../place/place-inherit.js';
-import type { Result, TwinError } from '@local-hosting/twinfile';
-import { err, ok } from '@local-hosting/twinfile';
-import { checkPlaceLayoutIndex } from '@local-hosting/twinfile';
+import type { Result, TwinError } from '@twinfile/twinfile';
+import { err, ok } from '@twinfile/twinfile';
+import { checkPlaceLayoutIndex } from '@twinfile/twinfile';
 
 export type { PlaceArchetype } from '@local-hosting/geotypes';
 

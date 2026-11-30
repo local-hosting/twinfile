@@ -1,5 +1,5 @@
 import { placeMountFromJson } from '../place/place-mount-json.js';
-import type { TwinfilePlaceMount } from '@local-hosting/twinfile';
+import type { TwinfilePlaceMount } from '@twinfile/twinfile';
 
 /** Read a place mount from an AXM mount pack body. */
 export function placeMountFromAxmMountBody(body: Record<string, unknown>): TwinfilePlaceMount {

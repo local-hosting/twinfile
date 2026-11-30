@@ -3,7 +3,7 @@ import {
   controlTypeForId,
   twinfileWithEffectiveProcessors,
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   PatchContext,
   PatchProgram,
@@ -11,7 +11,7 @@ import {
   eventPulseHandler,
   type ContextSlice,
   type PatchTrace,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 import type { PlayerContextPulse } from './types/player-context.js';
 

@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
-import { resolvePlaceExamplesCatalogRoot, resolveTwinfileRoot } from '@local-hosting/twinfile';
+import { resolvePlaceExamplesCatalogRoot, resolveTwinfileRoot } from '@twinfile/twinfile';
 
 const pkgRoot = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 

@@ -29,7 +29,7 @@ export function createTwinValidator() {
     const validateTwinfile = ajv.getSchema('https://twinfile.org/schemas/1/twinfile/twinfile.schema.json');
     const validateLock = ajv.getSchema('https://twinfile.org/schemas/1/twinfile/lock.schema.json');
     if (!validateTwinfile || !validateLock) {
-        throw new Error('Missing @local-hosting/twinfile Twinfile schemas');
+        throw new Error('Missing @twinfile/twinfile Twinfile schemas');
     }
     return {
         validateTwinfile,

@@ -1,9 +1,9 @@
-import type { Journey } from '@local-hosting/twinfile/character';
+import type { Journey } from '@twinfile/twinfile/character';
 import {
   journeyHeartSeries,
   journeyHeartTrends,
   phaseObstacleEncounters,
-} from '@local-hosting/twinfile/character';
+} from '@twinfile/twinfile/character';
 
 import type { StoryJourney, StoryJourneyContext, StoryJourneyTouchpoint } from '../../types/story-narrative-journey.js';
 import type { Story } from '../../types/story-narrative.js';

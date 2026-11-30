@@ -1,5 +1,5 @@
-import type { Journey, Character } from '@local-hosting/twinfile/character';
-import type { JobContextModel } from '@local-hosting/twinfile/context';
+import type { Journey, Character } from '@twinfile/twinfile/character';
+import type { JobContextModel } from '@twinfile/twinfile/context';
 import type { Story } from '../types/story-narrative.js';
 import type { StoryEpisodePresentationV1 } from './resolve-story-episode-presentation.js';
 import type { StorySituationsNarrativeContextV1 } from './story-situations-narrative-context.js';

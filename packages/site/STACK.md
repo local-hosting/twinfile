@@ -5,11 +5,11 @@ Maintainer note. The public docs site no longer publishes this page. Adopters st
 ## Self-standing open stack (this repo)
 
 ```text
-@local-hosting/twinfile     JSON Schema + conf vectors
+@twinfile/twinfile     JSON Schema + conf vectors
        ↓
-@local-hosting/twinfile     load · validate · build · lock · OCI · twin CLI
+@twinfile/twinfile     load · validate · build · lock · OCI · twin CLI
        ↓
-examples (golden catalog) + @local-hosting/twinfile/simulator (events / viewer)
+examples (golden catalog) + @twinfile/twinfile/simulator (events / viewer)
 ```
 
 **Authoritative model:** Twinfile units (`twinfile/name:semver`, `place/` layers, `Place.data`, plans, scenarios). **Not** archived venue YAML trees, **not** AXM six-plane docs.
@@ -23,7 +23,7 @@ examples (golden catalog) + @local-hosting/twinfile/simulator (events / viewer)
 | [twinfile.org](https://twinfile.org) | [`packages/site/`](.) in [`twinfile/twinfile`](https://github.com/twinfile/twinfile) | Guides and JSON Schema URLs |
 | [accord.fm](https://accord.fm) | `accord-labs/accord.fm` | Accord Labs — local-first AI |
 
-CLI static output (disclose HTML, viewer) shares CSS via [`src/styles/twinfile-output.css`](src/styles/twinfile-output.css) when `@local-hosting/twinfile` is checked out beside this tree.
+CLI static output (disclose HTML, viewer) shares CSS via [`src/styles/twinfile-output.css`](src/styles/twinfile-output.css) when `@twinfile/twinfile` is checked out beside this tree.
 
 ## What we deliberately omit from core
 

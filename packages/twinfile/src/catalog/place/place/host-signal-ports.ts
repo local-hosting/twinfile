@@ -1,5 +1,5 @@
-import type { PlaceDataPortV1 } from '@local-hosting/twinfile';
-import type { TwinfileSummaryIoPort } from '@local-hosting/twinfile';
+import type { PlaceDataPortV1 } from '@twinfile/twinfile';
+import type { TwinfileSummaryIoPort } from '@twinfile/twinfile';
 
 /** Prose label for a host signal wire (`signal:rain` → `Rain`). */
 export function labelFromSignalWire(wire: string): string {

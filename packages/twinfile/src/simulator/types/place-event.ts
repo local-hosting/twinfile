@@ -1,4 +1,4 @@
-import type { TwinMessageV1 } from '@local-hosting/twinfile';
+import type { TwinMessageV1 } from '@twinfile/twinfile';
 
 /** Role expectation on a catalog event (`expects`); matches core contract checker shape. */
 export type ExpectsRole = {

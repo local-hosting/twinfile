@@ -1,6 +1,6 @@
 import type { BuildLayerResult } from '../build/twinfile-builder.js';
-import type { PlaceWireJson } from '@local-hosting/twinfile';
-import type { LoadedTwinfile } from '@local-hosting/twinfile';
+import type { PlaceWireJson } from '@twinfile/twinfile';
+import type { LoadedTwinfile } from '@twinfile/twinfile';
 
 export type PlaceFields = {
   loaded: LoadedTwinfile;

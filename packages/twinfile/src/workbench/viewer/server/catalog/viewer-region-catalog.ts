@@ -1,6 +1,6 @@
 import { readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { findTwinfileYamlPath } from '@local-hosting/twinfile';
+import { findTwinfileYamlPath } from '@twinfile/twinfile';
 
 import { parse } from 'yaml';
 
@@ -8,7 +8,7 @@ import type { ViewerCatalogEntry } from './viewer-catalog.js';
 import {
   regionNavFromTwinfile,
   type RegionNavRow,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
 function readManifest(unitDir: string): Record<string, unknown> | undefined {
   const manifestFile = findTwinfileYamlPath(unitDir);

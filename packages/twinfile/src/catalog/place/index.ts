@@ -28,8 +28,8 @@ export {
   listCopiedTwinfiles,
   type CopyResult,
 } from './place/place-copy.js';
-export { copyRefAlternates } from '@local-hosting/twinfile';
-export { loadTwinfile, type LoadedTwinfile } from '@local-hosting/twinfile';
+export { copyRefAlternates } from '@twinfile/twinfile';
+export { loadTwinfile, type LoadedTwinfile } from '@twinfile/twinfile';
 export { PlaceType, type BuildPlaceTypeInput } from './place/place-type.js';
 export { Twinfile } from './place/twinfile-unit.js';
 export {

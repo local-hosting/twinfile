@@ -1,5 +1,5 @@
 import { createPlace } from '../cli/init-place-from-geotype.js';
-import { suggestedLayerHints } from '@local-hosting/twinfile';
+import { suggestedLayerHints } from '@twinfile/twinfile';
 
 /** Scaffold a place without opening the served unit. `dir` defaults to that unit. */
 export function createPlaceFromMcp(

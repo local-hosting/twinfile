@@ -1,5 +1,5 @@
-import type { Journey } from '@local-hosting/twinfile/character';
-import { placeRefIdentity } from '@local-hosting/twinfile/ref';
+import type { Journey } from '@twinfile/twinfile/character';
+import { placeRefIdentity } from '@twinfile/twinfile/ref';
 
 import type { Story } from '../types/story-narrative.js';
 

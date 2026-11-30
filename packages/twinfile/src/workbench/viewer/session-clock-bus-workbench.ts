@@ -1,4 +1,4 @@
-import type { SessionClockNote } from '@local-hosting/twinfile/simulator';
+import type { SessionClockNote } from '@twinfile/twinfile/simulator';
 
 import type { WorkbenchContextPulseResponse } from './types/workbench-environment.js';
 import type { WorkbenchSessionSample } from './types/workbench-api.js';

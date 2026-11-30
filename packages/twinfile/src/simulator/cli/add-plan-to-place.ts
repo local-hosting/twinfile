@@ -3,16 +3,16 @@ import { join } from 'node:path';
 
 import { parse as parseYaml, stringify as stringifyYaml } from 'yaml';
 
-import { buildTwinfile } from '@local-hosting/twinfile/place';
+import { buildTwinfile } from '@twinfile/twinfile/place';
 import {
   isPatchesTwinfile,
   loadTwinfile,
   planRolesFromPlace,
   twinHeadPath,
   resolveExamplesRoot,
-} from '@local-hosting/twinfile';
-import type { PlaceData } from '@local-hosting/twinfile';
-import { formatPlaceManifestFile, readTwinfileDoc, upsertStepItem, writeTwinfileDoc } from '@local-hosting/twinfile/cli';
+} from '@twinfile/twinfile';
+import type { PlaceData } from '@twinfile/twinfile';
+import { formatPlaceManifestFile, readTwinfileDoc, upsertStepItem, writeTwinfileDoc } from '@twinfile/twinfile/cli';
 
 import { getRegisteredPlaceEvent } from '../catalog/event-catalog.js';
 import type { PlaceEvent } from '../types/place-event.js';

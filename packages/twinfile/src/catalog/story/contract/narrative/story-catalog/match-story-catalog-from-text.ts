@@ -1,4 +1,4 @@
-import { parseTwinfileRef } from '@local-hosting/twinfile/ref';
+import { parseTwinfileRef } from '@twinfile/twinfile/ref';
 
 import type { StoryCatalogMenuV1 } from '../types/story-catalog-menu.js';
 

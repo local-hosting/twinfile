@@ -6,12 +6,12 @@ import { fileURLToPath } from 'node:url';
 import { parse as parseYaml, stringify } from 'yaml';
 import { describe, expect, it } from 'vitest';
 
-import { addBindToPlace } from '@local-hosting/twinfile/simulator';
+import { addBindToPlace } from '@twinfile/twinfile/simulator';
 import { testExamplesRoot } from '../helpers/catalog-test-roots.js';
 import {
   createPlace,
-} from '@local-hosting/twinfile/place';
-import { collectPlaceIdsForRole, planRolesFromPlace, twinHeadPath } from '@local-hosting/twinfile';
+} from '@twinfile/twinfile/place';
+import { collectPlaceIdsForRole, planRolesFromPlace, twinHeadPath } from '@twinfile/twinfile';
 
 describe('add plan to place', () => {
   it('collects ids by role tag on spaces and openings', () => {

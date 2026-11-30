@@ -1,15 +1,15 @@
-import { parseManifestPatches } from '@local-hosting/twinfile';
+import { parseManifestPatches } from '@twinfile/twinfile';
 import { eventBindingsFromBuilt } from './event-bindings.js';
-import { loadPatchModuleTypeCatalog } from '@local-hosting/twinfile';
-import { patchGraphBoundaryIo } from '@local-hosting/twinfile';
-import type { PatchGraphV1 } from '@local-hosting/twinfile';
+import { loadPatchModuleTypeCatalog } from '@twinfile/twinfile';
+import { patchGraphBoundaryIo } from '@twinfile/twinfile';
+import type { PatchGraphV1 } from '@twinfile/twinfile';
 import type {
   PlaceControlAcceptV1,
   PlaceDataPortV1,
   PlaceLogicalPortV1,
   PlaceTypeV1,
-} from '@local-hosting/twinfile';
-import type { TwinfileSummaryIoPort } from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
+import type { TwinfileSummaryIoPort } from '@twinfile/twinfile';
 import { hostPortFromHubInlet, hostPortFromHubOutlet } from './host-signal-ports.js';
 import { controlTypeForId } from './place-controls.js';
 import {

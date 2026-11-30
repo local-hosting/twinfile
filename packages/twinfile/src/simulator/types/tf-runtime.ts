@@ -3,7 +3,7 @@ import {
   PlaceType,
   type BuildTwinfileOptions,
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   err,
   ok,
@@ -11,7 +11,7 @@ import {
   resolveTwinfileAnchor,
   type Result,
   type TwinfileUseMode,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 import type { ClockSpec } from './twinfile-time.js';
 

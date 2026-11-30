@@ -17,7 +17,7 @@ Scenes copy **events** (`copy: twinfile/event/...`) from [`catalog/event/example
 | **`catalog/{place,resource,character,story,event}/`** | Golden twin heads + character YAML libs |
 | **`@local-hosting/twinfile-simulator`** | Timeline, session bus, event catalog; **`buildStoryScene`** / **`createTwinfilePlayerFromStory`** orchestrate core + place (compose is not here) |
 
-Normative **format** (roles, `markers`, phases, plans) stays in **`@local-hosting/twinfile`**.
+Normative **format** (roles, `markers`, phases, plans) stays in **`@twinfile/twinfile`**.
 
 Workbench: [`viewer/README.md`](viewer/README.md) (`yarn workbench`).
 

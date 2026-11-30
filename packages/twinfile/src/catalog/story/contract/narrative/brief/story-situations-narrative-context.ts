@@ -1,10 +1,10 @@
-import type { Journey } from '@local-hosting/twinfile/character';
+import type { Journey } from '@twinfile/twinfile/character';
 import {
   pickJobsByIds,
   rankJobsForPersona,
   type Job,
   type JobContextModel,
-} from '@local-hosting/twinfile/context';
+} from '@twinfile/twinfile/context';
 
 import type { StoryBriefCharacterV1 } from './types.js';
 import {

@@ -1,6 +1,6 @@
 # Twin catalog (in-repo)
 
-Twin type source lives under **`packages/twinfile/src/catalog/<type>/`** (examples, libs, contract). Consumers install one package: **`@local-hosting/twinfile`**.
+Twin type source lives under **`packages/twinfile/src/catalog/<type>/`** (examples, libs, contract). Consumers install one package: **`@twinfile/twinfile`**.
 
 | Kind | Examples (in repo) |
 | --- | --- |

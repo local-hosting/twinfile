@@ -11,7 +11,7 @@ Normative product boundary and implementation order for **any** app using Twinfi
 | **Format** | `modules[]`, `connections[]`, port types, `TwinMessage`, optional `patch.yaml` or manifest fields |
 | **Validation** | `twin check --profile processors` (refs → merged `Place.data`, wire compatibility) |
 | **UI projection** | `projectPatchGraphForUi`, `twinfile.patch.ui.v1`; MCP `twin://processors` (`graph` + `ui`) |
-| **Bridges** | `bridgeModule` port metadata in `@local-hosting/twinfile/bridge`; `spec/conf/bridge-module-ports.yaml` |
+| **Bridges** | `bridgeModule` port metadata in `@twinfile/twinfile/bridge`; `spec/conf/bridge-module-ports.yaml` |
 | **Examples** | Golden patch units (shelter + resources); arena flood scenario |
 | **MCP** | `processors_validate`, `twin://processors`; optional `bridge_import` |
 
@@ -50,7 +50,7 @@ Normative product boundary and implementation order for **any** app using Twinfi
 
 ## Phase 3 — Bridge module catalog — v1 done
 
-1. [x] `describeBridgePorts()` in `@local-hosting/twinfile/bridge`
+1. [x] `describeBridgePorts()` in `@twinfile/twinfile/bridge`
 2. [x] `conf/bridge-module-ports.yaml`
 3. [x] Appendix: bridge `config.input` ↔ `importPlace` ([bridges.md](bridges.md#patch-module-ports-modbridge-import))
 
@@ -71,7 +71,7 @@ Normative product boundary and implementation order for **any** app using Twinfi
 
 ## Phase 6 — Host adapters
 
-Contract: [adapters/host.md](adapters/host.md). Reference primitives ship in `@local-hosting/twinfile` + workbench read path; durable locker + live bus scale-out stay host-owned.
+Contract: [adapters/host.md](adapters/host.md). Reference primitives ship in `@twinfile/twinfile` + workbench read path; durable locker + live bus scale-out stay host-owned.
 
 1. [x] Patch runtime (core) — `createPatchMessageBus`, `TwinMessageV1`, manifest processor serde (`applyProcessorGraphToTwinfile`, …)
 2. [x] Map viewer (core) — `slicePlaceForMapSink` for `place:merged` / `place:building` (no patch logic in map package)

@@ -2,7 +2,7 @@ import {
   exportTwinfileToLoroMap,
   importTwinfileFromLoroMap,
   type TwinfileLoroMap,
-} from '@local-hosting/twinfile/loro';
+} from '@twinfile/twinfile/loro';
 
 import type { Story } from '../types/story-narrative.js';
 import { storyFromJSON, storyToJSON, type StoryJson } from './json.js';

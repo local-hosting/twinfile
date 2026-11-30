@@ -7,7 +7,7 @@
   },
   "packageManager": "yarn@4.9.2",
   "resolutions": {
-    "@local-hosting/geokit": "npm:0.4.13",
+    "@local-hosting/geokit": "npm:0.4.15",
     "@local-hosting/geotypes": "npm:^0.2.0"
   },
   "workspaces": [
@@ -20,9 +20,9 @@
     "check": "yarn run check:twinfile",
     "check:twinfile": "node packages/tooling/scripts/check-nested-yarn.mjs && node packages/tooling/scripts/check-workspace.mjs",
     "hygiene": "node packages/tooling/scripts/repo-hygiene.mjs",
-    "build:publish": "yarn workspace @local-hosting/twinfile build",
-    "test": "yarn workspace @local-hosting/twinfile test",
-    "typecheck": "yarn workspace @local-hosting/twinfile exec tsc -p src/core/tsconfig.json --noEmit"
+    "build:publish": "yarn workspace @twinfile/twinfile build",
+    "test": "yarn workspace @twinfile/twinfile test",
+    "typecheck": "yarn workspace @twinfile/twinfile exec tsc -p src/core/tsconfig.json --noEmit"
   },
   "license": "MPL-2.0"
 }

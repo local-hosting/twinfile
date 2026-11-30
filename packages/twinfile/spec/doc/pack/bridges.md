@@ -1,6 +1,6 @@
 # Bridges
 
-Bridges map **external formats** into native Twinfile place layers (or attach opaque geometry). Normative field rules live in [`doc/map/appendix.md`](../map/appendix.md) and [`conf/crosswalk.yaml`](../../conf/crosswalk.yaml). Built-ins ship in **`@local-hosting/twinfile/bridge`**; optional third-party packages use **`npm:`** refs ([RFC 0006](../../rfcs/0006-bridge-plugins.md)).
+Bridges map **external formats** into native Twinfile place layers (or attach opaque geometry). Normative field rules live in [`doc/map/appendix.md`](../map/appendix.md) and [`conf/crosswalk.yaml`](../../conf/crosswalk.yaml). Built-ins ship in **`@twinfile/twinfile/bridge`**; optional third-party packages use **`npm:`** refs ([RFC 0006](../../rfcs/0006-bridge-plugins.md)).
 
 ## CLI
 
@@ -10,7 +10,7 @@ twin import --bridge imdf venue.json --out ./places/imported
 twin export imdf ./places/shop --out ./export
 ```
 
-`@local-hosting/twinfile` depends on `@local-hosting/twinfile/bridge`, which includes every built-in below under `src/builtins/<id>/`.
+`@twinfile/twinfile` depends on `@twinfile/twinfile/bridge`, which includes every built-in below under `src/builtins/<id>/`.
 
 | id | Roles |
 | --- | --- |
@@ -25,12 +25,12 @@ twin export imdf ./places/shop --out ./export
 
 ## Authoring a bridge package
 
-1. Add appendix + crosswalk rows to `@local-hosting/twinfile` (or publish a crosswalk fragment and document merge).
+1. Add appendix + crosswalk rows to `@twinfile/twinfile` (or publish a crosswalk fragment and document merge).
 2. Publish a package that exports `bridge: TwinBridge` from its main entry (or subpath).
 3. Register conformance fixtures.
 
 ```typescript
-import type { TwinBridge } from '@local-hosting/twinfile/bridge';
+import type { TwinBridge } from '@twinfile/twinfile/bridge';
 
 export const bridge: TwinBridge = {
   id: 'ifc',
@@ -77,4 +77,4 @@ Refs grammar for `npm:` matches [Runners](runners.md).
 
 ## Patch module ports (`mod.bridge-import`)
 
-Open patch graphs wire **`twinfile/mod.bridge-import@0.1.0`** with port **`source`** (`wire: bridge:source`) and output **`place`** (`wire: place:merged`). Host runtimes pass a bridge id or `npm:` ref on `source`; the import body is whatever that bridge’s **`importPlace`** accepts (GTFS directory paths, IMDF JSON, glTF descriptor JSON, IFC bytes wrapper, etc.). See `conf/bridge-module-ports.yaml` and each built-in under `@local-hosting/twinfile/bridge/src/builtins/<id>/`. CLI parity: `twin import --bridge …` and MCP `bridge_import`.
+Open patch graphs wire **`twinfile/mod.bridge-import@0.1.0`** with port **`source`** (`wire: bridge:source`) and output **`place`** (`wire: place:merged`). Host runtimes pass a bridge id or `npm:` ref on `source`; the import body is whatever that bridge’s **`importPlace`** accepts (GTFS directory paths, IMDF JSON, glTF descriptor JSON, IFC bytes wrapper, etc.). See `conf/bridge-module-ports.yaml` and each built-in under `@twinfile/twinfile/bridge/src/builtins/<id>/`. CLI parity: `twin import --bridge …` and MCP `bridge_import`.

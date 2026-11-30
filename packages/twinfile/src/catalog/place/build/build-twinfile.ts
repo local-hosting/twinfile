@@ -1,35 +1,35 @@
 import { join } from 'node:path';
 
-import { checkGeotypeTwinfile, isPublishedPlaceTwinfile } from '@local-hosting/twinfile';
-import { twinHeadPath, twinLockFileName, twinLockPath } from '@local-hosting/twinfile';
-import type { PlaceWireJson } from '@local-hosting/twinfile';
-import { placeImageDigest } from '@local-hosting/twinfile';
+import { checkGeotypeTwinfile, isPublishedPlaceTwinfile } from '@twinfile/twinfile';
+import { twinHeadPath, twinLockFileName, twinLockPath } from '@twinfile/twinfile';
+import type { PlaceWireJson } from '@twinfile/twinfile';
+import { placeImageDigest } from '@twinfile/twinfile';
 import { Place } from '../place/built-place.js';
 import { composeScenarioLayers } from './compose-scenario.js';
 import { composeSingleTwinfileLayers, loadEventBindingDocuments } from './compose-helpers.js';
-import { digestFileBytes } from '@local-hosting/twinfile';
-import { LayerCache } from '@local-hosting/twinfile';
+import { digestFileBytes } from '@twinfile/twinfile';
+import { LayerCache } from '@twinfile/twinfile';
 import { TwinfileBuilder } from './twinfile-builder.js';
-import { loadUnitRoot, type LoadedTwinfile } from '@local-hosting/twinfile';
-import { isRunUnit } from '@local-hosting/twinfile';
-import { ProcessorGraph } from '@local-hosting/twinfile';
+import { loadUnitRoot, type LoadedTwinfile } from '@twinfile/twinfile';
+import { isRunUnit } from '@twinfile/twinfile';
+import { ProcessorGraph } from '@twinfile/twinfile';
 import {
   lockRefKeyFromTwinfile,
   mergeLockEntry,
   readTwinfileLock,
   verifyLockEntry,
   writeTwinfileLock,
-} from '@local-hosting/twinfile';
-import { CORE_SPEC_PIN } from '@local-hosting/twinfile';
-import type { Result } from '@local-hosting/twinfile';
-import { err, ok } from '@local-hosting/twinfile';
-import { ajvErrorsToTwinErrors } from '@local-hosting/twinfile';
-import { getDefaultValidator } from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
+import { CORE_SPEC_PIN } from '@twinfile/twinfile';
+import type { Result } from '@twinfile/twinfile';
+import { err, ok } from '@twinfile/twinfile';
+import { ajvErrorsToTwinErrors } from '@twinfile/twinfile';
+import { getDefaultValidator } from '@twinfile/twinfile';
 import { embedEventBindings } from '../place/event-bindings.js';
 import { PlaceType } from '../place/place-type.js';
 import { validatePlaceTypeV1 } from '../place/place-type-defaults.js';
-import { catalogResolveOptions } from '@local-hosting/twinfile';
-import { resolveAuditExamplesRoot } from '@local-hosting/twinfile';
+import { catalogResolveOptions } from '@twinfile/twinfile';
+import { resolveAuditExamplesRoot } from '@twinfile/twinfile';
 
 const PLACE_WIRE_SCHEMA_ID = 'https://twinfile.org/schemas/1/run/place-wire.schema.json';
 
@@ -252,7 +252,7 @@ export async function buildTwinfile(
   if (!wireValid.ok) return wireValid;
 
   const manifestDigest = digestFileBytes(unit.twinfilePath);
-  const { digestTwinfileTree } = await import('@local-hosting/twinfile');
+  const { digestTwinfileTree } = await import('@twinfile/twinfile');
   const treeDigest = (await digestTwinfileTree(unit.root)).treeDigest;
   const refKey = lockRefKeyFromTwinfile(unit.twinfile);
 

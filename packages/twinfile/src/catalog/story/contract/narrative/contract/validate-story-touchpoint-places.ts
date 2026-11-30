@@ -1,4 +1,4 @@
-import { placeRefIdentity } from '@local-hosting/twinfile/ref';
+import { placeRefIdentity } from '@twinfile/twinfile/ref';
 
 import type { Story } from '../types/story-narrative.js';
 import type { StoryTouchpointCatalog } from '../types/touchpoint-catalog.js';

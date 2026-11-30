@@ -1,4 +1,4 @@
-import type { Journey } from '@local-hosting/twinfile/character';
+import type { Journey } from '@twinfile/twinfile/character';
 
 import { resolvePlanningHorizonDays, resolveVisitDayIndex } from '../episode/planning-horizon.js';
 import { extractTouchpointSequenceFromScenes } from '../scene/extract-touchpoint-sequence-from-scenes.js';

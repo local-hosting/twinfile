@@ -16,12 +16,12 @@ import {
 import { stringify } from 'yaml';
 
 import { PLACE_DEMO_EXT_H3 } from '../place/demo-ext-h3.js';
-import { resolveExamplesRoot, resolveTwinfilePackageRoot } from '@local-hosting/twinfile';
-import { twinHeadPath } from '@local-hosting/twinfile';
-import { placeBaseRefForArchetype } from '@local-hosting/twinfile';
+import { resolveExamplesRoot, resolveTwinfilePackageRoot } from '@twinfile/twinfile';
+import { twinHeadPath } from '@twinfile/twinfile';
+import { placeBaseRefForArchetype } from '@twinfile/twinfile';
 import { decoratePlaceFromGeotype, type DecoratePlaceResult } from './decorate-place-from-geotype.js';
-import { writeCampusBuildingScaffold } from '@local-hosting/twinfile/cli';
-import { formatPlaceManifestFile, orderPlaceTwinfileKeys } from '@local-hosting/twinfile/cli';
+import { writeCampusBuildingScaffold } from '@twinfile/twinfile/cli';
+import { formatPlaceManifestFile, orderPlaceTwinfileKeys } from '@twinfile/twinfile/cli';
 
 export type InitPlaceFromGeotypeOptions = {
   geotype: string;

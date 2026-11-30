@@ -3,7 +3,7 @@ import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
 
-import { handleMcpRequest } from '@local-hosting/twinfile/simulator';
+import { handleMcpRequest } from '@twinfile/twinfile/simulator';
 
 import { testExamplesRoot } from '../helpers/catalog-test-roots.js';
 

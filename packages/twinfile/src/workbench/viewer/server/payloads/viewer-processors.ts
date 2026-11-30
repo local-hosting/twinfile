@@ -1,10 +1,10 @@
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   buildProcessorsResourceFromTwinfile,
   type ProcessorsResourceV1,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 export type ViewerProcessorsPayload = {
   schema: 'twinfile.viewer.processors.v1';

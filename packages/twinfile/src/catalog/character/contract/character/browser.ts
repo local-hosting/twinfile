@@ -86,7 +86,7 @@ export {
 export { characterToContribution, type CharacterAxmContribution } from './contract/to-contribution.js';
 export { characterToJSON, characterFromJSON, type CharacterJson } from './contract/json.js';
 export { CharacterBundle } from './contract/character-document.js';
-export type { TwinfileLoroMap } from '@local-hosting/twinfile/loro';
+export type { TwinfileLoroMap } from '@twinfile/twinfile/loro';
 export { validateCharacter, type ValidateCharacterResult } from './contract/validate-character.js';
 export { parseCharacter, CharacterSchema } from './schemas/character.schema.js';
 export type {

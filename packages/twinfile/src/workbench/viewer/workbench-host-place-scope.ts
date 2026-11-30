@@ -1,4 +1,4 @@
-import { twinfileManifestKindLabel } from '@local-hosting/twinfile';
+import { twinfileManifestKindLabel } from '@twinfile/twinfile';
 
 import type { WorkbenchCatalogEntry } from './types/workbench-api.js';
 

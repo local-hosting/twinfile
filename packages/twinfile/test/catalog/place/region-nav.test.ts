@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { parse } from 'yaml';
 
-import { twinHeadPath } from '@local-hosting/twinfile';
+import { twinHeadPath } from '@twinfile/twinfile';
 import { regionNavFromTwinfile, copyIntoAnchorsFromTwinfile, spacesFromTwinfileSteps } from '../../../src/catalog/place/place/region-nav.js';
 import { testExamplesRoot } from '../../helpers/catalog-test-roots.js';
 

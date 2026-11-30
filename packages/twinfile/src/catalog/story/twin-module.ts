@@ -1,5 +1,5 @@
-import type { BuiltTwinHead } from '@local-hosting/twinfile';
-import { createHeadTwinTypeModule, isRecord } from '@local-hosting/twinfile';
+import type { BuiltTwinHead } from '@twinfile/twinfile';
+import { createHeadTwinTypeModule, isRecord } from '@twinfile/twinfile';
 
 export const kind = 'story' as const;
 

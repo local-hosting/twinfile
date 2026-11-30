@@ -3,13 +3,13 @@ import { resolve } from 'node:path';
 
 import {
   buildTwinfile,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   loadRunUnit,
   resolveAuditExamplesRoot,
   resolveExamplesRoot,
-} from '@local-hosting/twinfile';
-import { formatTwinErrors } from '@local-hosting/twinfile/cli';
+} from '@twinfile/twinfile';
+import { formatTwinErrors } from '@twinfile/twinfile/cli';
 
 import {
   createClock,
@@ -17,7 +17,7 @@ import {
   resolvePhaseStarts,
   type ClockSpec,
   type SimulatedDevice,
-} from '@local-hosting/twinfile/simulator';
+} from '@twinfile/twinfile/simulator';
 
 type FeedDevice = SimulatedDevice & { simulate: SimulatedDevice['simulate'] };
 

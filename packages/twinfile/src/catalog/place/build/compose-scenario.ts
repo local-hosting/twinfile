@@ -7,24 +7,24 @@ import {
   eventBindingLayer,
   readManifestLayers,
 } from './compose-helpers.js';
-import { catalogResolveOptions } from '@local-hosting/twinfile';
+import { catalogResolveOptions } from '@twinfile/twinfile';
 import type { ComposedBuildLayer } from './twinfile-builder.js';
-import type { ExpectsRole } from '@local-hosting/twinfile';
-import type { LoadedTwinfile } from '@local-hosting/twinfile';
+import type { ExpectsRole } from '@twinfile/twinfile';
+import type { LoadedTwinfile } from '@twinfile/twinfile';
 import {
   loadTwinfileAtPath,
   resolveRelativeTwinfilePath,
   resolveTwinfileByRef,
   type TwinfileResolveOptions,
-} from '@local-hosting/twinfile';
-import type { Result } from '@local-hosting/twinfile';
-import { err, ok } from '@local-hosting/twinfile';
-import { resolveTimeArg, type SceneSchedule } from '@local-hosting/twinfile';
-import { readYamlDocument } from '@local-hosting/twinfile';
-import { twinfileLayerPaths, manifestScenarioComposeRefs } from '@local-hosting/twinfile';
-import { isPatchesTwinfile } from '@local-hosting/twinfile';
-import { listTwinfileInstructions } from '@local-hosting/twinfile';
-import { parseTwinfileRef } from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
+import type { Result } from '@twinfile/twinfile';
+import { err, ok } from '@twinfile/twinfile';
+import { resolveTimeArg, type SceneSchedule } from '@twinfile/twinfile';
+import { readYamlDocument } from '@twinfile/twinfile';
+import { twinfileLayerPaths, manifestScenarioComposeRefs } from '@twinfile/twinfile';
+import { isPatchesTwinfile } from '@twinfile/twinfile';
+import { listTwinfileInstructions } from '@twinfile/twinfile';
+import { parseTwinfileRef } from '@twinfile/twinfile';
 
 export type ComposeScenarioResult = {
   layers: ComposedBuildLayer[];

@@ -8,7 +8,7 @@ const CHARACTER_MODULE_ROOT = join(
   '..',
 );
 
-/** `@local-hosting/twinfile` character slice root (`src/catalog/character`). */
+/** `@twinfile/twinfile` character slice root (`src/catalog/character`). */
 export function resolvePackageRoot(): string {
   return CHARACTER_MODULE_ROOT;
 }
