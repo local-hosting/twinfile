@@ -1006,7 +1006,7 @@ __metadata:
 
 "@local-hosting/geokit@npm:0.4.13":
   version: 0.4.13
-  resolution: "@local-hosting/geokit@npm:0.4.13"
+  resolution: "@local-hosting/geokit@npm:0.4.13::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40local-hosting%2Fgeokit%2F-%2Fgeokit-0.4.13.tgz"
   dependencies:
     "@maptiler/sdk": "npm:5.0.0"
     "@protomaps/basemaps": "npm:^5.7.2"
@@ -1050,7 +1050,7 @@ __metadata:
 
 "@local-hosting/geotypes@npm:^0.2.0":
   version: 0.2.0
-  resolution: "@local-hosting/geotypes@npm:0.2.0"
+  resolution: "@local-hosting/geotypes@npm:0.2.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40local-hosting%2Fgeotypes%2F-%2Fgeotypes-0.2.0.tgz"
   dependencies:
     "@bufbuild/protobuf": "npm:^2.6.0"
     js-yaml: "npm:^4.1.0"
