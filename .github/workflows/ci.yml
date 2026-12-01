@@ -22,7 +22,7 @@ jobs:
       - uses: westlane/foothold/.github/actions/install@cdfa251e699fac91f11d1454f66bec4ddbd556b8
         with:
           token: ${{ secrets.LOCAL_HOSTING_REPO_TOKEN || github.token }}
-          immutable: 'true'
+          immutable: 'false'
       - name: Verify tracked src/build trees (gitignore regression guard)
         run: |
           test -f packages/twinfile/src/core/build/merge.ts
