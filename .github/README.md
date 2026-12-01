@@ -10,7 +10,7 @@
 
 **Install:** `foothold install` (or the foothold install action in CI).
 
-**Vitest:** `check-workspace` sets **`TF_TWINFILE_ROOT`** to the repo root. Overlay integration tests run only when **`TF_RIVER_TWINFILE_ROOT`** points at a river overlay checkout (optional locally; not cloned in CI).
+**Vitest:** `check-workspace` sets **`TF_TWINFILE_ROOT`** to the repo root. Overlay integration tests use sibling **`../river-twinfile`** when present, or **`TF_RIVER_TWINFILE_ROOT`** (not cloned in CI).
 
 **Site map keys:** **`@local-hosting/geokit`** from npmjs; optional **`TF_GEOKIT_ROOT`** → [`local-hosting/geokit`](https://github.com/local-hosting/geokit) checkout (auto-detected as `../../../../local-hosting/geokit` when sibling repos share a parent folder).
 
