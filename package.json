@@ -27,6 +27,6 @@
   },
   "license": "MPL-2.0",
   "devDependencies": {
-    "foothold": ">=0.0.4"
+    "foothold": "0.0.5"
   }
 }
