@@ -8,10 +8,6 @@
 - Tag **`v1.0.0-draft.1`** on [`packages/twinfile`](https://github.com/twinfile/twinfile/tree/main/packages/twinfile) (npm package already on GitHub Packages if publish returned 409)
 - [CHANGELOG.md](../CHANGELOG.md) for `@local-hosting/twinfile-core@0.1.0`
 
-## One-time CI / publish setup (org)
-
-Publish workflows use **`GITHUB_TOKEN`** with `permissions.packages: write` (no extra packages PAT).
-
 ## Publish `@local-hosting/twinfile-core`
 
 ```bash

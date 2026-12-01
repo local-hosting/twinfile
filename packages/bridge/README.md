@@ -21,8 +21,4 @@ Third-party bridges still publish separate npm packages that export `TwinBridge`
 
 Repository: **https://github.com/twinfile/twinfile/tree/main/packages/bridge** (private). Conformance vectors live in [`@local-hosting/twinfile`](../spec/conf/map/).
 
-### CI secrets
-
-Actions run in the **local-hosting/twinfile** monorepo with **`GITHUB_TOKEN`** (`packages: read` / `write`).
-
 See [`spec/doc/pack/bridges.md`](../spec/doc/pack/bridges.md).

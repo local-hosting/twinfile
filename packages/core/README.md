@@ -60,4 +60,4 @@ Open-standard guards: `packages/tooling/scripts/check-vendor-neutral.mjs` (vendo
 
 ## Release
 
-Tag **`v0.1.0`** on `main` to run [publish-local-hosting.yml](../../.github/workflows/publish-local-hosting.yml) (npm `@local-hosting/twinfile-core@0.1.0`). Uses **`GITHUB_TOKEN`** with `packages: write`.
+Tag **`v0.1.0`** on `main` to run [publish-local-hosting.yml](../../.github/workflows/publish-local-hosting.yml) (npm `@local-hosting/twinfile-core@0.1.0`).
