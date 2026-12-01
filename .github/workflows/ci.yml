@@ -26,6 +26,9 @@ jobs:
         with:
           token: ${{ secrets.LOCAL_HOSTING_REPO_TOKEN || github.token }}
           immutable: 'false'
+      # Keep packageExtensions / twinfile scope after foothold write merges CI scopes.
+      - name: Restore registry files after foothold write
+        run: git checkout -- .yarnrc.yml
       - name: Verify tracked src/build trees (gitignore regression guard)
         run: |
           test -f packages/twinfile/src/core/build/merge.ts
