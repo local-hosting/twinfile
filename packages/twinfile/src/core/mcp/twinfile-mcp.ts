@@ -1,4 +1,4 @@
-/** MCP surfaces re-exported for `@local-hosting/twinfile/simulator`. */
+/** MCP surfaces re-exported for `@twinfile/twinfile/simulator`. */
 export { MCP_TOOLS, mcpToolMethod } from './tools.js';
 export {
   loadMcpRunTestPrompts,

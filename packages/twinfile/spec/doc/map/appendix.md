@@ -88,7 +88,7 @@ Fixture: [`conf/map/indoorgml-building.json`](../../conf/map/indoorgml-building.
 
 ## IFC (projection stub)
 
-The **`ifc`** built-in (`@local-hosting/twinfile/bridge`) accepts **`.ifc` STEP** (via `web-ifc`: `IfcBuildingStorey` → `levels`, `IfcSpace` → `spaces`) or **JSON projection** ([fixture](../../conf/map/ifc-building.json)):
+The **`ifc`** built-in (`@twinfile/twinfile/bridge`) accepts **`.ifc` STEP** (via `web-ifc`: `IfcBuildingStorey` → `levels`, `IfcSpace` → `spaces`) or **JSON projection** ([fixture](../../conf/map/ifc-building.json)):
 
 | Field | Twinfile |
 | --- | --- |

@@ -1,7 +1,7 @@
 /** Pinned Twinfile manifest version (`twinfile:` field). */
 export const TWINFILE_FORMAT_VERSION = 1 as const;
 
-/** npm release of `@local-hosting/twinfile` this core build targets. */
+/** npm release of `@twinfile/twinfile` this core build targets. */
 export const CORE_SPEC_PIN = '1.0.0-draft.1' as const;
 
 export type TwinfileFormatVersion = typeof TWINFILE_FORMAT_VERSION;

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { resolvePhaseStarts } from '@local-hosting/twinfile/simulator';
+import { resolvePhaseStarts } from '@twinfile/twinfile/simulator';
 
 describe('resolvePhaseStarts', () => {
   const clock = { starts_at: '2026-06-12T09:00:00-04:00', duration: 'PT6H', step: 'PT5M' };

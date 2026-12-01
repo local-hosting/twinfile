@@ -1,4 +1,4 @@
-import type { Journey } from '@local-hosting/twinfile/character';
+import type { Journey } from '@twinfile/twinfile/character';
 
 import { extractJourneyTouchpointSequence } from './extract-touchpoint-sequence.js';
 import type { TouchpointIndex } from '../types/touchpoint-index.js';

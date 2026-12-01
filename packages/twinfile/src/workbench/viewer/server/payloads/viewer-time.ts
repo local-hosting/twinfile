@@ -1,12 +1,12 @@
-import { createClock, resolveScrubT, type ClockSpec, type TimelineSample } from '@local-hosting/twinfile/simulator';
-import { placeTimezoneFromBuild, twinfilePlayerSessionMove } from '@local-hosting/twinfile/simulator/host';
+import { createClock, resolveScrubT, type ClockSpec, type TimelineSample } from '@twinfile/twinfile/simulator';
+import { placeTimezoneFromBuild, twinfilePlayerSessionMove } from '@twinfile/twinfile/simulator/host';
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
-export type { TwinfilePlayerMoveResult as ViewerSessionMoveResult } from '@local-hosting/twinfile/simulator/host';
+export type { TwinfilePlayerMoveResult as ViewerSessionMoveResult } from '@twinfile/twinfile/simulator/host';
 
-export { twinfilePlayerSessionMove as viewerSessionMove } from '@local-hosting/twinfile/simulator/host';
+export { twinfilePlayerSessionMove as viewerSessionMove } from '@twinfile/twinfile/simulator/host';
 
 export type ViewerTimeMeta = {
   clock: ClockSpec;

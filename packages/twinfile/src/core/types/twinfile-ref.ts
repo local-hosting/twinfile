@@ -5,7 +5,7 @@ const TWINFILE_KIND = '(?:place|scenario|event|base)';
 const TWINFILE_UNIT = `[a-z0-9][a-z0-9-]{0,62}`;
 const TWINFILE_TAG = `[0-9]+(?:\\.[0-9]+){0,2}(?:-[0-9A-Za-z.-]+)?`;
 
-/** Must stay aligned with `@local-hosting/twinfile` `defs.json#/$defs/twinfileRef` (RFC 0008 typed segment). */
+/** Must stay aligned with `@twinfile/twinfile` `defs.json#/$defs/twinfileRef` (RFC 0008 typed segment). */
 const OCI_GHCR =
   `oci:ghcr\\.io/(?:twinfile|local-hosting/twinfile)/(?:${TWINFILE_KIND}/)?${TWINFILE_UNIT}(?::${TWINFILE_TAG})?(?:@sha256:[a-f0-9]{64})?`;
 

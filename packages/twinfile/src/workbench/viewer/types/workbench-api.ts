@@ -1,5 +1,5 @@
-import type { DtprDisclosureRow, ProcessorsResourceV1, TwinfileSummaryV1, TwinfileUseMode } from '@local-hosting/twinfile';
-import type { SessionClockBusRecord, TimelineSample, WorldSessionEdge } from '@local-hosting/twinfile/simulator';
+import type { DtprDisclosureRow, ProcessorsResourceV1, TwinfileSummaryV1, TwinfileUseMode } from '@twinfile/twinfile';
+import type { SessionClockBusRecord, TimelineSample, WorldSessionEdge } from '@twinfile/twinfile/simulator';
 
 import type { WorkbenchContextPulseResponse } from './workbench-environment.js';
 
@@ -55,7 +55,7 @@ export type ViewerBuildLayerRow = {
 };
 
 export type ViewerBuildHistoryPayload = {
-  recipe: import('@local-hosting/twinfile').TwinfileManifestRecipe;
+  recipe: import('@twinfile/twinfile').TwinfileManifestRecipe;
   layers: ViewerBuildLayerRow[];
   detailLayers: ViewerBuildLayerRow[];
 };
@@ -104,7 +104,7 @@ export type WorkbenchStoryVariation =
       id: string;
       label: string;
       kind: 'layers';
-      recipe: import('@local-hosting/twinfile').TwinfileManifestRecipe;
+      recipe: import('@twinfile/twinfile').TwinfileManifestRecipe;
       layers: WorkbenchBuildLayerRow[];
       detailLayers: WorkbenchBuildLayerRow[];
     }

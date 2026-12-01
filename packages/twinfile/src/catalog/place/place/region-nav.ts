@@ -1,4 +1,4 @@
-import { parseManifestPatches } from '@local-hosting/twinfile';
+import { parseManifestPatches } from '@twinfile/twinfile';
 
 export type RegionNavRow = {
   id: string;

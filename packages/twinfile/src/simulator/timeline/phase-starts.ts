@@ -1,7 +1,7 @@
-import { parseDurationToSeconds } from '@local-hosting/twinfile';
+import { parseDurationToSeconds } from '@twinfile/twinfile';
 import { parseInstant } from './clock.js';
 import type { ClockSpec, PhaseEnds, PhaseStarts } from '../types/twinfile-time.js';
-import type { TwinfileUseMode } from '@local-hosting/twinfile';
+import type { TwinfileUseMode } from '@twinfile/twinfile';
 
 export type { PhaseEnds, PhaseStarts };
 

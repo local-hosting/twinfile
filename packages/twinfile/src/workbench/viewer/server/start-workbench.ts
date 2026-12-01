@@ -2,11 +2,11 @@ import { createServer } from 'node:http';
 import { existsSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 
-import '@local-hosting/twinfile/simulator';
+import '@twinfile/twinfile/simulator';
 import {
   buildTwinfile,
-} from '@local-hosting/twinfile/place';
-import { resolveExamplesRoot } from '@local-hosting/twinfile';
+} from '@twinfile/twinfile/place';
+import { resolveExamplesRoot } from '@twinfile/twinfile';
 
 import { readTwinfileOutputCss } from '../styles/read-twinfile-output-css.js';
 import {
@@ -101,7 +101,7 @@ function parseRequestUrl(reqUrl: string | undefined): URL {
 function readViewerStylesheet(viewerRoot: string): string {
   const cssPath = join(viewerRoot, 'viewer.css');
   if (!existsSync(cssPath)) {
-    console.warn('viewer: missing viewer.css — run `yarn build:viewer` in @local-hosting/twinfile/simulator');
+    console.warn('viewer: missing viewer.css — run `yarn build:viewer` in @twinfile/twinfile/simulator');
     return '/* missing viewer.css */';
   }
   return readFileSync(cssPath, 'utf8');

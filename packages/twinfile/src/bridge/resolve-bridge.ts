@@ -24,9 +24,9 @@ const BUILTIN_BRIDGES: Record<string, TwinBridge> = {
   indoorgml: indoorgmlBridge,
 };
 
-/** Built-in id → primary npm package (built-ins ship in `@local-hosting/twinfile/bridge`). */
+/** Built-in id → primary npm package (built-ins ship in `@twinfile/twinfile/bridge`). */
 export const BRIDGE_PACKAGES: Record<string, string> = Object.fromEntries(
-  Object.keys(BUILTIN_BRIDGES).map((id) => [id, '@local-hosting/twinfile/bridge']),
+  Object.keys(BUILTIN_BRIDGES).map((id) => [id, '@twinfile/twinfile/bridge']),
 );
 
 /** Parse `npm:@scope/pkg@^1` → package name for resolve. */

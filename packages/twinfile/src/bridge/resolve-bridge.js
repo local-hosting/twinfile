@@ -19,8 +19,8 @@ const BUILTIN_BRIDGES = {
     ifc: ifcBridge,
     indoorgml: indoorgmlBridge,
 };
-/** Built-in id → primary npm package (built-ins ship in `@local-hosting/twinfile/bridge`). */
-export const BRIDGE_PACKAGES = Object.fromEntries(Object.keys(BUILTIN_BRIDGES).map((id) => [id, '@local-hosting/twinfile/bridge']));
+/** Built-in id → primary npm package (built-ins ship in `@twinfile/twinfile/bridge`). */
+export const BRIDGE_PACKAGES = Object.fromEntries(Object.keys(BUILTIN_BRIDGES).map((id) => [id, '@twinfile/twinfile/bridge']));
 /** Parse `npm:@scope/pkg@^1` → package name for resolve. */
 export function npmPackageName(ref) {
     if (!ref.startsWith('npm:'))

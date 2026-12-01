@@ -4,7 +4,7 @@
 
 Let a place declare its archetype axes (`axes:`) so reviewers can see which axis made a place `campus` rather than `indoor_stack`, without adding a golden base per combination.
 
-Status: Accepted (implemented in `@local-hosting/twinfile`). The `with:` mixin list this RFC first proposed has been withdrawn; see [Withdrawn: `with:` mixins](#withdrawn-with-mixins).
+Status: Accepted (implemented in `@twinfile/twinfile`). The `with:` mixin list this RFC first proposed has been withdrawn; see [Withdrawn: `with:` mixins](#withdrawn-with-mixins).
 Created: 2026-11-06
 
 ## Motivation

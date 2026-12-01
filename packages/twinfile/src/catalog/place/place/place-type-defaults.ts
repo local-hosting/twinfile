@@ -1,9 +1,9 @@
-import { ProcessorGraph } from '@local-hosting/twinfile';
-import { applyProcessorGraphToTwinfile } from '@local-hosting/twinfile';
-import type { PatchGraphV1 } from '@local-hosting/twinfile';
-import type { PlaceTypeV1 } from '@local-hosting/twinfile';
-import type { Result, TwinError } from '@local-hosting/twinfile';
-import { getDefaultValidator, validatePlaceTypeValue } from '@local-hosting/twinfile';
+import { ProcessorGraph } from '@twinfile/twinfile';
+import { applyProcessorGraphToTwinfile } from '@twinfile/twinfile';
+import type { PatchGraphV1 } from '@twinfile/twinfile';
+import type { PlaceTypeV1 } from '@twinfile/twinfile';
+import type { Result, TwinError } from '@twinfile/twinfile';
+import { getDefaultValidator, validatePlaceTypeValue } from '@twinfile/twinfile';
 
 import { DEFAULT_SIGNAL_HUB_ID, DEFAULT_SIGNAL_HUB_TYPE } from './place-signal-hub-defaults.js';
 

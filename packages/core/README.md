@@ -1,6 +1,6 @@
 # @local-hosting/twinfile-core
 
-Reference implementation of [@local-hosting/twinfile](https://github.com/twinfile/twinfile/tree/main/packages/twinfile) **1.0.0-draft.1**. Vendor-neutral: pinned JSON Schema validation, merge, contract checks, digests, OCI units, and the `twin` CLI.
+Reference implementation of [@twinfile/twinfile](https://github.com/twinfile/twinfile/tree/main/packages/twinfile) **1.0.0-draft.1**. Vendor-neutral: pinned JSON Schema validation, merge, contract checks, digests, OCI units, and the `twin` CLI.
 
 ## Install (GitHub Packages)
 
@@ -16,7 +16,7 @@ npm install @local-hosting/twinfile-core@0.1.0
 npx twin check ./my-place
 ```
 
-Requires **`@local-hosting/twinfile@1.0.0-draft.1`** on the same registry (install as a dependency automatically when using npm/yarn with the scope registry above).
+Requires **`@twinfile/twinfile@1.0.0-draft.1`** on the same registry (install as a dependency automatically when using npm/yarn with the scope registry above).
 
 ## Develop
 

@@ -3,8 +3,8 @@ import { describe, expect, it } from 'vitest';
 import {
   createSessionClockBus,
   sessionClockNoteTimes,
-} from '@local-hosting/twinfile/simulator';
-import { createWorldSession } from '@local-hosting/twinfile/simulator';
+} from '@twinfile/twinfile/simulator';
+import { createWorldSession } from '@twinfile/twinfile/simulator';
 
 describe('session clock bus', () => {
   const mergedPlace = {

@@ -1,4 +1,4 @@
-/** CLI helpers used by `@local-hosting/twinfile/simulator` `twin` entrypoint. */
+/** CLI helpers used by `@twinfile/twinfile/simulator` `twin` entrypoint. */
 export { runCommandSend } from './command-send.js';
 export { formatTwinErrors } from './format-issues.js';
 export { initUnitFromTemplate } from './init-twinfile.js';

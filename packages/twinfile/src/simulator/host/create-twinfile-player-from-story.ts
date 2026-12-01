@@ -1,4 +1,4 @@
-import { err, ok, type Result } from '@local-hosting/twinfile';
+import { err, ok, type Result } from '@twinfile/twinfile';
 
 import {
   buildStoryScene,

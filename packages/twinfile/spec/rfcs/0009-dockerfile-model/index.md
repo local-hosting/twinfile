@@ -185,7 +185,7 @@ v1 builds and v2 builds of the same content MUST produce the same `Place.data`. 
 ## Conformance
 
 - Schema: v2 `placeManifest` requires `steps` (data, `plan:`, or `copy:` objects) and forbids the v1 fields above; v1 units forbid `steps` and `buildings`.
-- Status: `@local-hosting/twinfile` currently composes the parent chain from source on each build rather than reading a pinned parent image; the resulting `Place.data` is the same.
+- Status: `@twinfile/twinfile` currently composes the parent chain from source on each build rather than reading a pinned parent image; the resulting `Place.data` is the same.
 - Vectors: v1 → v2 upgrade produces an identical `Place.data` for every example.
 - Cache: rebuilding with an unchanged parent digest and unchanged instructions *0…i* reuses layers *0…i*.
 

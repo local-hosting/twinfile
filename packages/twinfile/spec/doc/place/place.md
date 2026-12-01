@@ -30,7 +30,7 @@ Optional **`place.authoring_scale`**: `linear_unit` (`m` \| `ft`), `h3_resolutio
 
 Each **`spaces[]`** row MAY set **`parent`** to another space id for hierarchical rollup (validated at load). **Regions, rollup, and mobility** use one vocabulary — [Place topology taxonomy](topology-taxonomy.md). See [Layout navigation](layout-navigation.md).
 
-When `archetype` is set, `@local-hosting/twinfile` enforces matching rules at load time.
+When `archetype` is set, `@twinfile/twinfile` enforces matching rules at load time.
 
 ## Visit moments (`visits[]`)
 

@@ -1,4 +1,4 @@
-import { samePlaceRef } from '@local-hosting/twinfile/ref';
+import { samePlaceRef } from '@twinfile/twinfile/ref';
 
 import { matchStoryCatalogIdsFromText } from '../story-catalog/match-story-catalog-from-text.js';
 import type { StoryCatalogMenuV1 } from '../types/story-catalog-menu.js';

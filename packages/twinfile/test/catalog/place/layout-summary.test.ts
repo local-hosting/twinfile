@@ -3,7 +3,7 @@ import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
 
-import { loadTwinfile } from '@local-hosting/twinfile';
+import { loadTwinfile } from '@twinfile/twinfile';
 import { buildLayoutSummary, formatLayoutSummaryText } from '../../../src/card/layout-summary.js';
 import { testExamplesRoot } from '../../helpers/catalog-test-roots.js';
 

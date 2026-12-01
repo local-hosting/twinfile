@@ -3,11 +3,11 @@ import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
-import { mergeObjects } from '@local-hosting/twinfile';
-import { placeImageDigest, sha256Digest } from '@local-hosting/twinfile';
+import { mergeObjects } from '@twinfile/twinfile';
+import { placeImageDigest, sha256Digest } from '@twinfile/twinfile';
 import { TwinfileBuilder } from '../../../src/build/twinfile-builder.js';
-import { LayerCache } from '@local-hosting/twinfile';
-import { RefResolver } from '@local-hosting/twinfile';
+import { LayerCache } from '@twinfile/twinfile';
+import { RefResolver } from '@twinfile/twinfile';
 
 describe('merge', () => {
   it('replaces id arrays when mode is replace', () => {
@@ -77,7 +77,7 @@ describe('RefResolver', () => {
 
 describe('TwinfileRef', () => {
   it('validates short refs', async () => {
-    const { isTwinfileRef } = await import('@local-hosting/twinfile');
+    const { isTwinfileRef } = await import('@twinfile/twinfile');
     expect(isTwinfileRef('twinfile/shop:0.1.0')).toBe(true);
     expect(isTwinfileRef('twinfile/arena:1.2')).toBe(true);
     expect(isTwinfileRef('twinfile/arena-game-day:1')).toBe(true);

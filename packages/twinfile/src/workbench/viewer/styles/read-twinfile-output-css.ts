@@ -14,7 +14,7 @@ function findTwinfileOutputCssPath(): string {
     dir = parent;
   }
   throw new Error(
-    'viewer: missing styles/twinfile-output.css — run `yarn workspace yarn workspace @local-hosting/twinfile build (viewer assets TBD)`',
+    'viewer: missing styles/twinfile-output.css — run `yarn workspace yarn workspace @twinfile/twinfile build (viewer assets TBD)`',
   );
 }
 

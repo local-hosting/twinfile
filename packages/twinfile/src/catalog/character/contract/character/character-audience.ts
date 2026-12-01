@@ -1,4 +1,4 @@
-/** Psychographic typing owned by `@local-hosting/twinfile/character` — re-exported for bundle / user-aspect compatibility. */
+/** Psychographic typing owned by `@twinfile/twinfile/character` — re-exported for bundle / user-aspect compatibility. */
 export {
   MBTI_TYPE_IDS,
   MbtiDimensionDefinitionSchema,

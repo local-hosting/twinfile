@@ -1,5 +1,5 @@
-import { filterPlaceRowsByUseMode } from '@local-hosting/twinfile/place';
-import type { TwinfileUseMode } from '@local-hosting/twinfile';
+import { filterPlaceRowsByUseMode } from '@twinfile/twinfile/place';
+import type { TwinfileUseMode } from '@twinfile/twinfile';
 
 import type { LayoutOverview } from '../../types/workbench-api.js';
 

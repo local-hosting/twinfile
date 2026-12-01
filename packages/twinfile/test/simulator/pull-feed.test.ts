@@ -7,14 +7,14 @@ import { describe, expect, it } from 'vitest';
 
 import {
   buildTwinfile,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   loadRunUnit,
-} from '@local-hosting/twinfile';
-import { runReplayLines } from '@local-hosting/twinfile';
-import { createRunPayload } from '@local-hosting/twinfile/simulator';
-import { loadFeedRows, resolveTrackFeeds } from '@local-hosting/twinfile/simulator';
-import { pullFeedRows, feedRowsToJsonl } from '@local-hosting/twinfile/simulator';
+} from '@twinfile/twinfile';
+import { runReplayLines } from '@twinfile/twinfile';
+import { createRunPayload } from '@twinfile/twinfile/simulator';
+import { loadFeedRows, resolveTrackFeeds } from '@twinfile/twinfile/simulator';
+import { pullFeedRows, feedRowsToJsonl } from '@twinfile/twinfile/simulator';
 import { goldenSceneRun, testExamplesRoot } from '../helpers/catalog-test-roots.js';
 
 const importDir = dirname(fileURLToPath(import.meta.url));

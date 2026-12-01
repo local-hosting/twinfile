@@ -32,7 +32,7 @@ export function crosswalkPath(): string {
   if (statSync(bundled, { throwIfNoEntry: false })?.isFile()) {
     return bundled;
   }
-  throw new Error('Missing twinfile spec/conf/crosswalk.yaml beside @local-hosting/twinfile');
+  throw new Error('Missing twinfile spec/conf/crosswalk.yaml beside @twinfile/twinfile');
 }
 
 export function loadCrosswalk(): CrosswalkRow[] {

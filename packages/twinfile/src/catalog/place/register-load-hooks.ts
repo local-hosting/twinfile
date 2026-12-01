@@ -1,4 +1,4 @@
-import { registerPlaceLoadHooks } from '@local-hosting/twinfile';
+import { registerPlaceLoadHooks } from '@twinfile/twinfile';
 
 import { checkPlaceArchetype } from './check/place-archetype.js';
 

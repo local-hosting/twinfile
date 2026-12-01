@@ -1,4 +1,4 @@
-/** Runner stdin `timeline` slice (full shape lives in `@local-hosting/twinfile/simulator`). */
+/** Runner stdin `timeline` slice (full shape lives in `@twinfile/twinfile/simulator`). */
 type TimelinePayload = {
   clock: { starts_at: string; duration: string; step: string };
   samples: Array<{

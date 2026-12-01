@@ -2,7 +2,7 @@ import { timelineOptionsFromTFPlace, type TFPlaceTimelineOptions } from '../plac
 import { TFPlace } from '../types/tf-runtime.js';
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
 export function placeTimezoneFromBuild(result: BuildTwinfileResult): string {
   const placeMeta = (result.data as Record<string, unknown>).place as { timezone?: string } | undefined;

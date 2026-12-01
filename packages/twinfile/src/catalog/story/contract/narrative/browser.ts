@@ -185,7 +185,7 @@ export {
 } from './contract/validate-story-narrative.js';
 export { storyToJSON, storyFromJSON, type StoryJson } from './contract/json.js';
 export { StoryDocument } from './contract/story-document.js';
-export type { TwinfileLoroMap } from '@local-hosting/twinfile/loro';
+export type { TwinfileLoroMap } from '@twinfile/twinfile/loro';
 export {
   StoryInstanceDocument,
   storyCharacteristicsFromJSON,

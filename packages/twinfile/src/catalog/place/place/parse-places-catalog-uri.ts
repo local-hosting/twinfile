@@ -2,7 +2,7 @@ import { statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
 
-import { resolveExamplesRoot } from '@local-hosting/twinfile';
+import { resolveExamplesRoot } from '@twinfile/twinfile';
 
 export type ParsedPlacesCatalog =
   | { kind: 'file'; rootDir: string }

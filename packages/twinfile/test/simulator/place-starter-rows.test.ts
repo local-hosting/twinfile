@@ -10,8 +10,8 @@ import { testCatalogRoots } from '../helpers/catalog-test-roots.js';
 import {
   buildTwinfile,
   loadTwinfileStrict,
-} from '@local-hosting/twinfile/place';
-import { twinHeadPath } from '@local-hosting/twinfile';
+} from '@twinfile/twinfile/place';
+import { twinHeadPath } from '@twinfile/twinfile';
 
 const { examplesRoot } = testCatalogRoots(dirname(fileURLToPath(import.meta.url)));
 

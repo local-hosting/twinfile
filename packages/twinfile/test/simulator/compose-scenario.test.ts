@@ -7,12 +7,12 @@ import { describe, expect, it } from 'vitest';
 import {
   buildTwinfile,
   composeScenarioLayers,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   loadRunUnit,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 import { goldenSceneRun, testCatalogRoots } from '../helpers/catalog-test-roots.js';
-import { twinLockPath } from '@local-hosting/twinfile';
+import { twinLockPath } from '@twinfile/twinfile';
 
 const importDir = dirname(fileURLToPath(import.meta.url));
 const { examplesRoot } = testCatalogRoots(importDir);

@@ -2,12 +2,12 @@ import { describe, expect, it } from 'vitest';
 
 import {
   buildTwinfile,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   loadRunUnit,
   resolveTwinfileAnchor,
-} from '@local-hosting/twinfile';
-import { buildPlaceNarrative, describeTwinAt, openTimelineForPlace } from '@local-hosting/twinfile/simulator';
+} from '@twinfile/twinfile';
+import { buildPlaceNarrative, describeTwinAt, openTimelineForPlace } from '@twinfile/twinfile/simulator';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 

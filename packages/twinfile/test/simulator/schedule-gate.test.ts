@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { createTimeline } from '@local-hosting/twinfile/simulator';
+import { createTimeline } from '@twinfile/twinfile/simulator';
 
 describe('schedule activeWhen', () => {
   const mergedPlace = {

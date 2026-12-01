@@ -7,7 +7,7 @@ import type { PlayerPatchPublishResult } from './types/player-context.js';
 import type { SessionClockEventHandlers } from './session-event-manager.js';
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
 export type CreateTwinfilePlayerOptions = {
   seed?: number;

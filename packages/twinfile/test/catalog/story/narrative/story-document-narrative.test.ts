@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import type { TwinfileLoroMap } from '@local-hosting/twinfile/loro';
+import type { TwinfileLoroMap } from '@twinfile/twinfile/loro';
 
 import { StoryDocument } from '../../../../src/contract/narrative/contract/story-document.js';
 import { storyboardStoryFixture } from './helpers/storyboard-story-fixture.js';

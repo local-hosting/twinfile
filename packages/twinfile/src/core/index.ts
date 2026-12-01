@@ -1,5 +1,5 @@
 /**
- * @local-hosting/twinfile — reference build (merge, contract, digests).
+ * @twinfile/twinfile — reference build (merge, contract, digests).
  *
  * @packageDocumentation
  */
@@ -496,4 +496,4 @@ export {
   type ExternalSource,
   type GtfsInput,
   type ImportResult,
-} from '@local-hosting/twinfile/bridge';
+} from '@twinfile/twinfile/bridge';

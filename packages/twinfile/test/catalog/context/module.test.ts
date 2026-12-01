@@ -1,14 +1,14 @@
 import { readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { resolveTwinfileRoot, resolveTypeExamplesRoot } from '@local-hosting/twinfile';
+import { resolveTwinfileRoot, resolveTypeExamplesRoot } from '@twinfile/twinfile';
 import { describe, expect, it } from 'vitest';
 
 import { kind, module } from '../../../src/index.js';
 
 const examplesRoot = resolveTypeExamplesRoot('context', resolveTwinfileRoot());
 
-describe('@local-hosting/twinfile/context', () => {
+describe('@twinfile/twinfile/context', () => {
   it('exports the context module', () => {
     expect(kind).toBe('context');
     expect(module.kind).toBe('context');

@@ -1,6 +1,6 @@
 # Host adapters (Phase 6)
 
-Open Twinfile ships **validation and artifacts** in `@local-hosting/twinfile`. **Live patch runtimes**, map collaboration, and org lockers live in host repos. This page is the contract those hosts implement against.
+Open Twinfile ships **validation and artifacts** in `@twinfile/twinfile`. **Live patch runtimes**, map collaboration, and org lockers live in host repos. This page is the contract those hosts implement against.
 
 ## Patch runtime
 
@@ -49,7 +49,7 @@ Mirror [mount locker](../integration.md) patterns for flow catalog entries:
 
 1. Studio saves `processors:` on a twin unit and passes `twin check --profile processors`.
 2. Map shows markers/layers driven by `place:merged` or `place:building` messages.
-3. Optional locker round-trip for patch flows without forking `@local-hosting/twinfile` schemas.
+3. Optional locker round-trip for patch flows without forking `@twinfile/twinfile` schemas.
 
 ## Related
 

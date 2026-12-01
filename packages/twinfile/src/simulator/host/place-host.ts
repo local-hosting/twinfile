@@ -3,13 +3,13 @@ import {
   summaryInputFromBuild,
   type BuildTwinfileResult,
   Twinfile,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   formatTwinfileSummaryMarkdown,
   renderTwinfileSummaryAscii,
   type Result,
   type TwinfileSummaryV1,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 import { describeTwinAt } from '../narrate/describe-twin.js';
 import { openPlaceTimeline } from '../place/tf-place-timeline.js';

@@ -1,4 +1,4 @@
-import { parseTwinfileRef, placeRefIdentity, type TwinfileRef } from '@local-hosting/twinfile/ref';
+import { parseTwinfileRef, placeRefIdentity, type TwinfileRef } from '@twinfile/twinfile/ref';
 
 import type { PlaceMount } from '../types/place-mount.js';
 

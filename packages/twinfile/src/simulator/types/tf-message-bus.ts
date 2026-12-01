@@ -4,7 +4,7 @@ import {
   type PatchMessageHandler,
   type TwinMessagePortRef,
   type TwinMessageV1,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 export type { PatchMessageHandler, TwinMessagePortRef, TwinMessageV1 };
 

@@ -1,4 +1,4 @@
-import type { Character } from '@local-hosting/twinfile/character';
+import type { Character } from '@twinfile/twinfile/character';
 
 import { storyWireFocalCharacterArg } from '../story-plan/story-catalog-menu-wire.js';
 import {

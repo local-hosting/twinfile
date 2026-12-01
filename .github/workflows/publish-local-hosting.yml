@@ -18,7 +18,11 @@ jobs:
       - run: corepack enable
       - uses: westlane/foothold/.github/actions/install@cdfa251e699fac91f11d1454f66bec4ddbd556b8
         with:
-          token: ${{ secrets.LOCAL_HOSTING_REPO_TOKEN || github.token }}
-      - run: yarn workspace @local-hosting/twinfile build
+          token: ${{ secrets.LOCAL_HOSTING_REPO_TOKEN || secrets.TF_PACKAGES_TOKEN || github.token }}
+      - run: yarn workspace @twinfile/twinfile build
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.TF_PACKAGES_TOKEN || secrets.LOCAL_HOSTING_REPO_TOKEN || github.token }}
       - name: publish spec (smoke)
-        run: yarn workspace @local-hosting/twinfile npm publish --access restricted
+        run: yarn workspace @twinfile/twinfile npm publish --access restricted
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.TF_PACKAGES_TOKEN || secrets.LOCAL_HOSTING_REPO_TOKEN || github.token }}

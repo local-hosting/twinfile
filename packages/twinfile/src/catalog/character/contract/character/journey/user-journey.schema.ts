@@ -103,7 +103,7 @@ const UserJourneyObjectSchema = z
 
 /**
  * Formal user journey — phases, touchpoints, emotions, and goal for simulation and JTBD linking.
- * Storyboard beats and flow graphs live in `@local-hosting/twinfile/story/narrative` (`scenes`, `arcTemplate`).
+ * Storyboard beats and flow graphs live in `@twinfile/twinfile/story/narrative` (`scenes`, `arcTemplate`).
  */
 export const UserJourneySchema = UserJourneyObjectSchema.transform(normalizeJourneyContextFields);
 

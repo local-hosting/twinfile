@@ -1,5 +1,5 @@
-import type { Job } from '@local-hosting/twinfile/context';
-import type { Character } from '@local-hosting/twinfile/character';
+import type { Job } from '@twinfile/twinfile/context';
+import type { Character } from '@twinfile/twinfile/character';
 
 import type { Story } from '../types/story-narrative.js';
 

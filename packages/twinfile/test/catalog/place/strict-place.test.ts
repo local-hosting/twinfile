@@ -5,9 +5,9 @@ import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 
 import { loadTwinfileStrict, strictCheckPlace } from '../../../src/check/strict-place.js';
-import { loadTwinfile } from '@local-hosting/twinfile';
+import { loadTwinfile } from '@twinfile/twinfile';
 import { testExamplesRoot } from '../../helpers/catalog-test-roots.js';
-import { twinHeadPath } from '@local-hosting/twinfile';
+import { twinHeadPath } from '@twinfile/twinfile';
 
 const examplesRoot = testExamplesRoot(dirname(fileURLToPath(import.meta.url)));
 

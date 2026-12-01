@@ -1,4 +1,4 @@
-import type { TwinfileUseMode } from '@local-hosting/twinfile';
+import type { TwinfileUseMode } from '@twinfile/twinfile';
 
 /** Scenario `clock:` — `starts_at` must carry an explicit UTC offset. */
 export type ClockSpec = {

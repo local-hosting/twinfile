@@ -12,15 +12,15 @@ import {
   listPlaceEventBindings,
   loadTwinfileStrict,
   mergePlaceFromTwinfile,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   loadTwinfile,
   type Result,
   type EventBindingDoc,
-} from '@local-hosting/twinfile';
-import { formatTwinfilePath } from '@local-hosting/twinfile/cli';
+} from '@twinfile/twinfile';
+import { formatTwinfilePath } from '@twinfile/twinfile/cli';
 import { testCatalogRoots } from '../helpers/catalog-test-roots.js';
-import { twinHeadPath } from '@local-hosting/twinfile';
+import { twinHeadPath } from '@twinfile/twinfile';
 
 const { examplesRoot } = testCatalogRoots(dirname(fileURLToPath(import.meta.url)));
 

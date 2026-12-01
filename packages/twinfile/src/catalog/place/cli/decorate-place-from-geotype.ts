@@ -1,9 +1,9 @@
 import { placeDecorationsForSlug, type PlaceLayerKind } from '@local-hosting/geotypes';
 
-import { loadTwinfile } from '@local-hosting/twinfile';
-import { twinHeadPath } from '@local-hosting/twinfile';
+import { loadTwinfile } from '@twinfile/twinfile';
+import { twinHeadPath } from '@twinfile/twinfile';
 import { listPlaceEventBindings, mergePlaceFromTwinfile } from '../place/place-inherit.js';
-import type { Result } from '@local-hosting/twinfile';
+import type { Result } from '@twinfile/twinfile';
 import {
   isStarterLayerKind,
   readTwinfileDoc,
@@ -11,7 +11,7 @@ import {
   upsertStepItem,
   writeTwinfileDoc,
   type StarterLayerKind,
-} from '@local-hosting/twinfile/cli';
+} from '@twinfile/twinfile/cli';
 
 export type DecoratePlaceResult = {
   /** Layers seeded with starter rows (`assets`, `sensors`). */

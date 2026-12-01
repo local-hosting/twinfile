@@ -1,4 +1,4 @@
-import type { Character } from '@local-hosting/twinfile/character';
+import type { Character } from '@twinfile/twinfile/character';
 import type { StoryBriefCharacterV1, StoryBriefSnapshotV1 } from './types.js';
 
 function humanizeToken(token: string): string {

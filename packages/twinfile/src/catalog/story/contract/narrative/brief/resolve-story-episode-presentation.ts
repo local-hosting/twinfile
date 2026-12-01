@@ -1,4 +1,4 @@
-import { extractJourneyTouchpointSequence, type Journey } from '@local-hosting/twinfile/character';
+import { extractJourneyTouchpointSequence, type Journey } from '@twinfile/twinfile/character';
 
 import type { EpisodeArcV1 } from '../types/episode-arc.js';
 import type { Story } from '../types/story-narrative.js';

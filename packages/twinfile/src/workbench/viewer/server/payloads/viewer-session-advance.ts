@@ -2,12 +2,12 @@ import {
   twinfilePlayerAdvance,
   type TwinfilePlayerAdvanceBody,
   type TwinfilePlayerMoveResult,
-} from '@local-hosting/twinfile/simulator/host';
+} from '@twinfile/twinfile/simulator/host';
 
 import type { WorkbenchContextPulseResponse } from '../../types/workbench-environment.js';
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
 export type ViewerSessionAdvanceBody = TwinfilePlayerAdvanceBody & {
   seed?: number;

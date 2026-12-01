@@ -1,18 +1,18 @@
 import { basename, resolve } from 'node:path';
 
-import { loadTwinfile, type LoadedTwinfile } from '@local-hosting/twinfile';
-import { listTwinfileInstructions } from '@local-hosting/twinfile';
-import { mergeObjects } from '@local-hosting/twinfile';
-import type { PlaceData } from '@local-hosting/twinfile';
-import { resolveTwinfileByRef } from '@local-hosting/twinfile';
-import { catalogResolveOptions } from '@local-hosting/twinfile';
+import { loadTwinfile, type LoadedTwinfile } from '@twinfile/twinfile';
+import { listTwinfileInstructions } from '@twinfile/twinfile';
+import { mergeObjects } from '@twinfile/twinfile';
+import type { PlaceData } from '@twinfile/twinfile';
+import { resolveTwinfileByRef } from '@twinfile/twinfile';
+import { catalogResolveOptions } from '@twinfile/twinfile';
 import { composePlace, type PlaceInheritOptions } from './place-inherit.js';
 import { prefixImportedPlaceData } from './place-import-prefix.js';
-import type { PlaceComposeLayer } from '@local-hosting/twinfile';
-import type { TwinfileCopyInstruction } from '@local-hosting/twinfile';
-import type { Result } from '@local-hosting/twinfile';
-import { err, ok } from '@local-hosting/twinfile';
-import { copyRefAlternates, isRecord } from '@local-hosting/twinfile';
+import type { PlaceComposeLayer } from '@twinfile/twinfile';
+import type { TwinfileCopyInstruction } from '@twinfile/twinfile';
+import type { Result } from '@twinfile/twinfile';
+import { err, ok } from '@twinfile/twinfile';
+import { copyRefAlternates, isRecord } from '@twinfile/twinfile';
 
 export type CopyResult = {
   place: PlaceData;

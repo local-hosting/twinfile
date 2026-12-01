@@ -9,8 +9,8 @@ if (!token) {
 
 const pkgPath = 'package.json';
 const pkg = JSON.parse(readFileSync(pkgPath, 'utf8'));
-const pin = pkg.twinfilePinnedDependencies?.['@local-hosting/twinfile'] ?? '1.0.0-draft.1';
-pkg.dependencies['@local-hosting/twinfile'] = pin;
+const pin = pkg.twinfilePinnedDependencies?.['@twinfile/twinfile'] ?? '1.0.0-draft.1';
+pkg.dependencies['@twinfile/twinfile'] = pin;
 writeFileSync(pkgPath, `${JSON.stringify(pkg, null, 2)}\n`);
 
 writeFileSync(
@@ -29,4 +29,4 @@ writeFileSync(
   `${base.trim()}\nnpmScopes:\n  twinfile:\n    npmRegistryServer: "https://npm.pkg.github.com"\n    npmAuthToken: "${token}"\n`,
 );
 
-console.log(`ci-use-registry-spec: @local-hosting/twinfile@${pin} (GitHub Packages, private)`);
+console.log(`ci-use-registry-spec: @twinfile/twinfile@${pin} (GitHub Packages, private)`);

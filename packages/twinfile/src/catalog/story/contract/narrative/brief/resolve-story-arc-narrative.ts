@@ -1,6 +1,6 @@
 import type { EpisodeArcV1 } from '../types/episode-arc.js';
-import type { Journey } from '@local-hosting/twinfile/character';
-import { samePlaceRef } from '@local-hosting/twinfile/ref';
+import type { Journey } from '@twinfile/twinfile/character';
+import { samePlaceRef } from '@twinfile/twinfile/ref';
 import type { Story } from '../types/story-narrative.js';
 import { deriveEpisodeTimingFromJobs } from '../episode/derive-episode-timing-from-jobs.js';
 import { humanizeStoryWireLabel, humanizeToken } from './storyboard-scene-context.js';

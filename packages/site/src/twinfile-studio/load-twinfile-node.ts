@@ -7,7 +7,7 @@ import {
   isLocalCopyRef,
   parseManifestPatches,
   resolveTwinfileByRef,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 import { parse } from 'yaml';
 
 import { serializeTwinfileFiles, splitEditorBuffer } from './serialize-twinfile.js';

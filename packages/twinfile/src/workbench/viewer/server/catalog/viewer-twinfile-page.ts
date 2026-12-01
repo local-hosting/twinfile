@@ -1,14 +1,14 @@
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   formatTwinfileSummaryMarkdown,
   isRunUnit,
   listDtprDisclosures,
   type DtprDisclosureRow,
   type TwinfileSummaryV1,
-} from '@local-hosting/twinfile';
-import { PlaceHost, TFPlace } from '@local-hosting/twinfile/simulator';
+} from '@twinfile/twinfile';
+import { PlaceHost, TFPlace } from '@twinfile/twinfile/simulator';
 
 import type { LayoutOverview, ViewerBuildLayerRow } from '../../types/workbench-api.js';
 import { buildViewerBuildHistory } from '../payloads/viewer-build-layers.js';
@@ -38,7 +38,7 @@ export type ViewerStoryVariation =
       id: string;
       label: string;
       kind: 'layers';
-      recipe: import('@local-hosting/twinfile').TwinfileManifestRecipe;
+      recipe: import('@twinfile/twinfile').TwinfileManifestRecipe;
       layers: ViewerBuildLayerRow[];
       detailLayers: ViewerBuildLayerRow[];
     }

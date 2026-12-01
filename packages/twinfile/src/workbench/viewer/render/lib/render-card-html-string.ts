@@ -1,4 +1,4 @@
-import type { TwinfileSummaryBlock, TwinfileSummaryLayoutV1, TwinfileSummaryV1, TwinfileUseMode } from '@local-hosting/twinfile';
+import type { TwinfileSummaryBlock, TwinfileSummaryLayoutV1, TwinfileSummaryV1, TwinfileUseMode } from '@twinfile/twinfile';
 
 import { summaryLayoutsForHtml } from './card-layouts.js';
 import { escapeHtml } from './escape-html.js';

@@ -1,6 +1,6 @@
-# @local-hosting/twinfile
+# @twinfile/twinfile
 
-Twinfile **1.0.0-draft.1** — normative prose, JSON Schema (2020-12), and conformance vectors. No runtime implementation; implementations (for example `@local-hosting/twinfile`) MUST pin this package version.
+Twinfile **1.0.0-draft.1** — normative prose, JSON Schema (2020-12), and conformance vectors. No runtime implementation; implementations (for example `@twinfile/twinfile`) MUST pin this package version.
 
 ## Layout
 
@@ -17,4 +17,4 @@ yarn check
 
 ## Publish
 
-npm package `@local-hosting/twinfile` exposes `doc/`, `schemas/`, `conf/`, and `rfcs/` via the `files` field.
+npm package `@twinfile/twinfile` exposes `doc/`, `schemas/`, `conf/`, and `rfcs/` via the `files` field.

@@ -7,9 +7,9 @@ import {
   type PlaceAxes,
 } from '@local-hosting/geotypes';
 
-import type { PlaceComposeEntry, ResolvedPlaceAxes } from '@local-hosting/twinfile';
-import type { Result } from '@local-hosting/twinfile';
-import { err, ok } from '@local-hosting/twinfile';
+import type { PlaceComposeEntry, ResolvedPlaceAxes } from '@twinfile/twinfile';
+import type { Result } from '@twinfile/twinfile';
+import { err, ok } from '@twinfile/twinfile';
 
 const AXIS_NAMES: readonly (keyof PlaceAxes)[] = ['extent', 'vertical', 'movement'];
 

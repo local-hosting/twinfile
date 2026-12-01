@@ -17,7 +17,7 @@ import type { TimelineSample } from '../types/twinfile-time.js';
 import type { WorldSessionAdvance } from '../types/world-session.js';
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
 export type CreateTFPlaceSessionOptions = {
   seed?: number;

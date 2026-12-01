@@ -1,10 +1,10 @@
-import type { JobContextModel } from '@local-hosting/twinfile/context';
-import { obstacleCatalogFromJobs } from '@local-hosting/twinfile/context';
+import type { JobContextModel } from '@twinfile/twinfile/context';
+import { obstacleCatalogFromJobs } from '@twinfile/twinfile/context';
 import {
   resolvePlanningSegmentJourneyPace,
   segmentIdFromCharacterSegment,
   type Character,
-} from '@local-hosting/twinfile/character';
+} from '@twinfile/twinfile/character';
 
 import type {
   StoryJourneyRefV1,

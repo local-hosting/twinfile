@@ -28,7 +28,7 @@ interface Resource {
 const resources: Array<Resource> = [
   {
     href: '/spec',
-    name: '@local-hosting/twinfile',
+    name: '@twinfile/twinfile',
     description: 'The written standard, JSON Schema, and conformance tests.',
     icon: DocumentIcon,
     pattern: {

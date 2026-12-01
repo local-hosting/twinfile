@@ -10,7 +10,7 @@ Use this page when aligning **Twinfile**, **workbench**, and **host apps** (live
 | --- | --- | --- |
 | **`clock:`** | Scene **`run:`** | `starts_at`, `duration`, `step` → playhead `t` |
 | **tracks / schedules / feeds** | Place layers | Recipes evaluated at each `t` |
-| **`timeline.at(t)`** | `@local-hosting/twinfile/simulator` (`openTimelineForPlace`) | Authoritative sample: tracks, `active`, `occupancy`, `phaseStarts`, … |
+| **`timeline.at(t)`** | `@twinfile/twinfile/simulator` (`openTimelineForPlace`) | Authoritative sample: tracks, `active`, `occupancy`, `phaseStarts`, … |
 | **Patch wires** | Host only | `TwinMessageV1` on module **bus** — not YAML |
 
 Do **not** publish catalog refs named `twinfile/clock` or `twinfile/player`. **Clock** is a field; **player** is host code.
@@ -49,7 +49,7 @@ When a scenario has **`clock:`**, the workbench shows a **session clock** (play 
 
 **Session clock bus (TypeScript):** `createSessionClockBus()` is an in-process bus (not the patch **module bus**). Each move along the scenario **`step`** grid emits **`note`** events (one per grid position, like notes on a scale), plus **`edge`** (phase / schedule / mode) and **`advance`**. Hosts attach **`createWorldSession({ bus })`**; UI subscribes with **`bus.on('note', …)`**. Patch **player** code should read **`edge`** events (or `sessionClockEdgesFromRecords`) — not a parallel `edges` field.
 
-**`@local-hosting/twinfile/simulator/host`** owns bus → patch wiring (`createTwinfilePlayer`, `twinfilePlayerAdvance`, `attachSessionClockEventManager`). Scrub/play emit **`note`** / **`edge`** on the session clock bus; **`edge`** drives patch publish (phases + schedule/mode **signals**). Workbench replays bus events after advance so scrub triggers live pulse + world pulse UI.
+**`@twinfile/twinfile/simulator/host`** owns bus → patch wiring (`createTwinfilePlayer`, `twinfilePlayerAdvance`, `attachSessionClockEventManager`). Scrub/play emit **`note`** / **`edge`** on the session clock bus; **`edge`** drives patch publish (phases + schedule/mode **signals**). Workbench replays bus events after advance so scrub triggers live pulse + world pulse UI.
 
 On a host site, preview uses **`entry`** for the **place card** (spatial twin) and optional **`lens`** for the active **run** (a story scene `run:`). Session clock, **`question`**, **`use.runner`**, **`clock`**, and args come from the lens build; they do not replace the place card. The place is built and (live) **played**; only the **run** is executed by the **runner** (offline) or driven by the host **player**. URL: `?entry=river&lens=scenarios/...`.
 
@@ -62,7 +62,7 @@ On a host site, preview uses **`entry`** for the **place card** (spatial twin) a
 5. Publish **IN** messages processors already accept (same payloads as `placeType.controls` and event pulses).
 6. Do **not** require **`use.runner`** for playback.
 
-**Playback runtime** (`createClock`, `openPlaceTimeline`, `createWorldSession`, `createWorldClockPlayback`, `createTFSessionBus`, scrub helpers) lives in **`@local-hosting/twinfile/simulator`**, not in **`@local-hosting/twinfile`**. **`TFPlace.load(Twinfile.at(unitDir))`** builds from the on-disk Twinfile and returns a **`TFPlace`**; hosts pass **`TFPlace`** / **`TFWorld`** to world code — not YAML. **`createTFPlaceRuntime`** is the per-place observer: **clock**, **weather programmes**, **module bus** → **`TFPlaceState`** (occupancy, phases, signals); preset manifest **`mode:`** does not drive that state. Cached compose in the workbench uses **`TFPlace.compose(buildResult)`** only. The built image stays in memory (`TFPlace`); **`<unit>.twin.lock`** is the on-disk pin (`@local-hosting/twinfile`). **`@local-hosting/twinfile`** keeps build/merge; **`@local-hosting/twinfile/simulator/host`** is session bus → patch bus. Do not publish a separate `@twinfile/clock` catalog ref.
+**Playback runtime** (`createClock`, `openPlaceTimeline`, `createWorldSession`, `createWorldClockPlayback`, `createTFSessionBus`, scrub helpers) lives in **`@twinfile/twinfile/simulator`**, not in **`@twinfile/twinfile`**. **`TFPlace.load(Twinfile.at(unitDir))`** builds from the on-disk Twinfile and returns a **`TFPlace`**; hosts pass **`TFPlace`** / **`TFWorld`** to world code — not YAML. **`createTFPlaceRuntime`** is the per-place observer: **clock**, **weather programmes**, **module bus** → **`TFPlaceState`** (occupancy, phases, signals); preset manifest **`mode:`** does not drive that state. Cached compose in the workbench uses **`TFPlace.compose(buildResult)`** only. The built image stays in memory (`TFPlace`); **`<unit>.twin.lock`** is the on-disk pin (`@twinfile/twinfile`). **`@twinfile/twinfile`** keeps build/merge; **`@twinfile/twinfile/simulator/host`** is session bus → patch bus. Do not publish a separate `@twinfile/clock` catalog ref.
 
 ## Runner (checklist)
 
@@ -92,7 +92,7 @@ When porting concepts from legacy host personas or other simulators:
 | `kind: event` as runtime messaging | **Event** = timetable **stage pack** (`copy:`) |
 | Scenario card **Out** = live `signal:status` | Place **`processors:`** / **place type** outs; scenario **runner.stdout** = offline only |
 | Second time system in the host | **`openTimelineForPlace`** |
-| `twinfile/player` OCI unit | **`@local-hosting/twinfile/simulator/host`** (session bus → patch); not a catalog ref |
+| `twinfile/player` OCI unit | **`@twinfile/twinfile/simulator/host`** (session bus → patch); not a catalog ref |
 
 ## Related
 

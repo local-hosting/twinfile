@@ -1,4 +1,4 @@
-/** Generated from @local-hosting/twinfile conf/patch-module-types.yaml — run `node scripts/sync-patch-module-types.mjs`. */
+/** Generated from @twinfile/twinfile conf/patch-module-types.yaml — run `node scripts/sync-patch-module-types.mjs`. */
 
 export const PATCH_WIRES = [
   "bridge:source",

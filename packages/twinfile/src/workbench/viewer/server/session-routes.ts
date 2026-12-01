@@ -11,7 +11,7 @@ export type SessionRouteContext = {
   sendJson: (res: ServerResponse, status: number, body: unknown, contentType?: string) => void;
 };
 
-/** Live workbench transport — timeline in `@local-hosting/twinfile/simulator`, patch glue in `@local-hosting/twinfile/simulator/host`. */
+/** Live workbench transport — timeline in `@twinfile/twinfile/simulator`, patch glue in `@twinfile/twinfile/simulator/host`. */
 export function handleSessionRoutes(
   ctx: SessionRouteContext,
   url: URL,

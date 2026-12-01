@@ -11,7 +11,7 @@ See also [Composition](../build/composition.md) (unit-level `from:` / `layers:`)
 | `FROM image` | **`from:`** on `<unit>.twin.yaml` | Map-shape skeleton (`base-campus`, `base-indoor-stack`, …) |
 | `ENV KEY=val` | **`place/place.yaml`** → `authoring_scale` | Units, H3, default space grain (`room` / `zone` / `building`) |
 | `LABEL` / image metadata | **`place/place.yaml`** → `name`, `kind`, `ext`, `footprint` | Site identity and anchor on the map |
-| **Layout mode** (one per place) | **`place/place.yaml`** → **`archetype`** | Which layout rules `@local-hosting/twinfile` enforces (see below) |
+| **Layout mode** (one per place) | **`place/place.yaml`** → **`archetype`** | Which layout rules `@twinfile/twinfile` enforces (see below) |
 | `COPY` / patch files | **`layers:`** on `<unit>.twin.yaml` | Merge order for `place/*.yaml` (coarse → fine) |
 | `COPY --from=stage` | **`copy: ./parts/<name>`** with `into:` | Copy a nested building (or floor) Twinfile under a site anchor id ([RFC 0009](../../rfcs/0009-dockerfile-model/index.md)) |
 | Runtime config | **`spaces[]`**, **`openings`**, **`visits`** | Graph, connectivity, default path |

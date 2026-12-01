@@ -61,7 +61,7 @@ A **place does not run**. **Runs** + **player** execute on a built place (runner
 | **Bridge** | Authoring-time import/export of place layers (IMDF, GTFS, …) | Card/HTML rendering |
 | **Host adapter** | Host runtime contracts (patch bus, map sink, locker) | Spec/kernel presentation |
 
-Kernel API: `renderTwinfileSummaryView`, `renderTwinfilePlaceView` (`jsonld`), `renderTwinfileLoroView` (`loro` — LoroMap-safe JSON; no `loro.js` WASM in core); `@local-hosting/twinfile/loro` for map import/export. CLI: `twin summary`, `twin export jsonld`.
+Kernel API: `renderTwinfileSummaryView`, `renderTwinfilePlaceView` (`jsonld`), `renderTwinfileLoroView` (`loro` — LoroMap-safe JSON; no `loro.js` WASM in core); `@twinfile/twinfile/loro` for map import/export. CLI: `twin summary`, `twin export jsonld`.
 
 ## Site stack (prose)
 
@@ -133,7 +133,7 @@ Verbs: **`from:`** (base), **`copy:`** (ref or `./path`) — no extra synonyms.
 | Context | Values |
 | --- | --- |
 | **Merge mode** | `patch` \| `replace` on layer merges |
-| **Session layout** | `place` on timeline samples — hazard/recovery fiction via **event** phases and **`twin:event`** pulses (`@local-hosting/twinfile/simulator` world session), not manifest `mode:` |
+| **Session layout** | `place` on timeline samples — hazard/recovery fiction via **event** phases and **`twin:event`** pulses (`@twinfile/twinfile/simulator` world session), not manifest `mode:` |
 
 ## Visit moments (`visits[]`)
 

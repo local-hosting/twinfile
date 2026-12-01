@@ -4,7 +4,7 @@ import type {
   JourneyHeartTrend,
   JourneyObstacleOutcome,
   Obstacle,
-} from '@local-hosting/twinfile/character';
+} from '@twinfile/twinfile/character';
 
 /** Structure touchpoint row used to label ids on a journey (from AXM structure plane). */
 export type StoryJourneyTouchpoint = {

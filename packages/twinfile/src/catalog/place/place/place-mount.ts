@@ -4,19 +4,19 @@ import { tmpdir } from 'node:os';
 
 import { resolveGeotypeRef, schemaOrgTypeForGeotypeRef } from '@local-hosting/geotypes';
 
-import type { TwinfileRef } from '@local-hosting/twinfile';
-import { twinHeadPath } from '@local-hosting/twinfile';
-import { parseGeotypeTwinfile } from '@local-hosting/twinfile';
+import type { TwinfileRef } from '@twinfile/twinfile';
+import { twinHeadPath } from '@twinfile/twinfile';
+import { parseGeotypeTwinfile } from '@twinfile/twinfile';
 import type {
   ResolvePlaceMountOptions,
   PlaceMountLayoutLevel,
   PlaceMountLayoutPathway,
   PlaceMountLayoutSpace,
   TwinfilePlaceMount,
-} from '@local-hosting/twinfile';
-import { resolvedExamplePlaceFromTwinfileDir } from '@local-hosting/twinfile';
-import { resolveExamplePlace } from '@local-hosting/twinfile';
-import { pullTwinfileFromRegistry } from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
+import { resolvedExamplePlaceFromTwinfileDir } from '@twinfile/twinfile';
+import { resolveExamplePlace } from '@twinfile/twinfile';
+import { pullTwinfileFromRegistry } from '@twinfile/twinfile';
 import {
   parsePlacesCatalogUri,
   resolvePlacesCatalog,

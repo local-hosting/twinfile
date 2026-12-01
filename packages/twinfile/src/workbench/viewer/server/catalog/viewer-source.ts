@@ -10,7 +10,7 @@ import {
   twinfileRefId,
   ok,
   type Result,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 function twinfileField(twinfile: Record<string, unknown>, key: string): string {
   const value = twinfile[key];

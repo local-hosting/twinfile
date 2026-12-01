@@ -8,7 +8,7 @@ import type { TimelineSample } from '../types/twinfile-time.js';
 import type { Weather as TFWeather } from '../weather/weather.js';
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
 function weatherStates(weathers: readonly TFWeather[], t: number): TFPlaceWeatherState[] {
   return weathers.map((w) => ({

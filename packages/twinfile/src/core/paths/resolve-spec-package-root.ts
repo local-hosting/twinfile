@@ -9,23 +9,23 @@ export function resolveTwinfilePackageRoot(): string {
     const pkg = join(dir, 'package.json');
     if (statSync(pkg, { throwIfNoEntry: false })?.isFile()) {
       const doc = JSON.parse(readFileSync(pkg, 'utf8')) as { name?: string };
-      if (doc.name === '@local-hosting/twinfile') return dir;
+      if (doc.name === '@twinfile/twinfile') return dir;
     }
     const parent = dirname(dir);
     if (parent === dir) break;
     dir = parent;
   }
-  throw new Error('Could not resolve @local-hosting/twinfile package root');
+  throw new Error('Could not resolve @twinfile/twinfile package root');
 }
 
-/** Bundled `spec/` at the `@local-hosting/twinfile` package root (shipped in the npm tarball). */
+/** Bundled `spec/` at the `@twinfile/twinfile` package root (shipped in the npm tarball). */
 export function resolveSpecPackageRoot(): string {
   const bundled = join(resolveTwinfilePackageRoot(), 'spec');
   if (statSync(bundled, { throwIfNoEntry: false })?.isDirectory()) {
     return bundled;
   }
   throw new Error(
-    'Missing twinfile spec/ beside @local-hosting/twinfile — reinstall or publish with spec in package files',
+    'Missing twinfile spec/ beside @twinfile/twinfile — reinstall or publish with spec in package files',
   );
 }
 

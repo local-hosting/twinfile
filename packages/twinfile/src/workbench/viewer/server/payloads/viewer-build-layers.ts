@@ -1,11 +1,11 @@
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import {
   buildLayerDisplayLabel,
   listTwinfileManifestRecipe,
   summarizeBuildLayerRows,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 import type { ViewerBuildHistoryPayload, ViewerBuildLayerRow } from '../../types/workbench-api.js';
 

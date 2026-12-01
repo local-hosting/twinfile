@@ -1,7 +1,7 @@
-import { SignalFeed } from '@local-hosting/twinfile';
-import type { Result, TwinError } from '@local-hosting/twinfile';
-import { ok, err } from '@local-hosting/twinfile';
-import { isRecord } from '@local-hosting/twinfile';
+import { SignalFeed } from '@twinfile/twinfile';
+import type { Result, TwinError } from '@twinfile/twinfile';
+import { ok, err } from '@twinfile/twinfile';
+import { isRecord } from '@twinfile/twinfile';
 
 function msgError(message: string): TwinError[] {
   return [{ code: 'E_MESSAGE', message }];

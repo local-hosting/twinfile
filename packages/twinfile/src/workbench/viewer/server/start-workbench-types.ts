@@ -1,8 +1,8 @@
 import {
   type BuildTwinfileResult,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 import type {
   Result,
-} from '@local-hosting/twinfile';
+} from '@twinfile/twinfile';
 
 export type PlaceBuildLoadResult = Result<BuildTwinfileResult>;

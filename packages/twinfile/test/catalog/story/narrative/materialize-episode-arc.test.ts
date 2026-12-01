@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { Journey } from '@local-hosting/twinfile/character';
+import type { Journey } from '@twinfile/twinfile/character';
 
 import { compileStory } from '../../../../src/contract/narrative/contract/compile-story-narrative.js';
 import { extractJourneyTouchpointSequence } from '../../../../src/contract/narrative/journey/extract-touchpoint-sequence.js';

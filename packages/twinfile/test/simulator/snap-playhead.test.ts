@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { snapPlayheadT } from '@local-hosting/twinfile/simulator';
+import { snapPlayheadT } from '@twinfile/twinfile/simulator';
 
 describe('snapPlayheadT', () => {
   const meta = { durationS: 100, stepS: 5 };

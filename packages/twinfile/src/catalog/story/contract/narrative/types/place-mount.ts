@@ -1,5 +1,5 @@
 /** Place layout mount wire for Story/AXM. */
-import type { TwinfileRef } from '@local-hosting/twinfile/ref';
+import type { TwinfileRef } from '@twinfile/twinfile/ref';
 
 export type PlaceMountLayoutLevel = {
   id: string;

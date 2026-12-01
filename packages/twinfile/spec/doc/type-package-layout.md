@@ -33,16 +33,16 @@ catalog/<type>/
 
 ## Twin module
 
-`twin-module.ts` builds its module with **`createHeadTwinTypeModule`** from `@local-hosting/twinfile`. Core owns the shared head check (`kind`, required `id`, `name`, `links`) via **`parseTwinHead`**; the type package passes its `kind`, head file, and an optional `normalize` for legacy fields (story: `story.beats` → `story.scenes`). Place `build` calls `buildTwinfile` in this package; core keeps load, lock, pack, and generic twin kernel.
+`twin-module.ts` builds its module with **`createHeadTwinTypeModule`** from `@twinfile/twinfile`. Core owns the shared head check (`kind`, required `id`, `name`, `links`) via **`parseTwinHead`**; the type package passes its `kind`, head file, and an optional `normalize` for legacy fields (story: `story.beats` → `story.scenes`). Place `build` calls `buildTwinfile` in this package; core keeps load, lock, pack, and generic twin kernel.
 
 `twin build` finds the head with **`findTwinHead`** and dispatches non-place kinds through **`createTwinTypeRegistry`**. Keep `twin-module.ts` free of relative imports — the CLI loads it from source through the **`./module`** subpath.
 
 npm subpaths (stable):
 
 - `@local-hosting/twinfile-<type>/module` → `catalog/<type>/src/twin-module.ts`
-- `@local-hosting/twinfile/character` → `catalog/character/src/contract/character/` (legacy subpath name)
-- `@local-hosting/twinfile/context` → `catalog/context/src/contract/`
-- `@local-hosting/twinfile/story/narrative` → `catalog/story/src/contract/narrative/` (legacy subpath name)
+- `@twinfile/twinfile/character` → `catalog/character/src/contract/character/` (legacy subpath name)
+- `@twinfile/twinfile/context` → `catalog/context/src/contract/`
+- `@twinfile/twinfile/story/narrative` → `catalog/story/src/contract/narrative/` (legacy subpath name)
 
 ## Rules
 

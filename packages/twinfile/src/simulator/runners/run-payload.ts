@@ -6,7 +6,7 @@ import type { ClockSpec } from '../types/twinfile-time.js';
 import {
   eventBindingsFromBuilt,
   type Place,
-} from '@local-hosting/twinfile/place';
+} from '@twinfile/twinfile/place';
 
 export type RunPayloadOptions = {
   built: Place;

@@ -1,4 +1,4 @@
-import { isTwinfileRef } from '@local-hosting/twinfile/ref';
+import { isTwinfileRef } from '@twinfile/twinfile/ref';
 import { z } from 'zod';
 
 export const GeoPointSchema = z.object({

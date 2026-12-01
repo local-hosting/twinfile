@@ -2,12 +2,12 @@ import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 
-import { parseSceneAddress } from '@local-hosting/twinfile';
+import { parseSceneAddress } from '@twinfile/twinfile';
 import {
   buildStoryScene,
   createTwinfilePlayerFromStory,
   resolveStorySceneAddress,
-} from '@local-hosting/twinfile/simulator/host';
+} from '@twinfile/twinfile/simulator/host';
 
 import { goldenSceneRun, testCatalogRoots } from '../helpers/catalog-test-roots.js';
 

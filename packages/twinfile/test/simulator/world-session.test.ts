@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
-import { createWorldClockPlayback } from '@local-hosting/twinfile/simulator';
-import { createWorldSession } from '@local-hosting/twinfile/simulator';
+import { createWorldClockPlayback } from '@twinfile/twinfile/simulator';
+import { createWorldSession } from '@twinfile/twinfile/simulator';
 
 describe('world session', () => {
   const mergedPlace = {

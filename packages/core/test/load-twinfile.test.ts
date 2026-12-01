@@ -11,7 +11,7 @@ import { testExamplesRoot } from './catalog-test-roots.js';
 import { twinHeadPath } from '../src/load/twinfile-locator.js';
 
 const require = createRequire(import.meta.url);
-const specConf = join(dirname(require.resolve('@local-hosting/twinfile/package.json')), 'conf');
+const specConf = join(dirname(require.resolve('@twinfile/twinfile/package.json')), 'conf');
 const examplesRoot = testExamplesRoot(dirname(fileURLToPath(import.meta.url)));
 
 describe('validateTwinfileYamlPath', () => {

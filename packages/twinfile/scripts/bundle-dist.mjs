@@ -87,17 +87,17 @@ if (!existsSync(cliTwin)) {
   }
 }
 
-/** Avoid ESM cycle when `@local-hosting/twinfile/place` is resolved from a nested install. */
+/** Avoid ESM cycle when `@twinfile/twinfile/place` is resolved from a nested install. */
 function patchPlaceBarrelCycles() {
   const placeIndexJs = join(distRoot, 'place/index.js')
   if (!existsSync(placeIndexJs)) return
   const replacements = [
     [
-      "export { copyRefAlternates } from '@local-hosting/twinfile';",
+      "export { copyRefAlternates } from '@twinfile/twinfile';",
       "export { copyRefAlternates } from '../core/load/copy-ref-alternates.js';",
     ],
     [
-      "export { loadTwinfile } from '@local-hosting/twinfile';",
+      "export { loadTwinfile } from '@twinfile/twinfile';",
       "export { loadTwinfile } from '../core/load/load-twinfile.js';",
     ],
   ]
@@ -111,11 +111,11 @@ function patchPlaceBarrelCycles() {
   if (!existsSync(placeIndexDts)) return
   let dts = readFileSync(placeIndexDts, 'utf8')
   dts = dts.replace(
-    "export { loadTwinfile, type LoadedTwinfile } from '@local-hosting/twinfile';",
+    "export { loadTwinfile, type LoadedTwinfile } from '@twinfile/twinfile';",
     "export { loadTwinfile, type LoadedTwinfile } from '../core/load/load-twinfile.js';",
   )
   dts = dts.replace(
-    "export { copyRefAlternates } from '@local-hosting/twinfile';",
+    "export { copyRefAlternates } from '@twinfile/twinfile';",
     "export { copyRefAlternates } from '../core/load/copy-ref-alternates.js';",
   )
   writeFileSync(placeIndexDts, dts)

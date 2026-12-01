@@ -7,7 +7,7 @@ let cached;
 function loadCatalog() {
     if (cached)
         return cached;
-    const specRoot = dirname(require.resolve('@local-hosting/twinfile/package.json'));
+    const specRoot = dirname(require.resolve('@twinfile/twinfile/package.json'));
     const raw = readFileSync(join(specRoot, 'conf', 'bridge-module-ports.yaml'), 'utf8');
     const doc = yaml.parse(raw);
     cached = doc.bridges ?? {};

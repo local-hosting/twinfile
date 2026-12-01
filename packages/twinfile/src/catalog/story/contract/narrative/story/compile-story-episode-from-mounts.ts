@@ -1,4 +1,4 @@
-import type { Journey, Character } from '@local-hosting/twinfile/character';
+import type { Journey, Character } from '@twinfile/twinfile/character';
 import type { PlaceMount } from '../types/place-mount.js';
 
 import { deriveEpisodeTimingFromJobs } from '../episode/derive-episode-timing-from-jobs.js';
