@@ -1006,7 +1006,7 @@ __metadata:
 
 "@local-hosting/geokit@npm:0.4.15":
   version: 0.4.15
-  resolution: "@local-hosting/geokit@npm:0.4.15"
+  resolution: "@local-hosting/geokit@npm:0.4.15::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40local-hosting%2Fgeokit%2F-%2Fgeokit-0.4.15.tgz"
   dependencies:
     "@turf/along": "npm:^7.3.0"
     "@turf/area": "npm:^7.3.0"
@@ -1055,11 +1055,11 @@ __metadata:
 
 "@local-hosting/geotypes@npm:^0.2.0":
   version: 0.2.0
-  resolution: "@local-hosting/geotypes@npm:0.2.0::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40local-hosting%2Fgeotypes%2F0.2.0%2Fbd0e7651e00ba6416bccd697bcebccb4dc11f410"
+  resolution: "@local-hosting/geotypes@npm:0.2.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40local-hosting%2Fgeotypes%2F-%2Fgeotypes-0.2.0.tgz"
   dependencies:
     "@bufbuild/protobuf": "npm:^2.6.0"
     js-yaml: "npm:^4.1.0"
-  checksum: 10c0/90b54a42c8f0d493ea614b0ee4730c28a0c67428db2dad2c6b4f07914d9cf806b8254ef8f82b187e48b8bf220ac73bb6a3169f8da684beaeece6e19ec0b9f5d5
+  checksum: 10c0/1ab44600aaa9ad8052abf50b2e504c9ac553d210282b6d9314b1fc5ce19def558da364c9c762914ee1e2c412894d94f60a5f97d721d6316a62154ad3f0ed7804
   languageName: node
   linkType: hard
 

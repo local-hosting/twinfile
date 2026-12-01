@@ -60,4 +60,4 @@ Open-standard guards: `packages/tooling/scripts/check-vendor-neutral.mjs` (vendo
 
 ## Release
 
-Tag **`v0.1.0`** on `main` to run [publish-local-hosting.yml](../../.github/workflows/publish-local-hosting.yml) (npm `@local-hosting/twinfile-core@0.1.0`). Set repo secret **`TF_PACKAGES_TOKEN`** (PAT with `repo` + `write:packages`) on **`local-hosting/twinfile`**.
+Tag **`v0.1.0`** on `main` to run [publish-local-hosting.yml](../../.github/workflows/publish-local-hosting.yml) (npm `@local-hosting/twinfile-core@0.1.0`).

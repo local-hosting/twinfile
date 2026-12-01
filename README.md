@@ -22,14 +22,13 @@ twinfile/
 
 Layout: [`catalog/README.md`](catalog/README.md). Agent map: [`AGENTS.md`](AGENTS.md).
 
-Copy [`.npmrc.example`](.npmrc.example), export **`NODE_AUTH_TOKEN`** (PAT with `read:packages`) for **`@local-hosting/*`** / **`@twinfile/*`** on GitHub Packages, then `yarn install`. **`@local-hosting/logger`** is **public on [npmjs](https://www.npmjs.com/package/@local-hosting/logger)** (no token). **`@local-hosting/geokit`** is **public on [npmjs](https://www.npmjs.com/package/@local-hosting/geokit)** (no token) ([`local-hosting/logger`](https://github.com/local-hosting/logger), [`local-hosting/geokit`](https://github.com/local-hosting/geokit)). See [github-packages.md](packages/twinfile/spec/doc/gov/github-packages.md).
+Install with `foothold install` (or `yarn install` after `foothold ensure` / `foothold write`). See [github-packages.md](packages/twinfile/spec/doc/gov/github-packages.md).
 
 ## Quick start
 
 ```bash
 cd twinfile   # repository root
-export NODE_AUTH_TOKEN=...   # GitHub Packages read
-yarn install
+foothold install
 yarn run check:twinfile
 yarn workbench    # golden catalog → http://localhost:4173
 ```

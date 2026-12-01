@@ -10,6 +10,9 @@ import { loadTwinfile, resolveAuditExamplesRoot, sceneAddress } from '@twinfile/
 function resolveRiverPackRoot(): string | undefined {
   const fromEnv = process.env.TF_RIVER_TWINFILE_ROOT?.trim();
   if (fromEnv && existsSync(fromEnv)) return resolve(fromEnv);
+  const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '../../../../');
+  const sibling = resolve(repoRoot, '..', 'river-twinfile');
+  if (existsSync(sibling)) return sibling;
   return undefined;
 }
 
