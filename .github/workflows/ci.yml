@@ -18,7 +18,7 @@ jobs:
         with:
           node-version: '24'
       - run: corepack enable && corepack prepare yarn@4.9.2 --activate
-      - uses: westlane/foothold/.github/actions/install@0c72689f0e0fe539945313bb986140253d701297
+      - uses: westlane/foothold/.github/actions/install@f813c394e98a5c0fcc3e8ae68ad9651af33de8f9
         with:
           immutable: 'true'
       - name: Verify tracked src/build trees (gitignore regression guard)

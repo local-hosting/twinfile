@@ -16,7 +16,7 @@ jobs:
         with:
           node-version: '22'
       - run: corepack enable
-      - uses: westlane/foothold/.github/actions/install@0c72689f0e0fe539945313bb986140253d701297
+      - uses: westlane/foothold/.github/actions/install@f813c394e98a5c0fcc3e8ae68ad9651af33de8f9
       - run: yarn workspace @local-hosting/twinfile build
       - name: publish spec (smoke)
         run: yarn workspace @local-hosting/twinfile npm publish --access restricted
