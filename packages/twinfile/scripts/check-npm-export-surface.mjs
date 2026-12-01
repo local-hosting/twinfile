@@ -37,6 +37,19 @@ assertNoRetiredTwinfileScope(dist)
 
 /** Published tarball omits `src/` — do not advertise development/source → src paths. */
 const pkgJson = JSON.parse(readFileSync(join(pkgRoot, 'package.json'), 'utf8'))
+const bridgeBrowser = join(dist, 'bridge/browser.js')
+const bridgeExport = pkgJson.exports?.['./bridge']
+if (bridgeExport?.browser && !existsSync(bridgeBrowser)) {
+  console.error('check-npm-export-surface: exports["./bridge"].browser points at missing file — run build')
+  process.exit(1)
+}
+if (existsSync(bridgeBrowser)) {
+  const bridgeBrowserSrc = readFileSync(bridgeBrowser, 'utf8')
+  if (/node:(?:fs|path|url|module)/.test(bridgeBrowserSrc)) {
+    console.error('check-npm-export-surface: dist/bridge/browser.js must not import node built-ins')
+    process.exit(1)
+  }
+}
 const exportBlob = JSON.stringify(pkgJson.exports ?? {})
 if (/"development"\s*:\s*".*\/src\//.test(exportBlob) || /"source"\s*:\s*".*\/src\//.test(exportBlob)) {
   console.error(
