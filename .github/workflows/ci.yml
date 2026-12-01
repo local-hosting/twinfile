@@ -2,8 +2,9 @@ name: ci
 
 on:
   push:
-    branches: [main]
+    branches: [main, chore/foothold-ci]
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -18,7 +19,7 @@ jobs:
         with:
           node-version: '24'
       - run: corepack enable && corepack prepare yarn@4.9.2 --activate
-      - uses: westlane/foothold/.github/actions/install@42e0c0066905776ec0b7c174f4987ffa0d7be872
+      - uses: westlane/foothold/.github/actions/install@cdfa251e699fac91f11d1454f66bec4ddbd556b8
         with:
           token: ${{ secrets.LOCAL_HOSTING_REPO_TOKEN || github.token }}
           immutable: 'true'
