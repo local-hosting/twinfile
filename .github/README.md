@@ -8,7 +8,7 @@
 | [`guard-main.yml`](workflows/guard-main.yml) | reject direct pushes to `main` (PR merges only) |
 | [`publish-local-hosting.yml`](workflows/publish-local-hosting.yml) | npm publish for `@local-hosting/*` packages |
 
-**Install:** **`@local-hosting/logger`** and **`@local-hosting/geokit`** from **npmjs** (no token). **`@local-hosting/geotypes`** / **`@twinfile/*`** from **GitHub Packages** with **`NODE_AUTH_TOKEN`** = **`TF_PACKAGES_TOKEN`** (`read:packages`). See [`.npmrc.example`](../.npmrc.example).
+**Install:** `foothold install` (or the foothold install action in CI).
 
 **Vitest:** `check-workspace` sets **`TF_TWINFILE_ROOT`** to the repo root. Overlay integration tests run only when **`TF_RIVER_TWINFILE_ROOT`** points at a river overlay checkout (optional locally; not cloned in CI).
 

@@ -22,7 +22,11 @@
     "hygiene": "node packages/tooling/scripts/repo-hygiene.mjs",
     "build:publish": "yarn workspace @local-hosting/twinfile build",
     "test": "yarn workspace @local-hosting/twinfile test",
-    "typecheck": "yarn workspace @local-hosting/twinfile exec tsc -p src/core/tsconfig.json --noEmit"
+    "typecheck": "yarn workspace @local-hosting/twinfile exec tsc -p src/core/tsconfig.json --noEmit",
+    "postinstall": "foothold consumer-install"
   },
-  "license": "MPL-2.0"
+  "license": "MPL-2.0",
+  "devDependencies": {
+    "foothold": ">=0.0.4"
+  }
 }

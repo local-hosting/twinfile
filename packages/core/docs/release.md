@@ -10,11 +10,7 @@
 
 ## One-time CI / publish setup (org)
 
-Set org/repo secret **`TF_PACKAGES_TOKEN`** (PAT with `repo`, `read:packages`, `write:packages`) on **`local-hosting/twinfile`**:
-
-```bash
-gh secret set TF_PACKAGES_TOKEN --repo local-hosting/twinfile
-```
+Publish workflows use **`GITHUB_TOKEN`** with `permissions.packages: write` (no extra packages PAT).
 
 ## Publish `@local-hosting/twinfile-core`
 

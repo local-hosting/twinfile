@@ -23,6 +23,6 @@ Repository: **https://github.com/twinfile/twinfile/tree/main/packages/bridge** (
 
 ### CI secrets
 
-Actions run in the **local-hosting/twinfile** monorepo. Set org/repo secret **`TF_PACKAGES_TOKEN`** with read access to private `@local-hosting/*` packages.
+Actions run in the **local-hosting/twinfile** monorepo with **`GITHUB_TOKEN`** (`packages: read` / `write`).
 
 See [`spec/doc/pack/bridges.md`](../spec/doc/pack/bridges.md).
