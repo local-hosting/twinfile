@@ -6,7 +6,7 @@ Each published twin type is a Yarn workspace under **`catalog/<type>/`** with th
 
 ```text
 catalog/<type>/
-  package.json              @local-hosting/twinfile-<type>
+  package.json              catalog workspace (types via `@twinfile/twinfile/<type>`)
   README.md
   examples/<id>/              golden units
   test/                       package tests — not golden twins
@@ -39,7 +39,7 @@ catalog/<type>/
 
 npm subpaths (stable):
 
-- `@local-hosting/twinfile-<type>/module` → `catalog/<type>/src/twin-module.ts`
+- `@twinfile/twinfile/<type>/module` → `catalog/<type>/src/twin-module.ts`
 - `@twinfile/twinfile/character` → `catalog/character/src/contract/character/` (legacy subpath name)
 - `@twinfile/twinfile/context` → `catalog/context/src/contract/`
 - `@twinfile/twinfile/story/narrative` → `catalog/story/src/contract/narrative/` (legacy subpath name)

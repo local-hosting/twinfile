@@ -7,7 +7,9 @@ Maintainer note. The public docs site no longer publishes this page. Adopters st
 ```text
 @twinfile/twinfile     JSON Schema + conf vectors
        ↓
-@twinfile/twinfile     load · validate · build · lock · OCI · twin CLI
+@twinfile/twinfile     load · validate · build · lock · OCI
+       ↓
+@twinfile/cli          twin CLI (sibling repo)
        ↓
 examples (golden catalog) + @twinfile/twinfile/simulator (events / viewer)
 ```
@@ -27,6 +29,6 @@ CLI static output (disclose HTML, viewer) shares CSS via [`src/styles/twinfile-o
 
 ## What we deliberately omit from core
 
-- Closed-host persistence imports (see `core/scripts/check-open-standard.mjs`)
+- Closed-host persistence imports (see `packages/twinfile/scripts/check-open-standard.mjs`)
 - Six-plane product compose (place mounts, grade strategy planes)
 - Automated venue YAML→place migrator (repo [archived](https://github.com/twinfile/twinfile/tree/main/packages/twinfile/spec/doc/migration); hand port via [archived-venue-to-place](../twinfile/spec/doc/migration/venue-to-place.md))

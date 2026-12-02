@@ -147,4 +147,4 @@ Event `expects` keys and `roles[]` on place rows must be ids from **`spec/conf/r
 
 Published id patterns: [`pack/refs.md`](pack/refs.md). Say **ref** or **ref slug** (`id` on the Twinfile head), not “package name”, for `twinfile/<id>:<tag>`.
 
-Operational env vars: **`TF_`** prefix, not `TWINFILE_` unless format-bound (`TWINFILE_MANIFEST_VERSION`, `@local-hosting/twinfile-*`).
+Operational env vars: **`TF_`** prefix, not `TWINFILE_` unless format-bound (`TWINFILE_MANIFEST_VERSION`, `@twinfile/*`).

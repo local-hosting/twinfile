@@ -29,7 +29,6 @@ const BUILD_MODULES = [
   { rel: 'catalog/resource', tsconfig: 'tsconfig.build.json' },
   { rel: 'catalog/story', tsconfig: 'tsconfig.build.json' },
   { rel: 'simulator', tsconfig: 'tsconfig.build.json' },
-  { rel: 'cli', tsconfig: 'tsconfig.build.json' },
 ]
 
 for (const mod of BUILD_MODULES) {

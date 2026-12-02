@@ -1,4 +1,4 @@
-# @local-hosting/twinfile-place
+# Place twins
 
 Twin type package — layout: [`packages/spec/doc/type-package-layout.md`](../../packages/spec/doc/type-package-layout.md).
 
@@ -9,4 +9,4 @@ Twin type package — layout: [`packages/spec/doc/type-package-layout.md`](../..
 - `src/mounts/` — place layout wire (`placeRef`-keyed) for host lockers
 - `src/types/` — mount wire types
 
-Generic twin load, lock, pack, and refs stay in `@local-hosting/twinfile-core` (with deprecated re-exports for one release).
+Generic twin load, lock, pack, and refs live in `@twinfile/twinfile`.

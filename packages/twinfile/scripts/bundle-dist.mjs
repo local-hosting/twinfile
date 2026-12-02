@@ -17,7 +17,6 @@ const PARTS = [
   { from: 'catalog/resource/dist', as: 'resource' },
   { from: 'catalog/story/dist', as: 'story' },
   { from: 'simulator/dist', as: 'simulator' },
-  { from: 'cli/dist', as: 'cli' },
 ]
 
 function copyPart(relFrom, asName) {
@@ -51,6 +50,7 @@ if (existsSync(fixtureSrc)) {
 }
 
 const indexJs = `export * from './core/index.js';
+export * from './core/node-surface.js';
 export * from './bridge/index.js';
 export * from './character/index.js';
 export * from './context/index.js';
@@ -61,7 +61,8 @@ export * from './story/index.js';
 export * from './simulator/index.js';
 `
 
-const browserJs = `export * from './character/contract/character/browser.js';
+const browserJs = `export * from './core/browser.js';
+export * from './character/contract/character/browser.js';
 export * from './story/contract/narrative/browser.js';
 export * from './context/contract/browser.js';
 `
@@ -78,14 +79,6 @@ writeFileSync(join(distRoot, 'browser.js'), browserJs)
 writeFileSync(join(distRoot, 'bridge.js'), `export * from './bridge/index.js';\n`)
 writeFileSync(join(distRoot, 'loro.js'), `export * from './core/views/loro.js';\n`)
 writeFileSync(join(distRoot, 'simulator.js'), `export * from './simulator/index.js';\n`)
-
-const cliTwin = join(distRoot, 'cli/twin.js')
-if (!existsSync(cliTwin)) {
-  const alt = join(distRoot, 'cli/twinfile-cli.js')
-  if (existsSync(alt)) {
-    cpSync(alt, cliTwin)
-  }
-}
 
 /** Avoid ESM cycle when `@twinfile/twinfile/place` is resolved from a nested install. */
 function patchPlaceBarrelCycles() {

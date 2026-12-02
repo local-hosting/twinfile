@@ -6,7 +6,7 @@ The Accord Labs site lives in `accord-labs/accord.fm`. Brand code (fonts, tokens
 
 ## Local development
 
-In the **local-hosting/twinfile** monorepo, run `yarn dev` from **`packages/site`**. No environment setup is needed inside the monorepo; set **`TF_TWINFILE_ROOT`** only when running elsewhere. The YAML studio is under `src/twinfile-studio/`.
+In the **twinfile/twinfile** monorepo, run `yarn dev` from **`packages/site`**. No environment setup is needed inside the monorepo; set **`TF_TWINFILE_ROOT`** only when running elsewhere. The YAML studio is under `src/twinfile-studio/`.
 
 ```bash
 cp .env.example .env.local

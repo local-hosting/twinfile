@@ -5,11 +5,10 @@ export const metadata = {
 
 # Quickstart
 
-Install `@local-hosting/twinfile-core`, point it at the examples checkout, and scaffold a place that already checks. {{ className: 'lead' }}
+Install `@twinfile/twinfile` and `@twinfile/cli`, point the CLI at the examples checkout, and scaffold a place that already checks. {{ className: 'lead' }}
 
 <Note>
-  Packages publish to GitHub Packages. Core depends on `@local-hosting/twinfile`, so a normal install
-  brings the schemas with it. You still need a local `examples` checkout: `twin init`
+  Packages publish to GitHub Packages. `@twinfile/twinfile` ships the schemas. You still need a local `examples` checkout: `twin init`
   resolves golden bases from disk.
 </Note>
 
@@ -22,7 +21,7 @@ Install `@local-hosting/twinfile-core`, point it at the examples checkout, and s
 ```
 
 ```bash
-yarn add @local-hosting/twinfile-core
+yarn add @twinfile/twinfile @twinfile/cli
 git clone https://github.com/twinfile/twinfile.git
 export TF_TWINFILE_ROOT="$PWD/twinfile"
 ```

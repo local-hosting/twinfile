@@ -1,4 +1,4 @@
-# @local-hosting/twinfile-tooling
+# @twinfile/twinfile-tooling
 
 Monorepo scripts — invoked from root `package.json`:
 

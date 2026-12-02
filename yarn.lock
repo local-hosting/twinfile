@@ -1063,67 +1063,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@local-hosting/twinfile-docs@workspace:packages/site":
-  version: 0.0.0-use.local
-  resolution: "@local-hosting/twinfile-docs@workspace:packages/site"
-  dependencies:
-    "@algolia/autocomplete-core": "npm:^1.19.2"
-    "@headlessui/react": "npm:^2.2.6"
-    "@local-hosting/geokit": "npm:0.4.15"
-    "@mdx-js/loader": "npm:^3.1.0"
-    "@mdx-js/react": "npm:^3.1.0"
-    "@next/mdx": "npm:16.1.6"
-    "@sindresorhus/slugify": "npm:^2.2.1"
-    "@tailwindcss/postcss": "npm:^4.3.3"
-    "@tailwindcss/typography": "npm:^0.5.16"
-    "@twinfile/twinfile": "workspace:packages/twinfile"
-    "@types/mdx": "npm:^2.0.13"
-    "@types/node": "npm:^24.1.0"
-    "@types/react": "npm:19.2.14"
-    "@types/react-dom": "npm:19.2.3"
-    "@types/react-highlight-words": "npm:^0.20.0"
-    clsx: "npm:^2.1.1"
-    eslint: "npm:^9.39.4"
-    eslint-config-next: "npm:^16.1.6"
-    fast-glob: "npm:^3.3.3"
-    flexsearch: "npm:^0.8.205"
-    framer-motion: "npm:^12.23.11"
-    mdast-util-to-string: "npm:^4.0.0"
-    mdx-annotations: "npm:^0.1.4"
-    next: "npm:16.1.6"
-    next-themes: "npm:^0.4.6"
-    prettier: "npm:^3.8.3"
-    prettier-plugin-organize-imports: "npm:^4.2.0"
-    prettier-plugin-tailwindcss: "npm:^0.8.1"
-    react: "npm:19.2.6"
-    react-dom: "npm:19.2.6"
-    react-highlight-words: "npm:^0.21.0"
-    remark: "npm:^15.0.1"
-    remark-gfm: "npm:^4.0.1"
-    remark-mdx: "npm:^3.1.0"
-    sharp: "npm:0.34.3"
-    shiki: "npm:^0.14.7"
-    simple-functional-loader: "npm:^1.2.1"
-    tailwindcss: "npm:^4.3.3"
-    typescript: "npm:^5.8.3"
-    unist-util-filter: "npm:^5.0.1"
-    unist-util-visit: "npm:^5.0.0"
-    zustand: "npm:^5.0.6"
-  languageName: unknown
-  linkType: soft
-
-"@local-hosting/twinfile-tooling@workspace:packages/tooling":
-  version: 0.0.0-use.local
-  resolution: "@local-hosting/twinfile-tooling@workspace:packages/tooling"
-  languageName: unknown
-  linkType: soft
-
-"@local-hosting/twinfile-workspace@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "@local-hosting/twinfile-workspace@workspace:."
-  languageName: unknown
-  linkType: soft
-
 "@mapbox/jsonlint-lines-primitives@npm:^2.0.3":
   version: 2.0.3
   resolution: "@mapbox/jsonlint-lines-primitives@npm:2.0.3"
@@ -2175,6 +2114,67 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@twinfile/twinfile-docs@workspace:packages/site":
+  version: 0.0.0-use.local
+  resolution: "@twinfile/twinfile-docs@workspace:packages/site"
+  dependencies:
+    "@algolia/autocomplete-core": "npm:^1.19.2"
+    "@headlessui/react": "npm:^2.2.6"
+    "@local-hosting/geokit": "npm:0.4.15"
+    "@mdx-js/loader": "npm:^3.1.0"
+    "@mdx-js/react": "npm:^3.1.0"
+    "@next/mdx": "npm:16.1.6"
+    "@sindresorhus/slugify": "npm:^2.2.1"
+    "@tailwindcss/postcss": "npm:^4.3.3"
+    "@tailwindcss/typography": "npm:^0.5.16"
+    "@twinfile/twinfile": "workspace:packages/twinfile"
+    "@types/mdx": "npm:^2.0.13"
+    "@types/node": "npm:^24.1.0"
+    "@types/react": "npm:19.2.14"
+    "@types/react-dom": "npm:19.2.3"
+    "@types/react-highlight-words": "npm:^0.20.0"
+    clsx: "npm:^2.1.1"
+    eslint: "npm:^9.39.4"
+    eslint-config-next: "npm:^16.1.6"
+    fast-glob: "npm:^3.3.3"
+    flexsearch: "npm:^0.8.205"
+    framer-motion: "npm:^12.23.11"
+    mdast-util-to-string: "npm:^4.0.0"
+    mdx-annotations: "npm:^0.1.4"
+    next: "npm:16.1.6"
+    next-themes: "npm:^0.4.6"
+    prettier: "npm:^3.8.3"
+    prettier-plugin-organize-imports: "npm:^4.2.0"
+    prettier-plugin-tailwindcss: "npm:^0.8.1"
+    react: "npm:19.2.6"
+    react-dom: "npm:19.2.6"
+    react-highlight-words: "npm:^0.21.0"
+    remark: "npm:^15.0.1"
+    remark-gfm: "npm:^4.0.1"
+    remark-mdx: "npm:^3.1.0"
+    sharp: "npm:0.34.3"
+    shiki: "npm:^0.14.7"
+    simple-functional-loader: "npm:^1.2.1"
+    tailwindcss: "npm:^4.3.3"
+    typescript: "npm:^5.8.3"
+    unist-util-filter: "npm:^5.0.1"
+    unist-util-visit: "npm:^5.0.0"
+    zustand: "npm:^5.0.6"
+  languageName: unknown
+  linkType: soft
+
+"@twinfile/twinfile-tooling@workspace:packages/tooling":
+  version: 0.0.0-use.local
+  resolution: "@twinfile/twinfile-tooling@workspace:packages/tooling"
+  languageName: unknown
+  linkType: soft
+
+"@twinfile/twinfile-workspace@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "@twinfile/twinfile-workspace@workspace:."
+  languageName: unknown
+  linkType: soft
+
 "@twinfile/twinfile@workspace:packages/twinfile":
   version: 0.0.0-use.local
   resolution: "@twinfile/twinfile@workspace:packages/twinfile"
@@ -2200,8 +2200,6 @@ __metadata:
   peerDependenciesMeta:
     web-ifc:
       optional: true
-  bin:
-    twin: ./dist/cli/twin.js
   languageName: unknown
   linkType: soft
 

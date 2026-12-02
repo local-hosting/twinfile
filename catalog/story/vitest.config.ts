@@ -8,10 +8,7 @@ export default defineConfig({
     include: ['test/**/*.test.ts'],
     server: {
       deps: {
-        inline: [
-          '@local-hosting/twinfile-story',
-          '@local-hosting/twinfile-character',
-        ],
+        inline: ['@twinfile/twinfile/story', '@twinfile/twinfile/character'],
       },
     },
   },

@@ -1,6 +1,6 @@
 # Twinfile
 
-**github.com/twinfile/twinfile** — one monorepo for the Twinfile open stack: **four twin types** (**place, resource, character, story**). Scene **runs** are inline `run:` blocks on `story.scenes[]` in `catalog/story/examples/`; the **player** (`packages/simulator`) executes stories.
+**github.com/twinfile/twinfile** — one monorepo for the Twinfile open stack: **four twin types** (**place, resource, character, story**). Scene **runs** are inline `run:` blocks on `story.scenes[]` in `catalog/story/examples/`; the **player** (`packages/twinfile/src/simulator`) executes stories.
 
 **Twinfile** is a Dockerfile-style recipe for a place you can build, pin, publish, and talk to — without a closed host to author or validate units.
 
@@ -14,15 +14,13 @@ twinfile/
 
 | Area | Path | Role |
 | --- | --- | --- |
-| **Catalog** | [`catalog/<type>/`](catalog/) | `@local-hosting/twinfile-<type>` + `examples/` |
-| **Kernel** | [`packages/spec|core|cli|bridge/`](packages/) | Format, load/merge, CLI, bridges |
-| **Simulator** | [`packages/simulator/`](packages/simulator/) | Playback, events (not a catalog type) |
+| **Catalog** | [`catalog/<type>/`](catalog/) | Golden `examples/` per twin type |
+| **Kernel** | [`packages/twinfile/`](packages/twinfile/) | `@twinfile/twinfile`; CLI **`@twinfile/cli`** (sibling repo) |
+| **Simulator** | [`packages/twinfile/src/simulator/`](packages/twinfile/src/simulator/) | Playback, events (not a catalog type) |
 | **Site** | [`packages/site/`](packages/site/) | [twinfile.org](https://twinfile.org) |
 | **Tooling** | [`packages/tooling/`](packages/tooling/) | `check:twinfile`, hygiene, sync scripts |
 
-Layout: [`catalog/README.md`](catalog/README.md). Agent map: [`AGENTS.md`](AGENTS.md).
-
-Install with `foothold install` (or `yarn install` after `foothold ensure` / `foothold write`). See [github-packages.md](packages/twinfile/spec/doc/gov/github-packages.md).
+Layout: [`catalog/README.md`](catalog/README.md). Desk: `foothold doctor`.
 
 ## Quick start
 
@@ -34,7 +32,7 @@ yarn workbench    # golden catalog → http://localhost:4173
 ```
 
 ```bash
-yarn workspace @local-hosting/twinfile-cli build
+# @twinfile/cli on PATH after foothold install
 yarn twin check catalog/place/examples/shop
 yarn twin build catalog/place/examples/shop
 yarn twin summary catalog/place/examples/shop
@@ -47,7 +45,7 @@ Explore **`catalog/place/examples/`** in the browser with **`yarn workbench`**, 
 Resolve example places in code:
 
 ```ts
-import { resolveExamplePlace, listExamplePlaceRefs, buildTwinfile } from '@local-hosting/twinfile-core';
+import { resolveExamplePlace, listExamplePlaceRefs, buildTwinfile } from '@twinfile/twinfile';
 
 const root = process.env.TF_TWINFILE_ROOT;
 if (!root) throw new Error('Set TF_TWINFILE_ROOT to the twinfile monorepo root');
@@ -68,7 +66,7 @@ Hygiene: `yarn hygiene` (`packages/tooling/scripts/repo-hygiene.mjs`).
 
 See [`packages/site/STACK.md`](packages/site/STACK.md) and [`packages/site/ROADMAP.md`](packages/site/ROADMAP.md). CI: [`.github/README.md`](.github/README.md).
 
-**Published docs:** [twinfile.org](https://twinfile.org) — app at [`packages/site/`](packages/site/) (`yarn workspace @local-hosting/twinfile-docs dev`). Accord Labs marketing site: [accord.fm](https://accord.fm) ([`accord-labs/accord.fm`](https://github.com/accord-labs/accord.fm)).
+**Published docs:** [twinfile.org](https://twinfile.org) — [`packages/site/`](packages/site/) (`cd packages/site && yarn dev`). Accord Labs marketing site: [accord.fm](https://accord.fm) ([`accord-labs/accord.fm`](https://github.com/accord-labs/accord.fm)).
 
 ## Where this stack sits
 
@@ -76,7 +74,7 @@ Classification and simulation are different packages.
 
 **`../geotypes` classifies.** A registry slug (`hotel`, `public_park`, `fire_hydrant`) resolves to three axes — extent, vertical, movement — and those axes look up one archetype (`single_level`, `indoor_stack`, `campus`, `open_area`, `linear`). `placeScaffoldForSlug` returns the archetype and a suggested `authoring_scale`. `placeDecorationsForSlug` suggests events and layer files. `isAssetGeotype` marks a point with no interior (hydrant, meter, pole) as an asset row, not a place. Provider crosswalks cover Foursquare, Google, OSM, and HERE. The map picture is the oracle: a pin, a site boundary, open land, or a line.
 
-**Twinfile builds the simulation for that class.** A place unit records the archetype geotypes already resolved and inherits a golden base (`from: twinfile/base-campus:0.1.0` and the other `base-*` units). `@local-hosting/twinfile-core` checks the archetype's axes at load (stacked places set `level` on every space, sequenced places set `visit_order`). A scenario then stacks portable units in a fixed order: place, events, plan role bindings, scenario patches, args ([RFC 0001](packages/spec/rfcs/0001-five-layers.md)). An event names phases and the roles it expects. A plan binds those roles to this place. A runner reads the built bundle and writes a timeline ([Runners](packages/spec/doc/pack/runners.md)). Indoor, covered, and outdoor stay on each space as `exposure`. Geometry is a reference.
+**Twinfile builds the simulation for that class.** A place unit records the archetype geotypes already resolved and inherits a golden base (`from: twinfile/base-campus:0.1.0` and the other `base-*` units). `@twinfile/twinfile` checks the archetype's axes at load (stacked places set `level` on every space, sequenced places set `visit_order`). A scenario then stacks portable units in a fixed order: place, events, plan role bindings, scenario patches, args ([RFC 0001](packages/spec/rfcs/0001-five-layers.md)). An event names phases and the roles it expects. A plan binds those roles to this place. A runner reads the built bundle and writes a timeline ([Runners](packages/spec/doc/pack/runners.md)). Indoor, covered, and outdoor stay on each space as `exposure`. Geometry is a reference.
 
 Axis rules are written in the spec ([Place archetypes](packages/spec/doc/place/place-archetypes.md)) and executed in `@local-hosting/geotypes`. Field-level crosswalks to IMDF, BOT, Brick, SOSA, GTFS, and DTPR stay in the [appendix](packages/spec/doc/map/appendix.md).
 
