@@ -10,6 +10,4 @@
 | [twinfile/jsm](https://github.com/twinfile/jsm) | `@twinfile/jsm` |
 | [twinfile/ipm](https://github.com/twinfile/ipm) | `@twinfile/ipm` |
 
-Clone under your local org folder, e.g. `~/Documents/GitHub/twinfile/{axm,pcm,…}` beside `twinfile/twinfile` (stack).
-
-Fieldwise portals: `portal:../../twinfile/<repo>` from `fieldwisehq/*`.
+Clone under your twinfile desk beside the stack monorepo when you want local checkouts; otherwise install the published packages.

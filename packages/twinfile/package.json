@@ -25,6 +25,7 @@
       "default": "./dist/index.js"
     },
     "./bridge": {
+      "browser": "./dist/bridge/browser.js",
       "types": "./dist/bridge.d.ts",
       "import": "./dist/bridge.js",
       "default": "./dist/bridge.js"

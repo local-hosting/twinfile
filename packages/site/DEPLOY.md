@@ -15,8 +15,6 @@ The build runs `scripts/sync-schemas.mjs`. Inside the monorepo root no env is ne
 
 The docs site embeds a local YAML studio under `src/twinfile-studio/`. Example Twinfiles resolve from `catalog/place/examples` under the repo root (or `TF_TWINFILE_ROOT`).
 
-Repo secret **`TF_PACKAGES_TOKEN`**: a token with `read:packages` for private sibling checkouts in CI.
-
 JSON Schema responses under `/schemas/:path*` send a public cache header and `Access-Control-Allow-Origin: *`.
 
 ## Local

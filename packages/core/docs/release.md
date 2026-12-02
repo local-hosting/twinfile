@@ -8,14 +8,6 @@
 - Tag **`v1.0.0-draft.1`** on [`packages/twinfile`](https://github.com/twinfile/twinfile/tree/main/packages/twinfile) (npm package already on GitHub Packages if publish returned 409)
 - [CHANGELOG.md](../CHANGELOG.md) for `@local-hosting/twinfile-core@0.1.0`
 
-## One-time CI / publish setup (org)
-
-Set org/repo secret **`TF_PACKAGES_TOKEN`** (PAT with `repo`, `read:packages`, `write:packages`) on **`local-hosting/twinfile`**:
-
-```bash
-gh secret set TF_PACKAGES_TOKEN --repo local-hosting/twinfile
-```
-
 ## Publish `@local-hosting/twinfile-core`
 
 ```bash
