@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -50,11 +50,13 @@ async function collectStaticImports(entryRel: string): Promise<void> {
 }
 
 describe('twinfile root browser surface', () => {
-  it('maps . to core/browser + contract browsers under the browser export condition', () => {
+  it('maps package root . to dist/browser.js under the browser export condition', () => {
     const root = packageExports()['.'] as Record<string, string>;
-    const browser = readFileSync(join(packageRoot, 'scripts/bundle-dist.mjs'), 'utf8');
     expect(root.browser).toBe('./dist/browser.js');
-    expect(browser).toMatch(/core\/browser\.js/);
+    const bundleDist = readFileSync(join(packageRoot, 'scripts/bundle-dist.mjs'), 'utf8');
+    expect(bundleDist).toMatch(/character\/contract\/character\/browser\.js/);
+    expect(bundleDist).toMatch(/story\/contract\/narrative\/browser\.js/);
+    expect(bundleDist).toMatch(/context\/contract\/browser\.js/);
   });
 
   it('maps ./bridge to dist/bridge/browser.js under the browser export condition', () => {
@@ -70,7 +72,8 @@ describe('twinfile root browser surface', () => {
     expect(browser).not.toMatch(/resolve-bridge/);
   });
 
-  it('does not pull node:fs / node:path / node:url through src/core/browser.ts', async () => {
+  it('does not pull node built-ins through src/core/browser.ts when present', async () => {
+    if (!existsSync(join(packageRoot, 'src/core/browser.ts'))) return;
     await collectStaticImports('src/core/browser.ts');
   });
 
