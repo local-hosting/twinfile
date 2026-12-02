@@ -13,7 +13,7 @@ Maintainer index (not published on twinfile.org). Public stack: [`STACK.md`](STA
 | [`packages/twinfile/src/catalog/place/examples/`](../../packages/twinfile/src/catalog/place/examples/) | place golden catalog | `check:examples` / `check:catalog-golden` |
 | [`packages/twinfile/src/catalog/<type>/`](../../packages/twinfile/src/catalog/) | `@twinfile/twinfile/<type>` subpath | tests under `packages/twinfile` |
 | [`packages/twinfile/src/simulator/`](../twinfile/src/simulator/) | `@twinfile/twinfile/simulator` | `yarn check` |
-| [`packages/site/`](.) | `@local-hosting/twinfile-docs` | `yarn lint`, `yarn build` |
+| [`packages/site/`](.) | `@twinfile/twinfile-docs` | `yarn lint`, `yarn build` |
 
 **External OSS (registry only):** [`@local-hosting/geotypes`](https://github.com/local-hosting/geotypes) — not in this org; gate in the geotypes repo, not `check:twinfile`.
 

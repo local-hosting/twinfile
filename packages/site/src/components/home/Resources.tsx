@@ -41,8 +41,8 @@ const resources: Array<Resource> = [
   },
   {
     href: '/core',
-    name: '@local-hosting/twinfile-core',
-    description: 'The reference implementation and the twin CLI.',
+    name: '@twinfile/twinfile',
+    description: 'Reference library — validate, build, and package units.',
     icon: PackageIcon,
     pattern: {
       y: -6,

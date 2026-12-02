@@ -33,6 +33,14 @@ for (const legacy of ['place', 'resource', 'character', 'story']) {
   }
 }
 
+for (const pkg of ['core', 'cli', 'bridge', 'simulator']) {
+  const dir = join(root, 'packages', pkg);
+  if (existsSync(dir)) {
+    rmSync(dir, { recursive: true, force: true });
+    console.log(`removed packages/${pkg}/`);
+  }
+}
+
 try {
   execSync(
     `find . -name .DS_Store -not -path './node_modules/*' -not -path './.yarn/*' -delete`,

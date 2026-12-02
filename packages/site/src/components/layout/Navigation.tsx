@@ -161,8 +161,8 @@ export const navigation: Array<NavGroup> = [
   {
     title: 'Reference',
     links: [
-      { title: '@twinfile/twinfile', href: '/spec' },
-      { title: '@local-hosting/twinfile-core', href: '/core' },
+      { title: 'Spec', href: '/spec' },
+      { title: 'Library', href: '/core' },
     ],
   },
 ]

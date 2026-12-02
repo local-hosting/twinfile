@@ -1,5 +1,5 @@
 {
-  "name": "@local-hosting/twinfile-examples-catalog",
+  "name": "@twinfile/twinfile-examples-catalog",
   "version": "0.2.0",
   "private": true,
   "packageManager": "yarn@4.9.2",

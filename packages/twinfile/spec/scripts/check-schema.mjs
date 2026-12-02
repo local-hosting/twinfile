@@ -65,17 +65,12 @@ for (const entry of index.vectors) {
   validateVector(entry, entry.expect === 'pass');
 }
 
-const coreRoot = join(root, '..', 'core');
-const simulatorRoot = join(root, '..', 'simulator');
-if (existsSync(join(coreRoot, 'package.json'))) {
-  execSync('npx tsc -p tsconfig.build.json', { cwd: coreRoot, stdio: 'inherit' });
-}
-if (existsSync(join(simulatorRoot, 'package.json'))) {
-  execSync('npx tsc -p tsconfig.build.json', { cwd: simulatorRoot, stdio: 'inherit' });
-}
-const cliRoot = join(root, '..', 'cli');
-if (existsSync(join(cliRoot, 'package.json'))) {
-  execSync('yarn workspace @local-hosting/twinfile-cli build', { cwd: join(root, '../..'), stdio: 'inherit' });
+const twinfileRoot = join(root, '..');
+const mergeOut = join(twinfileRoot, 'dist/core/build/merge.js');
+if (existsSync(join(twinfileRoot, 'package.json')) && !existsSync(mergeOut)) {
+  execSync('npx tsc -p src/core/tsconfig.build.json', { cwd: twinfileRoot, stdio: 'inherit' });
+  execSync('npx tsc -p src/simulator/tsconfig.build.json', { cwd: twinfileRoot, stdio: 'inherit' });
+  execSync('node scripts/bundle-dist.mjs', { cwd: twinfileRoot, stdio: 'inherit' });
 }
 
 let mergeObjects;
@@ -83,15 +78,15 @@ let sha256Digest;
 let createTimeline;
 let resolveTrackFeeds;
 let resolvePhaseStarts;
-const coreBuild = existsSync(join(coreRoot, 'dist/build/merge.js'));
-const simulatorBuild = existsSync(join(simulatorRoot, 'dist/index.js'));
+const coreBuild = existsSync(mergeOut);
+const simulatorBuild = existsSync(join(twinfileRoot, 'dist/simulator/index.js'));
 if (coreBuild) {
-  ({ mergeObjects } = await import(join(coreRoot, 'dist/build/merge.js')));
-  ({ sha256Digest } = await import(join(coreRoot, 'dist/build/digest.js')));
+  ({ mergeObjects } = await import(join(twinfileRoot, 'dist/core/build/merge.js')));
+  ({ sha256Digest } = await import(join(twinfileRoot, 'dist/core/build/digest.js')));
 }
 if (simulatorBuild) {
   ({ createTimeline, resolveTrackFeeds, resolvePhaseStarts } = await import(
-    join(simulatorRoot, 'dist/index.js')
+    join(twinfileRoot, 'dist/simulator/index.js'),
   ));
 }
 
@@ -184,7 +179,7 @@ function checkTimeCase(id, c) {
 for (const entry of index.vectors) {
   if (entry.category === 'merge' || entry.category === 'digest' || entry.category === 'time') {
     if (!coreBuild) {
-      console.warn(`check-schema: skip ${entry.id} (no @local-hosting/twinfile-core build)`);
+      console.warn(`check-schema: skip ${entry.id} (no @twinfile/twinfile build)`);
       continue;
     }
   }

@@ -8,7 +8,7 @@ import { resolveTwinfileRoot } from '../paths/catalog-layout.js';
 import { isRecord } from '../doc/is-record.js';
 
 export const MCP_RUN_TEST_PROMPTS_REL = 'mcp/run-test-prompts.yaml';
-const CLI_MCP_REL = 'packages/cli/mcp/run-test-prompts.yaml';
+const TWINFILE_MCP_REL = 'packages/twinfile/mcp/run-test-prompts.yaml';
 
 export type McpRunTestPromptsDoc = {
   schema?: string;
@@ -17,8 +17,8 @@ export type McpRunTestPromptsDoc = {
 
 export function resolveMcpRunTestPromptsPath(examplesRoot?: string): string | undefined {
   const twinRoot = resolveTwinfileRoot();
-  const cliPath = join(twinRoot, CLI_MCP_REL);
-  if (statSync(cliPath, { throwIfNoEntry: false })?.isFile()) return cliPath;
+  const mcpPath = join(twinRoot, TWINFILE_MCP_REL);
+  if (statSync(mcpPath, { throwIfNoEntry: false })?.isFile()) return mcpPath;
   if (examplesRoot) {
     const legacy = join(examplesRoot, MCP_RUN_TEST_PROMPTS_REL);
     if (statSync(legacy, { throwIfNoEntry: false })?.isFile()) return legacy;
@@ -26,7 +26,6 @@ export function resolveMcpRunTestPromptsPath(examplesRoot?: string): string | un
   return undefined;
 }
 
-/** Load golden-run test prompts from `packages/cli/mcp/run-test-prompts.yaml`. */
 export function loadMcpRunTestPrompts(examplesRoot?: string): McpRunTestPromptsDoc | undefined {
   const root = examplesRoot ?? resolveExamplesRoot();
   const path = resolveMcpRunTestPromptsPath(root);

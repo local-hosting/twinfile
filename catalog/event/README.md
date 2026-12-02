@@ -1,6 +1,6 @@
 # Event catalog
 
-`@local-hosting/twinfile-event` — what happens at a place: phases, `expects` roles, args.
+`@twinfile/twinfile/event` — what happens at a place: phases, `expects` roles, args.
 
 `examples/<id>/<id>.twin.yaml` — catalog events (hazards, operations, programmes).
 

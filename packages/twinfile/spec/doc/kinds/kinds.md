@@ -21,7 +21,7 @@ Logical refs: `twinfile/<type>/<id>:<ver>` for the six types ([RFC 0008](../../r
 
 ## No `question`
 
-Runner analyst prompts are **MCP-only** (`packages/cli/mcp/run-test-prompts.yaml`, `test_prompt` tool). Run heads do not carry `question:`.
+Runner analyst prompts are **MCP-only** (`packages/twinfile/mcp/run-test-prompts.yaml`, `test_prompt` tool). Run heads do not carry `question:`.
 
 ## Pointers
 

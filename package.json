@@ -1,5 +1,5 @@
 {
-  "name": "@local-hosting/twinfile-workspace",
+  "name": "@twinfile/twinfile-workspace",
   "private": true,
   "repository": {
     "type": "git",

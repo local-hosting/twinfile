@@ -1,4 +1,4 @@
-# @local-hosting/twinfile-resource
+# Resource twins
 
 Twin type package — layout: [`packages/spec/doc/type-package-layout.md`](../../packages/spec/doc/type-package-layout.md).
 

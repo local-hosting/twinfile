@@ -1,5 +1,5 @@
 {
-  "name": "@local-hosting/twinfile-tooling",
+  "name": "@twinfile/twinfile-tooling",
   "version": "0.0.0",
   "private": true,
   "type": "module",

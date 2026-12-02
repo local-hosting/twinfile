@@ -1,13 +1,13 @@
 export const metadata = {
-  title: '@local-hosting/twinfile-core',
+  title: '@twinfile/twinfile',
   description: 'Reference implementation: validate, build, and package Twinfile units.',
 }
 
-# @local-hosting/twinfile-core
+# @twinfile/twinfile
 
 Core loads units, validates them against the pinned spec, merges layers, and packages OCI artifacts. The `twin` CLI calls those functions. {{ className: 'lead' }}
 
-Source: [github.com/twinfile/twinfile/tree/main/packages/core](https://github.com/twinfile/twinfile/tree/main/packages/core). Commands: [twin CLI](/cli).
+Source: [github.com/twinfile/twinfile/tree/main/packages/twinfile](https://github.com/twinfile/twinfile/tree/main/packages/twinfile). Commands: [twin CLI](/cli).
 
 ## Install {{ anchor: false }}
 
@@ -18,11 +18,11 @@ Source: [github.com/twinfile/twinfile/tree/main/packages/core](https://github.co
 ```
 
 ```bash
-yarn add @local-hosting/twinfile-core
+yarn add @twinfile/twinfile
 yarn twin check ./my-place
 ```
 
-Developing core itself: clone `spec` beside it, then `yarn install`, `yarn check`, `yarn conformance`, `yarn build`.
+Developing the library: clone the monorepo, then `yarn install`, `yarn check`, `yarn conformance`, `yarn build`.
 
 ## API {{ anchor: false }}
 
@@ -33,4 +33,4 @@ Developing core itself: clone `spec` beside it, then `yarn install`, `yarn check
 | Build | `buildTwinfile`, `composeScenarioLayers`, `mergeObjects`, `ContractChecker` |
 | Registry | `packUnitOci`, `pushUnitToRegistry`, `pullUnitFromRegistry` |
 
-Core stays free of closed-host imports. `core/scripts/check-open-standard.mjs` fails CI when one appears.
+Core stays free of closed-host imports. `packages/twinfile/scripts/check-open-standard.mjs` fails CI when one appears.
