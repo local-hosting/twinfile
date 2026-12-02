@@ -1,6 +1,6 @@
 {
   "name": "@twinfile/twinfile",
-  "version": "0.2.9",
+  "version": "0.2.10",
   "packageManager": "yarn@4.9.2",
   "type": "module",
   "description": "Twinfile library — core, catalog, bridge, simulator (CLI: @twinfile/cli)",
@@ -51,6 +51,11 @@
       "import": "./dist/place/index.js",
       "default": "./dist/place/index.js"
     },
+    "./place/module": {
+      "types": "./dist/place/twin-module.d.ts",
+      "import": "./dist/place/twin-module.js",
+      "default": "./dist/place/twin-module.js"
+    },
     "./place/*": {
       "import": "./dist/place/*"
     },
@@ -59,6 +64,11 @@
       "types": "./dist/character/contract/character/index.d.ts",
       "import": "./dist/character/contract/character/index.js",
       "default": "./dist/character/contract/character/index.js"
+    },
+    "./character/module": {
+      "types": "./dist/character/twin-module.d.ts",
+      "import": "./dist/character/twin-module.js",
+      "default": "./dist/character/twin-module.js"
     },
     "./character/*": {
       "import": "./dist/character/*"
@@ -69,6 +79,11 @@
       "import": "./dist/context/index.js",
       "default": "./dist/context/index.js"
     },
+    "./context/module": {
+      "types": "./dist/context/twin-module.d.ts",
+      "import": "./dist/context/twin-module.js",
+      "default": "./dist/context/twin-module.js"
+    },
     "./context/*": {
       "import": "./dist/context/contract/*"
     },
@@ -78,6 +93,11 @@
       "import": "./dist/story/index.js",
       "default": "./dist/story/index.js"
     },
+    "./story/module": {
+      "types": "./dist/story/twin-module.d.ts",
+      "import": "./dist/story/twin-module.js",
+      "default": "./dist/story/twin-module.js"
+    },
     "./story/*": {
       "import": "./dist/story/*"
     },
@@ -86,10 +106,20 @@
       "import": "./dist/event/index.js",
       "default": "./dist/event/index.js"
     },
+    "./event/module": {
+      "types": "./dist/event/twin-module.d.ts",
+      "import": "./dist/event/twin-module.js",
+      "default": "./dist/event/twin-module.js"
+    },
     "./resource": {
       "types": "./dist/resource/index.d.ts",
       "import": "./dist/resource/index.js",
       "default": "./dist/resource/index.js"
+    },
+    "./resource/module": {
+      "types": "./dist/resource/twin-module.d.ts",
+      "import": "./dist/resource/twin-module.js",
+      "default": "./dist/resource/twin-module.js"
     },
     "./simulator": {
       "types": "./dist/simulator.d.ts",
