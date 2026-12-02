@@ -19,7 +19,7 @@ const LEGACY_PREFIXES = [
   ['packages/bridge/', 'packages/twinfile/src/bridge/'],
   ['packages/simulator/', 'packages/twinfile/src/simulator/'],
   ['packages/twinfile/src/workbench/', 'packages/twinfile/src/workbench/'],
-  ['packages/cli/', 'packages/twinfile/src/cli/'],
+  ['packages/cli/', 'https://github.com/twinfile/cli'],
 ]
 
 function existsAtRepoPath(absPath) {

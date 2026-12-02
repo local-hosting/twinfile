@@ -1,9 +1,9 @@
 {
   "name": "@twinfile/twinfile",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "packageManager": "yarn@4.9.2",
   "type": "module",
-  "description": "Twinfile — one published package (core, catalog, bridge, cli, simulator)",
+  "description": "Twinfile library — core, catalog, bridge, simulator (CLI: @twinfile/cli)",
   "license": "MPL-2.0",
   "repository": {
     "type": "git",
@@ -14,9 +14,6 @@
     "registry": "https://npm.pkg.github.com",
     "access": "restricted"
   },
-  "bin": {
-    "twin": "./dist/cli/twin.js"
-  },
   "exports": {
     ".": {
       "browser": "./dist/browser.js",
@@ -25,7 +22,6 @@
       "default": "./dist/index.js"
     },
     "./bridge": {
-      "browser": "./dist/bridge/browser.js",
       "types": "./dist/bridge.d.ts",
       "import": "./dist/bridge.js",
       "default": "./dist/bridge.js"

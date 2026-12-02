@@ -345,6 +345,36 @@ export {
 } from './story-plan/plan-corpus.js';
 export { enrichStoryPlanExtractionIndexFromProjectTwins } from './story-plan/enrich-story-plan-extraction-index-from-twins.js';
 export {
+  touchpointSequenceFromEpisodeArc,
+  touchpointSequenceFromStoryArc,
+} from './episode/touchpoint-sequence-from-episode-arc.js';
+export {
+  resolveStoryNarrativeInstance,
+  type ResolveStoryNarrativeInstanceInput,
+  type ResolveStoryNarrativeInstanceResult,
+} from './story/resolve-story-narrative-instance.js';
+export {
+  buildCharacterStoryRun,
+  type BuildCharacterStoryRunInput,
+  type CharacterStoryRun,
+} from './story/character-story-run.js';
+export {
+  advanceStoryEpisode,
+  type AdvanceStoryEpisodeInput,
+  type AdvanceStoryEpisodeResult,
+  type AdvanceStoryEpisodeTarget,
+} from './story/advance-story-episode.js';
+export {
+  seekStoryScene,
+  type SeekStorySceneInput,
+  type SeekStorySceneResult,
+} from './story/seek-story-scene.js';
+export {
+  runStoryCharacterChat,
+  type StoryCharacterLlmInterpreter,
+  type StoryCharacterChatResult,
+} from './story/run-story-character-chat.js';
+export {
   buildTouchpointGraphFromStories,
   type BuildTouchpointGraphFromStoriesOptions,
 } from './touchpoint/build-touchpoint-graph-from-stories.js';

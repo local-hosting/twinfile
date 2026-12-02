@@ -2,6 +2,6 @@
 
 **Bins:** `twinfile`, `twin` (alias).
 
-Commands live in `src/cli/twin.ts`; `bin/twinfile.js` runs `dist/cli/twin.js`. **eval** is under `src/eval/`; runner prompts are `mcp/run-test-prompts.yaml`.
+The **`twin`** command ships from [**@twinfile/cli**](https://github.com/twinfile/cli) (`github.com/twinfile/cli`).
 
-Target: move routing here; keep simulator for playback and workbench only.
+This folder is a legacy pointer in the monorepo — do not add new CLI code here.

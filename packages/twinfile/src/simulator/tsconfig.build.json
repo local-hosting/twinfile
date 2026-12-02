@@ -7,7 +7,7 @@
     ],
     "paths": {
       "@twinfile/twinfile": [
-        "../core/dist/index.d.ts"
+        "../core/dist/consumer-package-root.d.ts"
       ],
       "@twinfile/twinfile/cli": [
         "../core/dist/cli/twinfile-cli.d.ts"

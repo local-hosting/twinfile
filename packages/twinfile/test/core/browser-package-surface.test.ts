@@ -54,14 +54,15 @@ describe('twinfile root browser surface', () => {
     const root = packageExports()['.'] as Record<string, string>;
     expect(root.browser).toBe('./dist/browser.js');
     const bundleDist = readFileSync(join(packageRoot, 'scripts/bundle-dist.mjs'), 'utf8');
+    expect(bundleDist).toMatch(/core\/browser\.js/);
     expect(bundleDist).toMatch(/character\/contract\/character\/browser\.js/);
     expect(bundleDist).toMatch(/story\/contract\/narrative\/browser\.js/);
     expect(bundleDist).toMatch(/context\/contract\/browser\.js/);
   });
 
-  it('maps ./bridge to dist/bridge/browser.js under the browser export condition', () => {
+  it('keeps ./bridge on the node barrel only (no browser export condition)', () => {
     const bridge = packageExports()['./bridge'] as Record<string, string>;
-    expect(bridge.browser).toBe('./dist/bridge/browser.js');
+    expect(bridge.browser).toBeUndefined();
     expect(bridge.import).toBe('./dist/bridge.js');
   });
 
@@ -79,5 +80,16 @@ describe('twinfile root browser surface', () => {
 
   it('does not pull node built-ins through src/bridge/browser.ts', async () => {
     await collectStaticImports('src/bridge/browser.ts');
+  });
+
+  it('exports locker runtime story helpers from the narrative browser barrel', () => {
+    const storyBrowser = readFileSync(
+      join(packageRoot, 'dist/story/contract/narrative/browser.js'),
+      'utf8',
+    );
+    expect(storyBrowser).toMatch(/touchpointSequenceFromStoryArc/);
+    expect(storyBrowser).toMatch(/runStoryCharacterChat/);
+    expect(storyBrowser).toMatch(/advanceStoryEpisode/);
+    expect(storyBrowser).not.toMatch(/node:(?:fs|path|url|module)/);
   });
 });

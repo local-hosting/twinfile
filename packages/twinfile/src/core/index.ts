@@ -477,23 +477,3 @@ export { composeRunners, type ComposePayload, type ComposeResult } from './runne
 export { assembleRunRecords, sendRunCommands } from './runners/run-commands.js';
 export { catalogResolveOptions } from './paths/catalog-resolve-options.js';
 export type { ExpectsRole, PlaceData, PlanRoles } from './build/contract-checker.js';
-export { performBridgeImport } from './bridge/perform-bridge-import.js';
-export {
-  assertCrosswalkPlacement,
-  clearCrosswalkCacheForTests,
-  crosswalkPath,
-  crosswalkRows,
-  crosswalkValue,
-  exportExternal,
-  geotypeSlugForMapping,
-  importExternal,
-  loadCrosswalk,
-  optionalCrosswalkValue,
-  twinId,
-  unmappedExt,
-  writeImportedFiles,
-  type CrosswalkRow,
-  type ExternalSource,
-  type GtfsInput,
-  type ImportResult,
-} from '@twinfile/twinfile/bridge';
